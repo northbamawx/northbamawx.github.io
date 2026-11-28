@@ -1,4 +1,19 @@
 {
- "updated": "2026-11-28T21:05:22+00:00",
- "events": []
+ "updated": "2026-11-28T22:05:23+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US31 NB/SB @ MP 356.9",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Decatur",
+   "lat": 34.5896,
+   "lon": -86.98041599999999,
+   "start": "2026-11-28T21:56:05Z",
+   "end": "2026-11-28T22:56:05Z",
+   "updated": "2026-11-28T15:56:39Z"
+  }
+ ]
 }
