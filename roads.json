@@ -1,19 +1,33 @@
 {
- "updated": "2026-11-28T22:05:23+00:00",
+ "updated": "2026-11-28T23:05:22+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US31 NB/SB @ MP 356.9",
+   "where": "US72 EB/WB @ MP 83.19",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Decatur",
-   "lat": 34.5896,
-   "lon": -86.98041599999999,
-   "start": "2026-11-28T21:56:05Z",
-   "end": "2026-11-28T22:56:05Z",
-   "updated": "2026-11-28T15:56:39Z"
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.75834,
+   "lon": -86.83388,
+   "start": "2026-11-28T22:19:49Z",
+   "end": "2026-11-28T23:19:49Z",
+   "updated": "2026-11-28T16:20:27Z"
+  },
+  {
+   "type": "Incident",
+   "severity": "MinorDelay",
+   "title": "Debris",
+   "where": "US72 EB/WB @ MP 45.52",
+   "detail": "Debris with lane blockage. Please use caution when traveling through this area.",
+   "county": "Lauderdale",
+   "city": "Centerstar",
+   "lat": 34.860631999999995,
+   "lon": -87.46924,
+   "start": "2026-11-28T22:45:03Z",
+   "end": "2026-11-28T23:45:03Z",
+   "updated": "2026-11-28T16:47:40Z"
   }
  ]
 }
