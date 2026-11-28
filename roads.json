@@ -1,4 +1,19 @@
 {
- "updated": "2026-11-28T17:05:22+00:00",
- "events": []
+ "updated": "2026-11-28T18:05:22+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL24 EB/WB @ MP 66.1",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Decatur",
+   "lat": 34.575404,
+   "lon": -87.08236,
+   "start": "2026-11-28T17:25:59Z",
+   "end": "2026-11-28T18:25:59Z",
+   "updated": "2026-11-28T11:26:23Z"
+  }
+ ]
 }
