@@ -1,20 +1,6 @@
 {
- "updated": "2026-11-29T01:31:43+00:00",
+ "updated": "2026-11-29T02:05:24+00:00",
  "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL187 NB/SB @ MP 22.99",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Franklin",
-   "city": "Belgreen",
-   "lat": 34.479335999999996,
-   "lon": -87.866592,
-   "start": "2026-11-28T23:44:54Z",
-   "end": "2026-11-29T01:45:00Z",
-   "updated": "2026-11-28T18:43:53Z"
-  },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
