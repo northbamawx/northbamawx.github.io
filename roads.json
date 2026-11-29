@@ -1,19 +1,33 @@
 {
- "updated": "2026-11-29T16:05:24+00:00",
+ "updated": "2026-11-29T20:05:27+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US431 NB/SB @ MP 295.14",
-   "detail": "",
-   "county": "Marshall",
-   "city": "Guntersville",
-   "lat": 34.340176,
-   "lon": -86.31052799999999,
-   "start": "2026-11-29T14:56:41Z",
-   "end": "2026-11-29T16:30:00Z",
-   "updated": "2026-11-29T15:55:38.7509572Z"
+   "where": "I-65 NB @ MP 292",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Cullman",
+   "city": "Cullman",
+   "lat": 33.965171999999995,
+   "lon": -86.865888,
+   "start": "2026-11-29T19:28:55Z",
+   "end": "2026-11-29T20:28:55Z",
+   "updated": "2026-11-29T13:29:39Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB/WB @ MP 112.87",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Gurley",
+   "lat": 34.698316,
+   "lon": -86.381264,
+   "start": "2026-11-29T18:21:08Z",
+   "end": "2026-11-29T20:15:00Z",
+   "updated": "2026-11-29T20:01:03.9146282Z"
   }
  ]
 }
