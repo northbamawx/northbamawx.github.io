@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:05:27+00:00",
+ "updated": "2026-11-29T21:05:28+00:00",
  "events": [
   {
    "type": "Crash",
@@ -12,22 +12,78 @@
    "lat": 33.965171999999995,
    "lon": -86.865888,
    "start": "2026-11-29T19:28:55Z",
-   "end": "2026-11-29T20:28:55Z",
-   "updated": "2026-11-29T13:29:39Z"
+   "end": "2026-11-29T21:15:00Z",
+   "updated": "2026-11-29T20:38:49.9015227Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "MinorDelay",
+   "title": "Minor Crash",
+   "where": "I-65 NB @ MP 298.77",
+   "detail": "",
+   "county": "Cullman",
+   "city": "Cullman",
+   "lat": 34.045688,
+   "lon": -86.867176,
+   "start": "2026-11-29T20:45:24Z",
+   "end": "2026-11-29T21:21:13Z",
+   "updated": "2026-11-29T14:59:14Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "MinorDelay",
+   "title": "Minor Crash",
+   "where": "I-65 NB @ MP 298.77",
+   "detail": "",
+   "county": "Cullman",
+   "city": "Cullman",
+   "lat": 34.045688,
+   "lon": -86.867176,
+   "start": "2026-11-29T20:45:24Z",
+   "end": "2026-11-29T21:21:13Z",
+   "updated": "2026-11-29T14:59:14Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 112.87",
+   "where": "I-65 NB @ MP 293",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Gurley",
-   "lat": 34.698316,
-   "lon": -86.381264,
-   "start": "2026-11-29T18:21:08Z",
-   "end": "2026-11-29T20:15:00Z",
-   "updated": "2026-11-29T20:01:03.9146282Z"
+   "county": "Cullman",
+   "city": "Cullman",
+   "lat": 33.965171999999995,
+   "lon": -86.865888,
+   "start": "2026-11-29T20:13:10Z",
+   "end": "2026-11-29T21:13:10Z",
+   "updated": "2026-11-29T14:16:12Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL101 NB/SB @ MP 21.88",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Lawrence",
+   "city": "Town Creek",
+   "lat": 34.768464,
+   "lon": -87.40482399999999,
+   "start": "2026-11-29T20:33:42Z",
+   "end": "2026-11-29T21:33:42Z",
+   "updated": "2026-11-29T14:34:14Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB @ MP 75.48",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.78736,
+   "lon": -86.960944,
+   "start": "2026-11-29T20:40:20Z",
+   "end": "2026-11-29T21:40:20Z",
+   "updated": "2026-11-29T14:41:18Z"
   }
  ]
 }
