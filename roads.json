@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:05:28+00:00",
+ "updated": "2026-11-29T22:05:24+00:00",
  "events": [
   {
    "type": "Crash",
@@ -12,50 +12,36 @@
    "lat": 33.965171999999995,
    "lon": -86.865888,
    "start": "2026-11-29T19:28:55Z",
-   "end": "2026-11-29T21:15:00Z",
-   "updated": "2026-11-29T20:38:49.9015227Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "MinorDelay",
-   "title": "Minor Crash",
-   "where": "I-65 NB @ MP 298.77",
-   "detail": "",
-   "county": "Cullman",
-   "city": "Cullman",
-   "lat": 34.045688,
-   "lon": -86.867176,
-   "start": "2026-11-29T20:45:24Z",
-   "end": "2026-11-29T21:21:13Z",
-   "updated": "2026-11-29T14:59:14Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "MinorDelay",
-   "title": "Minor Crash",
-   "where": "I-65 NB @ MP 298.77",
-   "detail": "",
-   "county": "Cullman",
-   "city": "Cullman",
-   "lat": 34.045688,
-   "lon": -86.867176,
-   "start": "2026-11-29T20:45:24Z",
-   "end": "2026-11-29T21:21:13Z",
-   "updated": "2026-11-29T14:59:14Z"
+   "end": "2026-11-29T22:15:00Z",
+   "updated": "2026-11-29T21:22:00.9081251Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "I-65 NB @ MP 293",
+   "where": "I-65 NB @ MP 298",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Cullman",
    "city": "Cullman",
-   "lat": 33.965171999999995,
-   "lon": -86.865888,
+   "lat": 34.054691999999996,
+   "lon": -86.86633599999999,
+   "start": "2026-11-29T21:15:26Z",
+   "end": "2026-11-29T22:15:26Z",
+   "updated": "2026-11-29T15:15:46Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "I-65 SB @ MP 295",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Cullman",
+   "city": "Cullman",
+   "lat": 33.98756,
+   "lon": -86.859544,
    "start": "2026-11-29T20:13:10Z",
-   "end": "2026-11-29T21:13:10Z",
-   "updated": "2026-11-29T14:16:12Z"
+   "end": "2026-11-29T22:15:00Z",
+   "updated": "2026-11-29T21:22:00.9082174Z"
   },
   {
    "type": "Crash",
@@ -68,22 +54,78 @@
    "lat": 34.768464,
    "lon": -87.40482399999999,
    "start": "2026-11-29T20:33:42Z",
-   "end": "2026-11-29T21:33:42Z",
-   "updated": "2026-11-29T14:34:14Z"
+   "end": "2026-11-29T22:15:00Z",
+   "updated": "2026-11-29T21:32:53.9534904Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 EB @ MP 75.48",
+   "where": "US31 NB/SB @ MP 368.06",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Limestone",
    "city": "Athens",
-   "lat": 34.78736,
-   "lon": -86.960944,
-   "start": "2026-11-29T20:40:20Z",
-   "end": "2026-11-29T21:40:20Z",
-   "updated": "2026-11-29T14:41:18Z"
+   "lat": 34.740103999999995,
+   "lon": -86.957864,
+   "start": "2026-11-29T21:35:04Z",
+   "end": "2026-11-29T22:35:04Z",
+   "updated": "2026-11-29T15:37:14Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "I-565 WB @ MP 1.3",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Huntsville",
+   "lat": 34.631084,
+   "lon": -86.879768,
+   "start": "2026-11-29T21:02:06Z",
+   "end": "2026-11-29T23:00:00Z",
+   "updated": "2026-11-29T22:00:09.8582356Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL255 NB @ MP 3.9",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.757211999999996,
+   "lon": -86.67272799999999,
+   "start": "2026-11-29T21:22:43Z",
+   "end": "2026-11-29T22:22:43Z",
+   "updated": "2026-11-29T21:49:12.9800676Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL67 NB/SB @ MP 41.79",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Decatur",
+   "lat": 34.572255999999996,
+   "lon": -87.01432799999999,
+   "start": "2026-11-29T21:41:05Z",
+   "end": "2026-11-29T22:41:05Z",
+   "updated": "2026-11-29T15:42:15Z"
+  },
+  {
+   "type": "Incident",
+   "severity": "ModerateDelay",
+   "title": "Tree Down",
+   "where": "AL33 SB @ MP 37.62",
+   "detail": "",
+   "county": "Lawrence",
+   "city": "Courtland",
+   "lat": 34.639952,
+   "lon": -87.272072,
+   "start": "2026-11-29T21:54:22Z",
+   "end": "2026-11-29T22:54:22Z",
+   "updated": "2026-11-29T15:56:10Z"
   }
  ]
 }
