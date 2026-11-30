@@ -1,19 +1,4 @@
 {
- "updated": "2026-11-30T06:05:25+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US231 SB @ MP 306.53",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Lacey Spring",
-   "lat": 34.575468,
-   "lon": -86.56804,
-   "start": "2026-11-30T05:05:53Z",
-   "end": "2026-11-30T06:05:53Z",
-   "updated": "2026-11-30T05:56:05.6128455Z"
-  }
- ]
+ "updated": "2026-11-30T07:05:25+00:00",
+ "events": []
 }
