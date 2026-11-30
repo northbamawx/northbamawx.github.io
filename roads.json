@@ -1,4 +1,19 @@
 {
- "updated": "2026-11-30T04:05:25+00:00",
- "events": []
+ "updated": "2026-11-30T05:05:30+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US43 NB/SB @ MP 328.45",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Lauderdale",
+   "city": "Killen",
+   "lat": 34.896072,
+   "lon": -87.532032,
+   "start": "2026-11-30T04:42:07Z",
+   "end": "2026-11-30T05:42:07Z",
+   "updated": "2026-11-29T22:43:01Z"
+  }
+ ]
 }
