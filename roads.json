@@ -1,19 +1,19 @@
 {
- "updated": "2026-11-30T12:05:25+00:00",
+ "updated": "2026-11-30T13:05:25+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL67 SB @ MP 39",
+   "where": "AL99 NB/SB",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Decatur",
-   "lat": 34.562343999999996,
-   "lon": -86.973872,
-   "start": "2026-11-30T11:49:32Z",
-   "end": "2026-11-30T12:49:32Z",
-   "updated": "2026-11-30T05:50:36Z"
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.818647999999996,
+   "lon": -86.944616,
+   "start": "2026-11-30T12:14:49Z",
+   "end": "2026-11-30T13:14:49Z",
+   "updated": "2026-11-30T06:17:17Z"
   }
  ]
 }

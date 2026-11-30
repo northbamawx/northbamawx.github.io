@@ -1,6 +1,12 @@
 {
- "updated": 1796040325,
+ "updated": 1796043925,
  "items": [
+  {
+   "id": "FhmSrzKwRqA",
+   "title": "Huntsville Weather Forecast: Partly Sunny & 52° Monday",
+   "short": true,
+   "published": 1796042543
+  },
   {
    "id": "8SPXrKaqsDw",
    "title": "Morning Heads-Up: Marginal Risk Severe Storms Today",
@@ -42,12 +48,6 @@
    "title": "Huntsville Weather Forecast: Rain Showers & 59° Wednesday",
    "short": true,
    "published": 1795610554
-  },
-  {
-   "id": "RC0Lll9KpzY",
-   "title": "Thanksgiving Travel Forecast: Wet Weather in Huntsville, Nashville Wednesday",
-   "short": true,
-   "published": 1795554172
   }
  ]
 }
