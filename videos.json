@@ -1,6 +1,12 @@
 {
- "updated": 1796072725,
+ "updated": 1796078728,
  "items": [
+  {
+   "id": "LSEfyO8JV5A",
+   "title": "Pattern Watch: Slightly Warmer First Week, Near Normal Later",
+   "short": true,
+   "published": 1796072882
+  },
   {
    "id": "FhmSrzKwRqA",
    "title": "Huntsville Weather Forecast: Partly Sunny & 52° Monday",
@@ -42,12 +48,6 @@
    "title": "Huntsville Weather Forecast: Rain Showers & 48° Thursday",
    "short": true,
    "published": 1795696949
-  },
-  {
-   "id": "MhsSCU5hTgo",
-   "title": "Huntsville Weather Forecast: Rain Showers & 59° Wednesday",
-   "short": true,
-   "published": 1795610554
   }
  ]
 }
