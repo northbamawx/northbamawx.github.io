@@ -1,19 +1,19 @@
 {
- "updated": "2026-11-30T15:05:24+00:00",
+ "updated": "2026-11-30T16:05:24+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL36 WB @ MP 20.54",
-   "detail": "Crash with lane blockage. Please caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Hartselle",
-   "lat": 34.44204,
-   "lon": -86.953144,
-   "start": "2026-11-30T14:16:49Z",
-   "end": "2026-11-30T15:16:49Z",
-   "updated": "2026-11-30T08:17:43Z"
+   "where": "AL157 NB/SB @ MP 6.1",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Cullman",
+   "city": "Cullman",
+   "lat": 34.207388,
+   "lon": -86.877112,
+   "start": "2026-11-30T15:17:50Z",
+   "end": "2026-11-30T16:17:50Z",
+   "updated": "2026-11-30T09:21:01Z"
   },
   {
    "type": "Incident",
