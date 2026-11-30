@@ -1,19 +1,47 @@
 {
- "updated": "2026-11-30T18:05:25+00:00",
+ "updated": "2026-11-30T19:05:26+00:00",
  "events": [
   {
-   "type": "Incident",
+   "type": "Crash",
    "severity": "ModerateDelay",
-   "title": "Congestion",
-   "where": "I-65 SB @ MP 324.9",
-   "detail": "Congestion is building in the area. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Hartselle",
-   "lat": 34.41196,
-   "lon": -86.89824,
-   "start": "2026-11-30T14:17:15Z",
-   "end": "2026-11-30T19:00:00Z",
-   "updated": "2026-11-30T17:59:50.6571959Z"
+   "title": "Moderate Crash",
+   "where": "US278 EB/WB @ MP 79.13",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Cullman",
+   "city": "Cullman",
+   "lat": 34.173544,
+   "lon": -86.84698399999999,
+   "start": "2026-11-30T18:11:10Z",
+   "end": "2026-11-30T19:11:10Z",
+   "updated": "2026-11-30T12:32:09Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US431 NB @ MP 324.84",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.654371999999995,
+   "lon": -86.480672,
+   "start": "2026-11-30T18:21:49Z",
+   "end": "2026-11-30T19:21:49Z",
+   "updated": "2026-11-30T19:00:32.4973972Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US431 SB @ MP 325.13",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.657432,
+   "lon": -86.482512,
+   "start": "2026-11-30T18:30:02Z",
+   "end": "2026-11-30T19:30:02Z",
+   "updated": "2026-11-30T12:30:43Z"
   }
  ]
 }
