@@ -1,19 +1,19 @@
 {
- "updated": "2026-11-30T20:05:26+00:00",
+ "updated": "2026-11-30T21:05:25+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL99 NB/SB @ MP 4.06",
+   "title": "Overturned Vehicle",
+   "where": "AL157 NB/SB @ MP 2.09",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.827632,
-   "lon": -87.011944,
-   "start": "2026-11-30T19:44:01Z",
-   "end": "2026-11-30T20:44:01Z",
-   "updated": "2026-11-30T13:44:25Z"
+   "county": "Cullman",
+   "city": "Cullman",
+   "lat": 34.198788,
+   "lon": -86.807968,
+   "start": "2026-11-30T20:09:38Z",
+   "end": "2026-11-30T21:09:38Z",
+   "updated": "2026-11-30T14:12:17Z"
   },
   {
    "type": "Crash",
@@ -26,8 +26,22 @@
    "lat": 34.347604,
    "lon": -86.30223199999999,
    "start": "2026-11-30T19:39:50Z",
-   "end": "2026-11-30T20:39:50Z",
-   "updated": "2026-11-30T13:42:44Z"
+   "end": "2026-11-30T21:15:00Z",
+   "updated": "2026-11-30T20:45:30.6423257Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL24 EB/WB @ MP 67.14",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Decatur",
+   "lat": 34.584312,
+   "lon": -87.068728,
+   "start": "2026-11-30T20:56:19Z",
+   "end": "2026-11-30T21:56:19Z",
+   "updated": "2026-11-30T14:57:17Z"
   }
  ]
 }
