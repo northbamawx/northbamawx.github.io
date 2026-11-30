@@ -1,19 +1,47 @@
 {
- "updated": "2026-11-30T16:05:24+00:00",
+ "updated": "2026-11-30T17:05:26+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL157 NB/SB @ MP 6.1",
+   "where": "US72 EB @ MP 31.76",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Cullman",
-   "lat": 34.207388,
-   "lon": -86.877112,
-   "start": "2026-11-30T15:17:50Z",
-   "end": "2026-11-30T16:17:50Z",
-   "updated": "2026-11-30T09:21:01Z"
+   "county": "Lauderdale",
+   "city": "Florence",
+   "lat": 34.78994,
+   "lon": -87.67373599999999,
+   "start": "2026-11-30T16:51:55Z",
+   "end": "2026-11-30T17:51:55Z",
+   "updated": "2026-11-30T10:52:53Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 WB @ MP 87.39",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Madison",
+   "lat": 34.749756,
+   "lon": -86.762152,
+   "start": "2026-11-30T16:15:58Z",
+   "end": "2026-11-30T17:15:58Z",
+   "updated": "2026-11-30T10:17:03Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "MajorDelay",
+   "title": "Major Crash",
+   "where": "I-65 SB @ MP 322",
+   "detail": "Crash with road closure southbound. Please seek alternate route southbound.",
+   "county": "Morgan",
+   "city": "Falkville",
+   "lat": 34.37068,
+   "lon": -86.891792,
+   "start": "2026-11-30T16:06:30Z",
+   "end": "2026-11-30T18:00:00Z",
+   "updated": "2026-11-30T16:59:32.9253312Z"
   },
   {
    "type": "Incident",
