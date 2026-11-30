@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:05:25+00:00",
+ "updated": "2026-11-30T01:05:24+00:00",
  "events": [
   {
    "type": "Crash",
@@ -12,8 +12,8 @@
    "lat": 33.99908,
    "lon": -86.94612,
    "start": "2026-11-29T22:52:54Z",
-   "end": "2026-11-30T00:30:00Z",
-   "updated": "2026-11-29T23:59:16.1144332Z"
+   "end": "2026-11-30T01:30:00Z",
+   "updated": "2026-11-30T00:31:53.3367649Z"
   },
   {
    "type": "Crash",
@@ -26,22 +26,36 @@
    "lat": 33.96386,
    "lon": -86.866632,
    "start": "2026-11-29T22:54:47Z",
-   "end": "2026-11-30T01:00:00Z",
-   "updated": "2026-11-29T17:54:11Z"
+   "end": "2026-11-30T02:00:00Z",
+   "updated": "2026-11-30T00:58:59.2062826Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
-   "title": "Overturned Vehicle",
-   "where": "I-565 EB @ MP 14",
+   "title": "Moderate Crash",
+   "where": "AL33 NB/SB @ MP 12.72",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.  n",
+   "county": "Lawrence",
+   "city": "Moulton",
+   "lat": 34.31436,
+   "lon": -87.346424,
+   "start": "2026-11-30T00:45:53Z",
+   "end": "2026-11-30T01:45:53Z",
+   "updated": "2026-11-29T18:46:40Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "I-65 SB @ MP 347.01",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.7044,
-   "lon": -86.680736,
-   "start": "2026-11-29T22:24:50Z",
-   "end": "2026-11-30T01:00:00Z",
-   "updated": "2026-11-30T00:04:46.2615232Z"
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.730692,
+   "lon": -86.936072,
+   "start": "2026-11-30T00:16:35Z",
+   "end": "2026-11-30T01:16:35Z",
+   "updated": "2026-11-29T18:17:46Z"
   },
   {
    "type": "Crash",
@@ -54,50 +68,22 @@
    "lat": 34.776424,
    "lon": -86.533048,
    "start": "2026-11-29T23:46:53Z",
-   "end": "2026-11-30T00:46:53Z",
-   "updated": "2026-11-29T17:47:18Z"
+   "end": "2026-11-30T01:45:00Z",
+   "updated": "2026-11-30T00:53:35.804964Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 EB @ MP 104.9",
+   "where": "US31 SB @ MP 349.99",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.767624,
-   "lon": -86.49144,
-   "start": "2026-11-29T22:28:49Z",
-   "end": "2026-11-30T01:00:00Z",
-   "updated": "2026-11-30T00:04:46.2615325Z"
-  },
-  {
-   "type": "Incident",
-   "severity": "MinorDelay",
-   "title": "Debris",
-   "where": "AL133 NB/SB @ MP 9.78",
-   "detail": "",
-   "county": "Lauderdale",
-   "city": "Florence",
-   "lat": 34.822759999999995,
-   "lon": -87.62639999999999,
-   "start": "2026-11-29T23:48:19Z",
-   "end": "2026-11-30T00:48:19Z",
-   "updated": "2026-11-29T17:49:37Z"
-  },
-  {
-   "type": "Incident",
-   "severity": "MinorDelay",
-   "title": "Tree Down",
-   "where": "AL101 NB/SB @ MP 6.99",
-   "detail": "Debris with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lawrence",
-   "city": "Hatton",
-   "lat": 34.561748,
-   "lon": -87.41490399999999,
-   "start": "2026-11-29T23:17:05Z",
-   "end": "2026-11-30T00:17:05Z",
-   "updated": "2026-11-29T17:19:22Z"
+   "county": "Morgan",
+   "city": "Hartselle",
+   "lat": 34.491416,
+   "lon": -86.96501599999999,
+   "start": "2026-11-30T00:26:10Z",
+   "end": "2026-11-30T01:26:10Z",
+   "updated": "2026-11-29T18:27:16Z"
   }
  ]
 }
