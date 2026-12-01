@@ -1,19 +1,33 @@
 {
- "updated": "2026-12-01T12:05:29+00:00",
+ "updated": "2026-12-01T13:05:28+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 60.06",
+   "where": "AL279 NB/SB @ MP 6.1",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Jackson",
+   "city": "Scottsboro",
+   "lat": 34.674752,
+   "lon": -86.019504,
+   "start": "2026-12-01T12:12:16Z",
+   "end": "2026-12-01T13:12:16Z",
+   "updated": "2026-12-01T06:12:36Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US31 NB/SB @ MP 362.97",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Limestone",
    "city": "Athens",
-   "lat": 34.801704,
-   "lon": -87.22827199999999,
-   "start": "2026-12-01T11:25:57Z",
-   "end": "2026-12-01T12:25:57Z",
-   "updated": "2026-12-01T05:27:04Z"
+   "lat": 34.665856,
+   "lon": -86.95011199999999,
+   "start": "2026-12-01T12:16:17Z",
+   "end": "2026-12-01T13:16:17Z",
+   "updated": "2026-12-01T06:21:58Z"
   },
   {
    "type": "RoadCondition",
@@ -26,22 +40,22 @@
    "lat": 34.79954,
    "lon": -87.649464,
    "start": "2026-12-01T11:23:35Z",
-   "end": "2026-12-01T12:23:35Z",
-   "updated": "2026-12-01T05:24:53Z"
+   "end": "2026-12-01T14:00:00Z",
+   "updated": "2026-12-01T13:01:18.6857485Z"
   },
   {
    "type": "RoadCondition",
    "severity": "ModerateDelay",
    "title": "Fog",
-   "where": "US31 NB/SB @ MP 359.09",
-   "detail": "Fog building in the area. Please use caution when traveling through this area.",
+   "where": "AL20 EB/WB @ MP 73.75",
+   "detail": "Fog is building in the area. Please use caution when traveling through this area.",
    "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.616755999999995,
-   "lon": -86.969376,
-   "start": "2026-12-01T10:22:37Z",
-   "end": "2026-12-01T13:00:00Z",
-   "updated": "2026-12-01T12:01:15.9602651Z"
+   "city": "Decatur",
+   "lat": 34.628032,
+   "lon": -86.90516,
+   "start": "2026-12-01T12:32:30Z",
+   "end": "2026-12-01T13:32:30Z",
+   "updated": "2026-12-01T06:32:48Z"
   },
   {
    "type": "RoadCondition",
@@ -54,8 +68,22 @@
    "lat": 34.581444,
    "lon": -86.90688,
    "start": "2026-12-01T10:25:30Z",
-   "end": "2026-12-01T13:00:00Z",
-   "updated": "2026-12-01T11:55:48.1494508Z"
+   "end": "2026-12-01T13:30:00Z",
+   "updated": "2026-12-01T13:01:18.685694Z"
+  },
+  {
+   "type": "RoadCondition",
+   "severity": "ModerateDelay",
+   "title": "Fog",
+   "where": "US31 NB/SB @ MP 359.09",
+   "detail": "Fog building in the area. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.616755999999995,
+   "lon": -86.969376,
+   "start": "2026-12-01T10:22:37Z",
+   "end": "2026-12-01T14:00:00Z",
+   "updated": "2026-12-01T12:55:52.1787313Z"
   },
   {
    "type": "RoadCondition",
@@ -68,8 +96,8 @@
    "lat": 34.330016,
    "lon": -86.503056,
    "start": "2026-12-01T10:27:27Z",
-   "end": "2026-12-01T12:15:00Z",
-   "updated": "2026-12-01T11:22:24.4164906Z"
+   "end": "2026-12-01T14:00:00Z",
+   "updated": "2026-12-01T13:01:18.6857023Z"
   }
  ]
 }
