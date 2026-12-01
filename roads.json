@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-01T17:05:41+00:00",
+ "updated": "2026-12-01T18:05:30+00:00",
  "events": [
-  {
-   "type": "Crash",
-   "severity": "MajorDelay",
-   "title": "Major Crash",
-   "where": "AL20 EB/WB @ MP 57.49",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lawrence",
-   "city": "North Courtland",
-   "lat": 34.649167999999996,
-   "lon": -87.16828,
-   "start": "2026-12-01T14:52:37Z",
-   "end": "2026-12-01T18:00:00Z",
-   "updated": "2026-12-01T15:55:20.6948223Z"
-  },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
@@ -26,22 +12,22 @@
    "lat": 34.7875,
    "lon": -86.96104799999999,
    "start": "2026-12-01T16:12:48Z",
-   "end": "2026-12-01T17:12:48Z",
-   "updated": "2026-12-01T10:13:20Z"
+   "end": "2026-12-01T18:15:00Z",
+   "updated": "2026-12-01T17:12:18.9529358Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US31 NB/SB @ MP 357.91",
+   "where": "US31 NB/SB @ MP 346.8",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Morgan",
-   "city": "Decatur",
-   "lat": 34.603924,
-   "lon": -86.98001599999999,
-   "start": "2026-12-01T16:18:27Z",
-   "end": "2026-12-01T17:18:27Z",
-   "updated": "2026-12-01T10:25:10Z"
+   "city": "Hartselle",
+   "lat": 34.443844,
+   "lon": -86.94292,
+   "start": "2026-12-01T17:32:10Z",
+   "end": "2026-12-01T18:32:10Z",
+   "updated": "2026-12-01T17:56:23.0315183Z"
   },
   {
    "type": "Incident",
