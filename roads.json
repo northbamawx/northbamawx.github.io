@@ -1,4 +1,33 @@
 {
- "updated": "2026-12-01T04:05:27+00:00",
- "events": []
+ "updated": "2026-12-01T05:05:28+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL20 EB @ MP 64.47",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.  n",
+   "county": "Morgan",
+   "city": "Decatur",
+   "lat": 34.619868,
+   "lon": -87.05452799999999,
+   "start": "2026-12-01T04:16:35Z",
+   "end": "2026-12-01T05:16:35Z",
+   "updated": "2026-11-30T22:17:31Z"
+  },
+  {
+   "type": "Incident",
+   "severity": "ModerateDelay",
+   "title": "Debris",
+   "where": "AL243 NB/SB @ MP 18.83",
+   "detail": "Debris in the roadway. Please use caution when traveling through this area.  n",
+   "county": "Franklin",
+   "city": "Russellville",
+   "lat": 34.476516,
+   "lon": -87.72164,
+   "start": "2026-12-01T04:48:11Z",
+   "end": "2026-12-01T05:48:11Z",
+   "updated": "2026-11-30T22:50:31Z"
+  }
+ ]
 }
