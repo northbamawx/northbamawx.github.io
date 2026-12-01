@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:05:29+00:00",
+ "updated": "2026-12-01T17:05:41+00:00",
  "events": [
   {
    "type": "Crash",
@@ -16,6 +16,34 @@
    "updated": "2026-12-01T15:55:20.6948223Z"
   },
   {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB/WB @ MP 75.48",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.7875,
+   "lon": -86.96104799999999,
+   "start": "2026-12-01T16:12:48Z",
+   "end": "2026-12-01T17:12:48Z",
+   "updated": "2026-12-01T10:13:20Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US31 NB/SB @ MP 357.91",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Decatur",
+   "lat": 34.603924,
+   "lon": -86.98001599999999,
+   "start": "2026-12-01T16:18:27Z",
+   "end": "2026-12-01T17:18:27Z",
+   "updated": "2026-12-01T10:25:10Z"
+  },
+  {
    "type": "Incident",
    "severity": "ModerateDelay",
    "title": "Congestion",
@@ -23,11 +51,11 @@
    "detail": "Congestion is building in the area. Please use caution when traveling through this area.",
    "county": "Limestone",
    "city": "Decatur",
-   "lat": 34.624832,
-   "lon": -86.900896,
+   "lat": 34.631856,
+   "lon": -86.901952,
    "start": "2026-12-01T15:39:00Z",
    "end": "2026-12-01T21:00:00Z",
-   "updated": "2026-12-01T15:49:49.3999288Z"
+   "updated": "2026-12-01T16:44:43.1482512Z"
   }
  ]
 }
