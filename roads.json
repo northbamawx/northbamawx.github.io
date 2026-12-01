@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T14:34:02+00:00",
+ "updated": "2026-12-01T15:05:30+00:00",
  "events": [
   {
    "type": "Crash",
@@ -19,6 +19,20 @@
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
+   "where": "AL17 NB @ MP 338.27",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Lauderdale",
+   "city": "Florence",
+   "lat": 34.884096,
+   "lon": -87.67271199999999,
+   "start": "2026-12-01T14:53:11Z",
+   "end": "2026-12-01T15:53:11Z",
+   "updated": "2026-12-01T08:55:23Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
    "where": "I-565 EB @ MP 3.98",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Limestone",
@@ -27,7 +41,7 @@
    "lon": -86.83671199999999,
    "start": "2026-12-01T14:11:27Z",
    "end": "2026-12-01T15:11:27Z",
-   "updated": "2026-12-01T14:31:06.001998Z"
+   "updated": "2026-12-01T14:53:20.0031237Z"
   },
   {
    "type": "Crash",
@@ -40,36 +54,8 @@
    "lat": 34.733576,
    "lon": -86.598304,
    "start": "2026-12-01T13:55:29Z",
-   "end": "2026-12-01T14:55:29Z",
-   "updated": "2026-12-01T14:31:05.9846596Z"
-  },
-  {
-   "type": "RoadCondition",
-   "severity": "ModerateDelay",
-   "title": "Fog",
-   "where": "US72 EB/WB @ MP 33.97",
-   "detail": "Fog is building in the area. Please use caution when traveling through this area.",
-   "county": "Lauderdale",
-   "city": "Florence",
-   "lat": 34.816852,
-   "lon": -87.661872,
-   "start": "2026-12-01T13:50:43Z",
-   "end": "2026-12-01T14:50:43Z",
-   "updated": "2026-12-01T07:50:58Z"
-  },
-  {
-   "type": "RoadCondition",
-   "severity": "ModerateDelay",
-   "title": "Fog",
-   "where": "AL133 NB/SB @ MP 7.35",
-   "detail": "Fog building in the area. Please use caution when traveling through this area.",
-   "county": "Lauderdale",
-   "city": "Florence",
-   "lat": 34.79954,
-   "lon": -87.649464,
-   "start": "2026-12-01T11:23:35Z",
-   "end": "2026-12-01T15:30:00Z",
-   "updated": "2026-12-01T14:31:05.5308707Z"
+   "end": "2026-12-01T16:00:00Z",
+   "updated": "2026-12-01T14:58:58.1548524Z"
   },
   {
    "type": "RoadCondition",
@@ -82,8 +68,8 @@
    "lat": 34.616755999999995,
    "lon": -86.969376,
    "start": "2026-12-01T10:22:37Z",
-   "end": "2026-12-01T15:00:00Z",
-   "updated": "2026-12-01T13:57:08.5037378Z"
+   "end": "2026-12-01T16:00:00Z",
+   "updated": "2026-12-01T14:58:57.6210293Z"
   },
   {
    "type": "RoadCondition",
@@ -103,15 +89,15 @@
    "type": "Incident",
    "severity": "ModerateDelay",
    "title": "Congestion",
-   "where": "I-565 EB @ MP 3.98",
+   "where": "I-565 EB @ MP 1",
    "detail": "Congestion is building in the area. Please use caution when traveling through this area.",
    "county": "Limestone",
    "city": "Huntsville",
-   "lat": 34.644472,
-   "lon": -86.835456,
+   "lat": 34.63108,
+   "lon": -86.879768,
    "start": "2026-12-01T13:07:02Z",
-   "end": "2026-12-01T15:00:00Z",
-   "updated": "2026-12-01T14:02:39.9845625Z"
+   "end": "2026-12-01T16:00:00Z",
+   "updated": "2026-12-01T14:58:57.7120903Z"
   }
  ]
 }
