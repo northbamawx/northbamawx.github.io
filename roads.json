@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-01T22:05:27+00:00",
+ "updated": "2026-12-01T23:05:28+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL279 NB/SB @ MP 2.12",
+   "where": "AL157 NB/SB @ MP 5.31",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Jackson",
-   "city": "Scottsboro",
-   "lat": 34.633628,
-   "lon": -86.045384,
-   "start": "2026-12-01T21:50:43Z",
-   "end": "2026-12-01T22:50:43Z",
-   "updated": "2026-12-01T15:53:11Z"
+   "county": "Cullman",
+   "city": "Cullman",
+   "lat": 34.206399999999995,
+   "lon": -86.86368,
+   "start": "2026-12-01T22:24:41Z",
+   "end": "2026-12-01T23:24:41Z",
+   "updated": "2026-12-01T16:25:42Z"
   },
   {
    "type": "Crash",
@@ -26,22 +26,36 @@
    "lat": 34.826496,
    "lon": -87.73037599999999,
    "start": "2026-12-01T21:18:53Z",
-   "end": "2026-12-01T22:18:53Z",
-   "updated": "2026-12-01T15:20:04Z"
+   "end": "2026-12-01T23:30:00Z",
+   "updated": "2026-12-01T22:45:03.783775Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "MinorDelay",
+   "title": "Minor Crash",
+   "where": "AL33 NB/SB @ MP 25.54",
+   "detail": "",
+   "county": "Lawrence",
+   "city": "Moulton",
+   "lat": 34.475816,
+   "lon": -87.29252,
+   "start": "2026-12-01T21:54:57Z",
+   "end": "2026-12-01T23:45:00Z",
+   "updated": "2026-12-01T16:52:17Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 WB @ MP 94.89",
+   "where": "US431 NB @ MP 323.83",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
    "city": "Huntsville",
-   "lat": 34.735096,
-   "lon": -86.63714399999999,
-   "start": "2026-12-01T21:45:24Z",
-   "end": "2026-12-01T22:45:24Z",
-   "updated": "2026-12-01T15:46:44Z"
+   "lat": 34.641044,
+   "lon": -86.471312,
+   "start": "2026-12-01T22:34:37Z",
+   "end": "2026-12-01T23:34:37Z",
+   "updated": "2026-12-01T16:52:50Z"
   },
   {
    "type": "Crash",
@@ -54,22 +68,36 @@
    "lat": 34.544972,
    "lon": -86.929152,
    "start": "2026-12-01T21:57:46Z",
-   "end": "2026-12-01T22:57:46Z",
-   "updated": "2026-12-01T15:58:40Z"
+   "end": "2026-12-01T23:30:00Z",
+   "updated": "2026-12-01T22:55:58.1027933Z"
   },
   {
    "type": "Incident",
    "severity": "ModerateDelay",
    "title": "Congestion",
-   "where": "AL20 WB @ MP 72.1",
-   "detail": "Congestion is building in the area. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Decatur",
-   "lat": 34.628748,
-   "lon": -86.93482399999999,
-   "start": "2026-12-01T18:21:44Z",
-   "end": "2026-12-01T22:30:00Z",
-   "updated": "2026-12-01T20:29:32.4280484Z"
+   "where": "I-565 EB @ MP 19.65",
+   "detail": "Congestion building eastbound. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.738084,
+   "lon": -86.589456,
+   "start": "2026-12-01T22:28:27Z",
+   "end": "2026-12-02T00:00:00Z",
+   "updated": "2026-12-01T16:30:50Z"
+  },
+  {
+   "type": "Incident",
+   "severity": "ModerateDelay",
+   "title": "Congestion",
+   "where": "I-565 WB @ MP 13.99",
+   "detail": "Congestion building westbound. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.70578,
+   "lon": -86.677784,
+   "start": "2026-12-01T22:17:47Z",
+   "end": "2026-12-01T23:30:00Z",
+   "updated": "2026-12-01T16:19:48Z"
   }
  ]
 }
