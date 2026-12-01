@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-01T13:05:28+00:00",
+ "updated": "2026-12-01T14:05:27+00:00",
  "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL279 NB/SB @ MP 6.1",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Jackson",
-   "city": "Scottsboro",
-   "lat": 34.674752,
-   "lon": -86.019504,
-   "start": "2026-12-01T12:12:16Z",
-   "end": "2026-12-01T13:12:16Z",
-   "updated": "2026-12-01T06:12:36Z"
-  },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
@@ -26,8 +12,36 @@
    "lat": 34.665856,
    "lon": -86.95011199999999,
    "start": "2026-12-01T12:16:17Z",
-   "end": "2026-12-01T13:16:17Z",
-   "updated": "2026-12-01T06:21:58Z"
+   "end": "2026-12-01T14:30:00Z",
+   "updated": "2026-12-01T13:57:08.5038469Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US231/431 SB @ MP 334.75",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.733576,
+   "lon": -86.598304,
+   "start": "2026-12-01T13:55:29Z",
+   "end": "2026-12-01T14:55:29Z",
+   "updated": "2026-12-01T07:59:46Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US231/431 NB @ MP 334.65",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.732368,
+   "lon": -86.596592,
+   "start": "2026-12-01T13:56:38Z",
+   "end": "2026-12-01T14:56:38Z",
+   "updated": "2026-12-01T07:57:56Z"
   },
   {
    "type": "RoadCondition",
@@ -40,22 +54,22 @@
    "lat": 34.79954,
    "lon": -87.649464,
    "start": "2026-12-01T11:23:35Z",
-   "end": "2026-12-01T14:00:00Z",
-   "updated": "2026-12-01T13:01:18.6857485Z"
+   "end": "2026-12-01T14:30:00Z",
+   "updated": "2026-12-01T13:57:08.5037927Z"
   },
   {
    "type": "RoadCondition",
    "severity": "ModerateDelay",
    "title": "Fog",
-   "where": "AL20 EB/WB @ MP 73.75",
+   "where": "US72 EB/WB @ MP 33.97",
    "detail": "Fog is building in the area. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Decatur",
-   "lat": 34.628032,
-   "lon": -86.90516,
-   "start": "2026-12-01T12:32:30Z",
-   "end": "2026-12-01T13:32:30Z",
-   "updated": "2026-12-01T06:32:48Z"
+   "county": "Lauderdale",
+   "city": "Florence",
+   "lat": 34.816852,
+   "lon": -87.661872,
+   "start": "2026-12-01T13:50:43Z",
+   "end": "2026-12-01T14:50:43Z",
+   "updated": "2026-12-01T07:50:58Z"
   },
   {
    "type": "RoadCondition",
@@ -68,8 +82,8 @@
    "lat": 34.581444,
    "lon": -86.90688,
    "start": "2026-12-01T10:25:30Z",
-   "end": "2026-12-01T13:30:00Z",
-   "updated": "2026-12-01T13:01:18.685694Z"
+   "end": "2026-12-01T14:30:00Z",
+   "updated": "2026-12-01T13:28:50.6073267Z"
   },
   {
    "type": "RoadCondition",
@@ -82,22 +96,50 @@
    "lat": 34.616755999999995,
    "lon": -86.969376,
    "start": "2026-12-01T10:22:37Z",
-   "end": "2026-12-01T14:00:00Z",
-   "updated": "2026-12-01T12:55:52.1787313Z"
+   "end": "2026-12-01T15:00:00Z",
+   "updated": "2026-12-01T13:57:08.5037378Z"
   },
   {
-   "type": "RoadCondition",
+   "type": "Incident",
    "severity": "ModerateDelay",
-   "title": "Fog",
-   "where": "US231 NB/SB @ MP 287.22",
-   "detail": "Fog building in the area. Please use caution when traveling through this area.",
-   "county": "Marshall",
-   "city": "Arab",
-   "lat": 34.330016,
-   "lon": -86.503056,
-   "start": "2026-12-01T10:27:27Z",
-   "end": "2026-12-01T14:00:00Z",
-   "updated": "2026-12-01T13:01:18.6857023Z"
+   "title": "Congestion",
+   "where": "I-565 EB @ MP 3.98",
+   "detail": "Congestion is building in the area. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Huntsville",
+   "lat": 34.644472,
+   "lon": -86.835456,
+   "start": "2026-12-01T13:07:02Z",
+   "end": "2026-12-01T15:00:00Z",
+   "updated": "2026-12-01T14:02:39.9845625Z"
+  },
+  {
+   "type": "Incident",
+   "severity": "ModerateDelay",
+   "title": "Congestion",
+   "where": "US72 EB @ MP 87.49",
+   "detail": "Congestion building in the area. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Madison",
+   "lat": 34.75008,
+   "lon": -86.761144,
+   "start": "2026-12-01T13:38:01Z",
+   "end": "2026-12-01T14:38:01Z",
+   "updated": "2026-12-01T07:39:15Z"
+  },
+  {
+   "type": "Incident",
+   "severity": "ModerateDelay",
+   "title": "Congestion",
+   "where": "AL255 SB @ MP 5.69",
+   "detail": "Congestion building in the area. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.782916,
+   "lon": -86.67271199999999,
+   "start": "2026-12-01T13:42:45Z",
+   "end": "2026-12-01T14:42:45Z",
+   "updated": "2026-12-01T07:43:11Z"
   }
  ]
 }
