@@ -1,4 +1,61 @@
 {
- "updated": "2026-12-01T10:05:28+00:00",
- "events": []
+ "updated": "2026-12-01T11:05:33+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Overturned Vehicle",
+   "where": "AL227 NB/SB @ MP 32.42",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Marshall",
+   "city": "Guntersville",
+   "lat": 34.37914,
+   "lon": -86.200216,
+   "start": "2026-12-01T10:17:54Z",
+   "end": "2026-12-01T11:17:54Z",
+   "updated": "2026-12-01T04:19:39Z"
+  },
+  {
+   "type": "RoadCondition",
+   "severity": "ModerateDelay",
+   "title": "Fog",
+   "where": "I-65 NB/SB @ MP 336.71",
+   "detail": "Fog building on the roadway. Please use caution when traveling through this area.  n",
+   "county": "Limestone",
+   "city": "Decatur",
+   "lat": 34.581444,
+   "lon": -86.90688,
+   "start": "2026-12-01T10:25:30Z",
+   "end": "2026-12-01T11:25:30Z",
+   "updated": "2026-12-01T04:27:46Z"
+  },
+  {
+   "type": "RoadCondition",
+   "severity": "ModerateDelay",
+   "title": "Fog",
+   "where": "US31 NB/SB @ MP 359.09",
+   "detail": "Fog building in the area. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.616755999999995,
+   "lon": -86.969376,
+   "start": "2026-12-01T10:22:37Z",
+   "end": "2026-12-01T11:22:37Z",
+   "updated": "2026-12-01T04:24:53Z"
+  },
+  {
+   "type": "RoadCondition",
+   "severity": "ModerateDelay",
+   "title": "Fog",
+   "where": "US231 NB/SB @ MP 287.22",
+   "detail": "Fog building in the area. Please use caution when traveling through this area.",
+   "county": "Marshall",
+   "city": "Arab",
+   "lat": 34.330016,
+   "lon": -86.503056,
+   "start": "2026-12-01T10:27:27Z",
+   "end": "2026-12-01T11:27:27Z",
+   "updated": "2026-12-01T04:28:17Z"
+  }
+ ]
 }
