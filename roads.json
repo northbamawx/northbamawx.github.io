@@ -1,19 +1,4 @@
 {
- "updated": "2026-12-02T02:05:27+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL53 NB/SB @ MP 340.31",
-   "detail": "rash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Ardmore",
-   "lat": 34.986472,
-   "lon": -86.81221599999999,
-   "start": "2026-12-02T01:09:43Z",
-   "end": "2026-12-02T03:00:00Z",
-   "updated": "2026-12-02T02:02:25.5564555Z"
-  }
- ]
+ "updated": "2026-12-02T03:05:53+00:00",
+ "events": []
 }
