@@ -1,4 +1,75 @@
 {
- "updated": "2026-12-02T13:05:37+00:00",
- "events": []
+ "updated": "2026-12-02T14:05:35+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB/WB @ MP 80.29",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.766632,
+   "lon": -86.88247199999999,
+   "start": "2026-12-02T13:53:37Z",
+   "end": "2026-12-02T14:53:37Z",
+   "updated": "2026-12-02T07:53:55Z"
+  },
+  {
+   "type": "Incident",
+   "severity": "ModerateDelay",
+   "title": "Congestion",
+   "where": "I-565 EB @ MP 3.68",
+   "detail": "Congestion building in the area. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Huntsville",
+   "lat": 34.642444,
+   "lon": -86.83984,
+   "start": "2026-12-02T13:25:34Z",
+   "end": "2026-12-02T14:25:34Z",
+   "updated": "2026-12-02T07:26:28Z"
+  },
+  {
+   "type": "Incident",
+   "severity": "ModerateDelay",
+   "title": "Congestion",
+   "where": "AL20 WB @ MP 72.2",
+   "detail": "Congestion is building in the area. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Decatur",
+   "lat": 34.628727999999995,
+   "lon": -86.93271999999999,
+   "start": "2026-12-02T13:55:12Z",
+   "end": "2026-12-02T14:55:12Z",
+   "updated": "2026-12-02T07:55:32Z"
+  },
+  {
+   "type": "Incident",
+   "severity": "ModerateDelay",
+   "title": "Congestion",
+   "where": "AL255 SB @ MP 4.99",
+   "detail": "Congestion is building in the area. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.77268,
+   "lon": -86.67293599999999,
+   "start": "2026-12-02T13:37:58Z",
+   "end": "2026-12-02T14:37:58Z",
+   "updated": "2026-12-02T07:38:21Z"
+  },
+  {
+   "type": "Incident",
+   "severity": "ModerateDelay",
+   "title": "Congestion",
+   "where": "US72 EB @ MP 88.09",
+   "detail": "Congestion building in the area. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Madison",
+   "lat": 34.751743999999995,
+   "lon": -86.75144,
+   "start": "2026-12-02T13:49:58Z",
+   "end": "2026-12-02T14:49:58Z",
+   "updated": "2026-12-02T07:50:48Z"
+  }
+ ]
 }
