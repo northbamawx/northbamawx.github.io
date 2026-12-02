@@ -1,47 +1,19 @@
 {
- "updated": "2026-12-02T15:20:33+00:00",
+ "updated": "2026-12-02T16:05:28+00:00",
  "events": [
   {
-   "type": "Crash",
+   "type": "Incident",
    "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "I-65 NB @ MP 299.17",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Cullman",
-   "lat": 34.050612,
-   "lon": -86.86654399999999,
-   "start": "2026-12-02T14:16:40Z",
-   "end": "2026-12-02T15:45:00Z",
-   "updated": "2026-12-02T15:14:04.5601284Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Overturned Vehicle",
-   "where": "AL35 NB/SB @ MP 43.61",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Jackson",
-   "city": "Section",
-   "lat": 34.600804,
-   "lon": -85.992448,
-   "start": "2026-12-02T14:25:48Z",
-   "end": "2026-12-02T15:25:48Z",
-   "updated": "2026-12-02T08:38:19Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL67 NB/SB @ MP 26.6",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "title": "Congestion",
+   "where": "I-65 NB @ MP 334",
+   "detail": "Congestion is building in the area. Please use caution when traveling through this area.",
    "county": "Morgan",
-   "city": "Somerville",
-   "lat": 34.46794,
-   "lon": -86.791232,
-   "start": "2026-12-02T14:19:34Z",
-   "end": "2026-12-02T15:45:00Z",
-   "updated": "2026-12-02T15:19:27.076432Z"
+   "city": "Priceville",
+   "lat": 34.543299999999995,
+   "lon": -86.906064,
+   "start": "2026-12-02T15:56:44Z",
+   "end": "2026-12-02T21:00:00Z",
+   "updated": "2026-12-02T09:57:32Z"
   }
  ]
 }
