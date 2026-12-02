@@ -1,4 +1,19 @@
 {
- "updated": "2026-12-02T06:05:35+00:00",
- "events": []
+ "updated": "2026-12-02T07:05:30+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US31 SB @ MP 370.17",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.769824,
+   "lon": -86.95719199999999,
+   "start": "2026-12-02T06:29:18Z",
+   "end": "2026-12-02T07:29:18Z",
+   "updated": "2026-12-02T00:30:39Z"
+  }
+ ]
 }
