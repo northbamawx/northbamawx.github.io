@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:05:28+00:00",
+ "updated": "2026-12-02T18:05:29+00:00",
  "events": [
   {
    "type": "Incident",
@@ -9,11 +9,11 @@
    "detail": "Congestion is building in the area. Please use caution when traveling through this area.",
    "county": "Morgan",
    "city": "Priceville",
-   "lat": 34.543299999999995,
-   "lon": -86.906064,
+   "lat": 34.524312,
+   "lon": -86.90421599999999,
    "start": "2026-12-02T15:56:44Z",
    "end": "2026-12-02T21:00:00Z",
-   "updated": "2026-12-02T09:57:32Z"
+   "updated": "2026-12-02T17:55:16.8937605Z"
   }
  ]
 }
