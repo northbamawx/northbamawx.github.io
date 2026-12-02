@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:50:30+00:00",
+ "updated": "2026-12-02T15:20:33+00:00",
  "events": [
   {
    "type": "Crash",
@@ -12,8 +12,8 @@
    "lat": 34.050612,
    "lon": -86.86654399999999,
    "start": "2026-12-02T14:16:40Z",
-   "end": "2026-12-02T15:16:40Z",
-   "updated": "2026-12-02T14:25:05.8691251Z"
+   "end": "2026-12-02T15:45:00Z",
+   "updated": "2026-12-02T15:14:04.5601284Z"
   },
   {
    "type": "Crash",
@@ -33,48 +33,6 @@
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "I-565 EB @ MP 5.38",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Huntsville",
-   "lat": 34.652975999999995,
-   "lon": -86.812992,
-   "start": "2026-12-02T14:21:46Z",
-   "end": "2026-12-02T15:21:46Z",
-   "updated": "2026-12-02T14:41:32.9147526Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 80.29",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.766632,
-   "lon": -86.88247199999999,
-   "start": "2026-12-02T13:53:37Z",
-   "end": "2026-12-02T14:53:37Z",
-   "updated": "2026-12-02T07:53:55Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL67 NB/SB @ MP 44.79",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Decatur",
-   "lat": 34.611288,
-   "lon": -87.03124799999999,
-   "start": "2026-12-02T14:28:26Z",
-   "end": "2026-12-02T15:28:26Z",
-   "updated": "2026-12-02T08:37:20Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
    "where": "AL67 NB/SB @ MP 26.6",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Morgan",
@@ -82,36 +40,8 @@
    "lat": 34.46794,
    "lon": -86.791232,
    "start": "2026-12-02T14:19:34Z",
-   "end": "2026-12-02T15:19:34Z",
-   "updated": "2026-12-02T08:20:12Z"
-  },
-  {
-   "type": "Incident",
-   "severity": "ModerateDelay",
-   "title": "Congestion",
-   "where": "I-565 EB @ MP 3.68",
-   "detail": "Congestion building in the area. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Huntsville",
-   "lat": 34.642444,
-   "lon": -86.83984,
-   "start": "2026-12-02T13:25:34Z",
-   "end": "2026-12-02T15:00:00Z",
-   "updated": "2026-12-02T14:25:05.4753891Z"
-  },
-  {
-   "type": "Incident",
-   "severity": "ModerateDelay",
-   "title": "Congestion",
-   "where": "US231 NB @ MP 314.76",
-   "detail": "Congestion building in the area. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.691064,
-   "lon": -86.58075199999999,
-   "start": "2026-12-02T14:13:42Z",
-   "end": "2026-12-02T15:13:42Z",
-   "updated": "2026-12-02T08:14:39Z"
+   "end": "2026-12-02T15:45:00Z",
+   "updated": "2026-12-02T15:19:27.076432Z"
   }
  ]
 }
