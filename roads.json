@@ -1,47 +1,33 @@
 {
- "updated": "2026-12-02T22:05:30+00:00",
+ "updated": "2026-12-02T23:05:28+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231/431 NB @ MP 335.91",
+   "where": "AL24 EB/WB @ MP 53.72",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.749552,
-   "lon": -86.599184,
-   "start": "2026-12-02T21:11:31Z",
-   "end": "2026-12-02T22:11:31Z",
-   "updated": "2026-12-02T15:12:45Z"
+   "county": "Lawrence",
+   "city": "Moulton",
+   "lat": 34.494203999999996,
+   "lon": -87.25883999999999,
+   "start": "2026-12-02T22:14:58Z",
+   "end": "2026-12-02T23:14:58Z",
+   "updated": "2026-12-02T16:15:59Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231 SB @ MP 309.56",
+   "where": "US231 NB/SB @ MP 310.86",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
    "city": "Huntsville",
-   "lat": 34.617352,
-   "lon": -86.567352,
-   "start": "2026-12-02T21:44:08Z",
-   "end": "2026-12-02T22:44:08Z",
-   "updated": "2026-12-02T15:45:22Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 94.89",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.735096,
-   "lon": -86.637104,
-   "start": "2026-12-02T21:20:07Z",
-   "end": "2026-12-02T22:20:07Z",
-   "updated": "2026-12-02T21:34:36.8462464Z"
+   "lat": 34.63644,
+   "lon": -86.567016,
+   "start": "2026-12-02T22:35:59Z",
+   "end": "2026-12-02T23:35:59Z",
+   "updated": "2026-12-02T16:38:07Z"
   }
  ]
 }
