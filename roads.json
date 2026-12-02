@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-02T14:05:35+00:00",
+ "updated": "2026-12-02T14:50:30+00:00",
  "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "I-65 NB @ MP 299.17",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Cullman",
+   "city": "Cullman",
+   "lat": 34.050612,
+   "lon": -86.86654399999999,
+   "start": "2026-12-02T14:16:40Z",
+   "end": "2026-12-02T15:16:40Z",
+   "updated": "2026-12-02T14:25:05.8691251Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Overturned Vehicle",
+   "where": "AL35 NB/SB @ MP 43.61",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Jackson",
+   "city": "Section",
+   "lat": 34.600804,
+   "lon": -85.992448,
+   "start": "2026-12-02T14:25:48Z",
+   "end": "2026-12-02T15:25:48Z",
+   "updated": "2026-12-02T08:38:19Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "I-565 EB @ MP 5.38",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Huntsville",
+   "lat": 34.652975999999995,
+   "lon": -86.812992,
+   "start": "2026-12-02T14:21:46Z",
+   "end": "2026-12-02T15:21:46Z",
+   "updated": "2026-12-02T14:41:32.9147526Z"
+  },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
@@ -16,6 +58,34 @@
    "updated": "2026-12-02T07:53:55Z"
   },
   {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL67 NB/SB @ MP 44.79",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Decatur",
+   "lat": 34.611288,
+   "lon": -87.03124799999999,
+   "start": "2026-12-02T14:28:26Z",
+   "end": "2026-12-02T15:28:26Z",
+   "updated": "2026-12-02T08:37:20Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL67 NB/SB @ MP 26.6",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Somerville",
+   "lat": 34.46794,
+   "lon": -86.791232,
+   "start": "2026-12-02T14:19:34Z",
+   "end": "2026-12-02T15:19:34Z",
+   "updated": "2026-12-02T08:20:12Z"
+  },
+  {
    "type": "Incident",
    "severity": "ModerateDelay",
    "title": "Congestion",
@@ -26,50 +96,22 @@
    "lat": 34.642444,
    "lon": -86.83984,
    "start": "2026-12-02T13:25:34Z",
-   "end": "2026-12-02T14:25:34Z",
-   "updated": "2026-12-02T07:26:28Z"
+   "end": "2026-12-02T15:00:00Z",
+   "updated": "2026-12-02T14:25:05.4753891Z"
   },
   {
    "type": "Incident",
    "severity": "ModerateDelay",
    "title": "Congestion",
-   "where": "AL20 WB @ MP 72.2",
-   "detail": "Congestion is building in the area. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Decatur",
-   "lat": 34.628727999999995,
-   "lon": -86.93271999999999,
-   "start": "2026-12-02T13:55:12Z",
-   "end": "2026-12-02T14:55:12Z",
-   "updated": "2026-12-02T07:55:32Z"
-  },
-  {
-   "type": "Incident",
-   "severity": "ModerateDelay",
-   "title": "Congestion",
-   "where": "AL255 SB @ MP 4.99",
-   "detail": "Congestion is building in the area. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.77268,
-   "lon": -86.67293599999999,
-   "start": "2026-12-02T13:37:58Z",
-   "end": "2026-12-02T14:37:58Z",
-   "updated": "2026-12-02T07:38:21Z"
-  },
-  {
-   "type": "Incident",
-   "severity": "ModerateDelay",
-   "title": "Congestion",
-   "where": "US72 EB @ MP 88.09",
+   "where": "US231 NB @ MP 314.76",
    "detail": "Congestion building in the area. Please use caution when traveling through this area.",
    "county": "Madison",
-   "city": "Madison",
-   "lat": 34.751743999999995,
-   "lon": -86.75144,
-   "start": "2026-12-02T13:49:58Z",
-   "end": "2026-12-02T14:49:58Z",
-   "updated": "2026-12-02T07:50:48Z"
+   "city": "Huntsville",
+   "lat": 34.691064,
+   "lon": -86.58075199999999,
+   "start": "2026-12-02T14:13:42Z",
+   "end": "2026-12-02T15:13:42Z",
+   "updated": "2026-12-02T08:14:39Z"
   }
  ]
 }
