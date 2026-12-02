@@ -1,34 +1,6 @@
 {
- "updated": "2026-12-02T19:14:56+00:00",
+ "updated": "2026-12-02T20:05:30+00:00",
  "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US31 NB/SB @ MP 326.67",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Cullman",
-   "lat": 34.176072,
-   "lon": -86.84447999999999,
-   "start": "2026-12-02T18:47:38Z",
-   "end": "2026-12-02T19:47:38Z",
-   "updated": "2026-12-02T12:57:11Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL67 NB/SB @ MP 35.51",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Priceville",
-   "lat": 34.54036,
-   "lon": -86.91830399999999,
-   "start": "2026-12-02T18:59:09Z",
-   "end": "2026-12-02T19:59:09Z",
-   "updated": "2026-12-02T13:00:07Z"
-  },
   {
    "type": "Incident",
    "severity": "ModerateDelay",
