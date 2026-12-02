@@ -1,4 +1,19 @@
 {
- "updated": "2026-12-02T11:05:29+00:00",
- "events": []
+ "updated": "2026-12-02T12:05:28+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL304 EB/WB",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Tanner",
+   "lat": 34.730564,
+   "lon": -86.957104,
+   "start": "2026-12-02T11:11:48Z",
+   "end": "2026-12-02T12:11:48Z",
+   "updated": "2026-12-02T05:13:43Z"
+  }
+ ]
 }
