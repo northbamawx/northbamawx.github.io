@@ -1,33 +1,4 @@
 {
- "updated": "2026-12-03T17:05:32+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Overturned Vehicle",
-   "where": "AL91 SB @ MP 25.1",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Hanceville",
-   "lat": 34.062568,
-   "lon": -86.768064,
-   "start": "2026-12-03T15:05:23Z",
-   "end": "2026-12-03T17:30:00Z",
-   "updated": "2026-12-03T16:57:22.1091815Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL53 SB @ MP 324.69",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.793628,
-   "lon": -86.66921599999999,
-   "start": "2026-12-03T15:48:10Z",
-   "end": "2026-12-03T17:15:00Z",
-   "updated": "2026-12-03T16:46:39.2562295Z"
-  }
- ]
+ "updated": "2026-12-03T18:05:30+00:00",
+ "events": []
 }
