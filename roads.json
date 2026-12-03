@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:05:29+00:00",
+ "updated": "2026-12-03T14:05:30+00:00",
  "events": [
   {
    "type": "Crash",
@@ -12,22 +12,36 @@
    "lat": 34.801671999999996,
    "lon": -86.676136,
    "start": "2026-12-03T12:40:54Z",
-   "end": "2026-12-03T13:40:54Z",
-   "updated": "2026-12-03T12:56:20.0174584Z"
+   "end": "2026-12-03T14:15:00Z",
+   "updated": "2026-12-03T13:39:01.4013593Z"
   },
   {
-   "type": "Crash",
+   "type": "Incident",
    "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 92.58",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
+   "title": "Congestion",
+   "where": "I-565 EB @ MP 4.08",
+   "detail": "Congestion is building in the area. Please use caution when traveling through this area.",
+   "county": "Limestone",
    "city": "Huntsville",
-   "lat": 34.743412,
-   "lon": -86.674464,
-   "start": "2026-12-03T12:34:56Z",
-   "end": "2026-12-03T13:34:56Z",
-   "updated": "2026-12-03T06:38:01Z"
+   "lat": 34.644847999999996,
+   "lon": -86.834008,
+   "start": "2026-12-03T13:19:52Z",
+   "end": "2026-12-03T14:19:52Z",
+   "updated": "2026-12-03T07:20:14Z"
+  },
+  {
+   "type": "Incident",
+   "severity": "ModerateDelay",
+   "title": "Congestion",
+   "where": "US72 EB @ MP 87.99",
+   "detail": "Congestion building in the area. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Madison",
+   "lat": 34.751732,
+   "lon": -86.752224,
+   "start": "2026-12-03T13:41:20Z",
+   "end": "2026-12-03T14:41:20Z",
+   "updated": "2026-12-03T07:42:46Z"
   }
  ]
 }
