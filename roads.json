@@ -1,19 +1,33 @@
 {
- "updated": "2026-12-03T10:05:36+00:00",
+ "updated": "2026-12-03T11:05:30+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL91 NB/SB @ MP 31.85",
+   "title": "Overturned Vehicle",
+   "where": "AL157 NB/SB @ MP 5.11",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Cullman",
-   "city": "Holly Pond",
-   "lat": 34.117328,
-   "lon": -86.685696,
-   "start": "2026-12-03T09:27:01Z",
-   "end": "2026-12-03T10:27:01Z",
-   "updated": "2026-12-03T03:28:23Z"
+   "city": "Cullman",
+   "lat": 34.206475999999995,
+   "lon": -86.859392,
+   "start": "2026-12-03T10:15:12Z",
+   "end": "2026-12-03T11:15:12Z",
+   "updated": "2026-12-03T04:16:41Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL255 NB/SB @ MP 2.9",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.74288,
+   "lon": -86.67,
+   "start": "2026-12-03T10:08:32Z",
+   "end": "2026-12-03T11:08:32Z",
+   "updated": "2026-12-03T04:09:49Z"
   }
  ]
 }
