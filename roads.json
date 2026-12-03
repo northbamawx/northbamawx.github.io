@@ -1,4 +1,33 @@
 {
- "updated": "2026-12-03T12:05:29+00:00",
- "events": []
+ "updated": "2026-12-03T13:05:29+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL53 NB/SB @ MP 325.39",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Monrovia",
+   "lat": 34.801671999999996,
+   "lon": -86.676136,
+   "start": "2026-12-03T12:40:54Z",
+   "end": "2026-12-03T13:40:54Z",
+   "updated": "2026-12-03T12:56:20.0174584Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB/WB @ MP 92.58",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.743412,
+   "lon": -86.674464,
+   "start": "2026-12-03T12:34:56Z",
+   "end": "2026-12-03T13:34:56Z",
+   "updated": "2026-12-03T06:38:01Z"
+  }
+ ]
 }
