@@ -1,19 +1,33 @@
 {
- "updated": "2026-12-03T19:05:31+00:00",
+ "updated": "2026-12-03T20:05:32+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231/431 NB/SB @ MP 344.04",
+   "where": "US72 EB/WB @ MP 34.28",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Lauderdale",
+   "city": "Florence",
+   "lat": 34.819432,
+   "lon": -87.65736799999999,
+   "start": "2026-12-03T19:10:59Z",
+   "end": "2026-12-03T20:10:59Z",
+   "updated": "2026-12-03T13:19:04Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 WB @ MP 89.29",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
-   "city": "Meridianville",
-   "lat": 34.863684,
-   "lon": -86.571248,
-   "start": "2026-12-03T18:38:00Z",
-   "end": "2026-12-03T19:38:00Z",
-   "updated": "2026-12-03T18:55:04.9752825Z"
+   "city": "Madison",
+   "lat": 34.756112,
+   "lon": -86.7308,
+   "start": "2026-12-03T19:22:53Z",
+   "end": "2026-12-03T20:22:53Z",
+   "updated": "2026-12-03T19:37:55.7794817Z"
   }
  ]
 }
