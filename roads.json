@@ -1,47 +1,33 @@
 {
- "updated": "2026-12-03T14:05:30+00:00",
+ "updated": "2026-12-03T15:05:31+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL53 NB/SB @ MP 325.39",
+   "where": "AL68 EB/WB @ MP 18",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Monrovia",
-   "lat": 34.801671999999996,
-   "lon": -86.676136,
-   "start": "2026-12-03T12:40:54Z",
-   "end": "2026-12-03T14:15:00Z",
-   "updated": "2026-12-03T13:39:01.4013593Z"
+   "county": "DeKalb",
+   "city": "Collinsville",
+   "lat": 34.274388,
+   "lon": -85.877768,
+   "start": "2026-12-03T13:42:48Z",
+   "end": "2026-12-03T15:15:00Z",
+   "updated": "2026-12-03T14:43:31.586077Z"
   },
   {
-   "type": "Incident",
+   "type": "Crash",
    "severity": "ModerateDelay",
-   "title": "Congestion",
-   "where": "I-565 EB @ MP 4.08",
-   "detail": "Congestion is building in the area. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Huntsville",
-   "lat": 34.644847999999996,
-   "lon": -86.834008,
-   "start": "2026-12-03T13:19:52Z",
-   "end": "2026-12-03T14:19:52Z",
-   "updated": "2026-12-03T07:20:14Z"
-  },
-  {
-   "type": "Incident",
-   "severity": "ModerateDelay",
-   "title": "Congestion",
-   "where": "US72 EB @ MP 87.99",
-   "detail": "Congestion building in the area. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Madison",
-   "lat": 34.751732,
-   "lon": -86.752224,
-   "start": "2026-12-03T13:41:20Z",
-   "end": "2026-12-03T14:41:20Z",
-   "updated": "2026-12-03T07:42:46Z"
+   "title": "Moderate Crash",
+   "where": "AL205 NB/SB @ MP 3.19",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Marshall",
+   "city": "Boaz",
+   "lat": 34.19844,
+   "lon": -86.165688,
+   "start": "2026-12-03T14:15:20Z",
+   "end": "2026-12-03T15:15:20Z",
+   "updated": "2026-12-03T08:16:09Z"
   }
  ]
 }
