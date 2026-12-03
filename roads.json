@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:05:30+00:00",
+ "updated": "2026-12-03T17:05:32+00:00",
  "events": [
   {
    "type": "Crash",
@@ -12,8 +12,8 @@
    "lat": 34.062568,
    "lon": -86.768064,
    "start": "2026-12-03T15:05:23Z",
-   "end": "2026-12-03T16:05:23Z",
-   "updated": "2026-12-03T09:56:41Z"
+   "end": "2026-12-03T17:30:00Z",
+   "updated": "2026-12-03T16:57:22.1091815Z"
   },
   {
    "type": "Crash",
@@ -26,22 +26,8 @@
    "lat": 34.793628,
    "lon": -86.66921599999999,
    "start": "2026-12-03T15:48:10Z",
-   "end": "2026-12-03T16:48:10Z",
-   "updated": "2026-12-03T09:49:04Z"
-  },
-  {
-   "type": "Incident",
-   "severity": "ModerateDelay",
-   "title": "Debris",
-   "where": "AL35 NB/SB @ MP 52.7",
-   "detail": "Debris with lane blockage. Please use caution when traveling through this area.",
-   "county": "Jackson",
-   "city": "Scottsboro",
-   "lat": 34.675959999999996,
-   "lon": -86.061984,
-   "start": "2026-12-03T14:42:19Z",
-   "end": "2026-12-03T16:30:00Z",
-   "updated": "2026-12-03T15:58:29.735583Z"
+   "end": "2026-12-03T17:15:00Z",
+   "updated": "2026-12-03T16:46:39.2562295Z"
   }
  ]
 }
