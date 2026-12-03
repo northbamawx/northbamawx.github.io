@@ -1,61 +1,33 @@
 {
- "updated": "2026-12-03T01:05:28+00:00",
+ "updated": "2026-12-03T02:05:30+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 36.51",
+   "where": "US43 NB/SB @ MP 294.79",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lauderdale",
-   "city": "Florence",
-   "lat": 34.83142,
-   "lon": -87.621032,
-   "start": "2026-12-03T00:44:00Z",
-   "end": "2026-12-03T01:44:00Z",
-   "updated": "2026-12-02T18:44:46Z"
+   "county": "Franklin",
+   "city": "Russellville",
+   "lat": 34.49968,
+   "lon": -87.71911999999999,
+   "start": "2026-12-03T01:48:43Z",
+   "end": "2026-12-03T02:48:43Z",
+   "updated": "2026-12-02T19:49:46Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL33 SB @ MP 17.2",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lawrence",
-   "city": "Moulton",
-   "lat": 34.370771999999995,
-   "lon": -87.324664,
-   "start": "2026-12-03T00:44:35Z",
-   "end": "2026-12-03T01:44:35Z",
-   "updated": "2026-12-02T18:45:32Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 EB @ MP 102.09",
+   "where": "US231 NB @ MP 316.55",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
    "city": "Huntsville",
-   "lat": 34.773472,
-   "lon": -86.538952,
-   "start": "2026-12-03T00:24:21Z",
-   "end": "2026-12-03T01:24:21Z",
-   "updated": "2026-12-02T18:25:21Z"
-  },
-  {
-   "type": "Incident",
-   "severity": "ModerateDelay",
-   "title": "Debris",
-   "where": "US43 NB/SB",
-   "detail": "Debris in area. Please use caution when Traveling through this area.",
-   "county": "Lauderdale",
-   "city": "Killen",
-   "lat": 34.868752,
-   "lon": -87.54319199999999,
-   "start": "2026-12-03T00:25:34Z",
-   "end": "2026-12-03T01:25:34Z",
-   "updated": "2026-12-03T00:35:53.8069976Z"
+   "lat": 34.715472,
+   "lon": -86.59134399999999,
+   "start": "2026-12-03T01:10:38Z",
+   "end": "2026-12-03T02:10:38Z",
+   "updated": "2026-12-02T19:12:16Z"
   }
  ]
 }
