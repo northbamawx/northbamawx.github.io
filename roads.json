@@ -1,33 +1,4 @@
 {
- "updated": "2026-12-03T11:05:30+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Overturned Vehicle",
-   "where": "AL157 NB/SB @ MP 5.11",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Cullman",
-   "lat": 34.206475999999995,
-   "lon": -86.859392,
-   "start": "2026-12-03T10:15:12Z",
-   "end": "2026-12-03T11:15:12Z",
-   "updated": "2026-12-03T04:16:41Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL255 NB/SB @ MP 2.9",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.74288,
-   "lon": -86.67,
-   "start": "2026-12-03T10:08:32Z",
-   "end": "2026-12-03T11:08:32Z",
-   "updated": "2026-12-03T04:09:49Z"
-  }
- ]
+ "updated": "2026-12-03T12:05:29+00:00",
+ "events": []
 }
