@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-03T03:05:29+00:00",
+ "updated": "2026-12-03T04:05:29+00:00",
  "events": [
   {
-   "type": "Incident",
-   "severity": "MinorDelay",
-   "title": "Debris",
-   "where": "US72 EB @ MP 113.37",
-   "detail": "Debris in area. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Gurley",
-   "lat": 34.695156,
-   "lon": -86.373616,
-   "start": "2026-12-03T02:11:35Z",
-   "end": "2026-12-03T03:11:35Z",
-   "updated": "2026-12-02T20:12:31Z"
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL127 NB/SB @ MP 2.2",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.8514,
+   "lon": -86.97391999999999,
+   "start": "2026-12-03T04:01:16Z",
+   "end": "2026-12-03T05:01:16Z",
+   "updated": "2026-12-02T22:02:56Z"
   }
  ]
 }
