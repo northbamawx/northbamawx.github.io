@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-03T20:05:32+00:00",
+ "updated": "2026-12-03T21:05:39+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 34.28",
+   "where": "AL101 NB/SB @ MP 28.3",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Lauderdale",
-   "city": "Florence",
-   "lat": 34.819432,
-   "lon": -87.65736799999999,
-   "start": "2026-12-03T19:10:59Z",
-   "end": "2026-12-03T20:10:59Z",
-   "updated": "2026-12-03T13:19:04Z"
+   "city": "Elgin",
+   "lat": 34.849004,
+   "lon": -87.391048,
+   "start": "2026-12-03T20:53:10Z",
+   "end": "2026-12-03T21:53:10Z",
+   "updated": "2026-12-03T14:54:42Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 WB @ MP 89.29",
+   "where": "US231 NB @ MP 315.75",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
-   "city": "Madison",
-   "lat": 34.756112,
-   "lon": -86.7308,
-   "start": "2026-12-03T19:22:53Z",
-   "end": "2026-12-03T20:22:53Z",
-   "updated": "2026-12-03T19:37:55.7794817Z"
+   "city": "Huntsville",
+   "lat": 34.705188,
+   "lon": -86.58824,
+   "start": "2026-12-03T20:59:14Z",
+   "end": "2026-12-03T21:59:14Z",
+   "updated": "2026-12-03T15:00:48Z"
   }
  ]
 }
