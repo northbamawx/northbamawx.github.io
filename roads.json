@@ -1,33 +1,19 @@
 {
- "updated": "2026-12-03T02:05:30+00:00",
+ "updated": "2026-12-03T03:05:29+00:00",
  "events": [
   {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US43 NB/SB @ MP 294.79",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Franklin",
-   "city": "Russellville",
-   "lat": 34.49968,
-   "lon": -87.71911999999999,
-   "start": "2026-12-03T01:48:43Z",
-   "end": "2026-12-03T02:48:43Z",
-   "updated": "2026-12-02T19:49:46Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US231 NB @ MP 316.55",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "type": "Incident",
+   "severity": "MinorDelay",
+   "title": "Debris",
+   "where": "US72 EB @ MP 113.37",
+   "detail": "Debris in area. Please use caution when traveling through this area.",
    "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.715472,
-   "lon": -86.59134399999999,
-   "start": "2026-12-03T01:10:38Z",
-   "end": "2026-12-03T02:10:38Z",
-   "updated": "2026-12-02T19:12:16Z"
+   "city": "Gurley",
+   "lat": 34.695156,
+   "lon": -86.373616,
+   "start": "2026-12-03T02:11:35Z",
+   "end": "2026-12-03T03:11:35Z",
+   "updated": "2026-12-02T20:12:31Z"
   }
  ]
 }
