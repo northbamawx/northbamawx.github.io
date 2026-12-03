@@ -1,33 +1,19 @@
 {
- "updated": "2026-12-03T15:05:31+00:00",
+ "updated": "2026-12-03T15:37:52+00:00",
  "events": [
   {
-   "type": "Crash",
+   "type": "Incident",
    "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL68 EB/WB @ MP 18",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "DeKalb",
-   "city": "Collinsville",
-   "lat": 34.274388,
-   "lon": -85.877768,
-   "start": "2026-12-03T13:42:48Z",
-   "end": "2026-12-03T15:15:00Z",
-   "updated": "2026-12-03T14:43:31.586077Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL205 NB/SB @ MP 3.19",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Marshall",
-   "city": "Boaz",
-   "lat": 34.19844,
-   "lon": -86.165688,
-   "start": "2026-12-03T14:15:20Z",
-   "end": "2026-12-03T15:15:20Z",
-   "updated": "2026-12-03T08:16:09Z"
+   "title": "Debris",
+   "where": "AL35 NB/SB @ MP 52.7",
+   "detail": "Debris with lane blockage. Please use caution when traveling through this area.",
+   "county": "Jackson",
+   "city": "Scottsboro",
+   "lat": 34.675959999999996,
+   "lon": -86.061984,
+   "start": "2026-12-03T14:42:19Z",
+   "end": "2026-12-03T15:42:19Z",
+   "updated": "2026-12-03T09:06:27Z"
   }
  ]
 }
