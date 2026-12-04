@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-04T16:05:30+00:00",
+ "updated": "2026-12-04T17:05:31+00:00",
  "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "I-65 SB @ MP 312",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Cullman",
+   "city": "Cullman",
+   "lat": 34.22924,
+   "lon": -86.878272,
+   "start": "2026-12-04T16:31:38Z",
+   "end": "2026-12-04T17:31:38Z",
+   "updated": "2026-12-04T10:32:53Z"
+  },
   {
    "type": "Crash",
    "severity": "MajorDelay",
@@ -12,22 +26,50 @@
    "lat": 34.713007999999995,
    "lon": -85.554296,
    "start": "2026-12-04T05:28:59Z",
-   "end": "2026-12-04T17:00:00Z",
-   "updated": "2026-12-04T15:58:00.4632667Z"
+   "end": "2026-12-04T19:00:00Z",
+   "updated": "2026-12-04T16:57:44.8319654Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231/431 SB @ MP 339.05",
+   "where": "US72 EB/WB @ MP 32.62",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Lauderdale",
+   "city": "Florence",
+   "lat": 34.800312,
+   "lon": -87.668944,
+   "start": "2026-12-04T16:11:28Z",
+   "end": "2026-12-04T17:11:28Z",
+   "updated": "2026-12-04T10:13:16Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US231 SB @ MP 316.85",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
    "city": "Huntsville",
-   "lat": 34.792851999999996,
-   "lon": -86.577608,
-   "start": "2026-12-04T15:07:36Z",
-   "end": "2026-12-04T16:07:36Z",
-   "updated": "2026-12-04T09:11:15Z"
+   "lat": 34.719412,
+   "lon": -86.59272,
+   "start": "2026-12-04T16:27:51Z",
+   "end": "2026-12-04T17:27:51Z",
+   "updated": "2026-12-04T10:32:11Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US231 NB @ MP 302.74",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Lacey Spring",
+   "lat": 34.525096,
+   "lon": -86.588824,
+   "start": "2026-12-04T16:28:26Z",
+   "end": "2026-12-04T17:28:26Z",
+   "updated": "2026-12-04T10:47:58Z"
   }
  ]
 }
