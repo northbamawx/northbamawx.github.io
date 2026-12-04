@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:05:31+00:00",
+ "updated": "2026-12-04T15:05:32+00:00",
  "events": [
   {
    "type": "Crash",
@@ -12,64 +12,8 @@
    "lat": 34.713007999999995,
    "lon": -85.554296,
    "start": "2026-12-04T05:28:59Z",
-   "end": "2026-12-04T15:00:00Z",
-   "updated": "2026-12-04T13:08:22.9546469Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Overturned Vehicle",
-   "where": "I-65 NB/SB @ MP 340",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Decatur",
-   "lat": 34.63408,
-   "lon": -86.90229599999999,
-   "start": "2026-12-04T13:18:48Z",
-   "end": "2026-12-04T14:18:48Z",
-   "updated": "2026-12-04T13:40:58.8745016Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "I-565 WB @ MP 17.12",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.719716,
-   "lon": -86.62681599999999,
-   "start": "2026-12-04T13:17:34Z",
-   "end": "2026-12-04T14:17:34Z",
-   "updated": "2026-12-04T14:02:53.6945804Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US231/431 NB/SB @ MP 350.9",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "HazelGreen",
-   "lat": 34.961507999999995,
-   "lon": -86.568232,
-   "start": "2026-12-04T13:25:56Z",
-   "end": "2026-12-04T14:25:56Z",
-   "updated": "2026-12-04T07:41:32Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US431 NB/SB @ MP 290.8",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Marshall",
-   "city": "Albertville",
-   "lat": 34.298944,
-   "lon": -86.269536,
-   "start": "2026-12-04T13:56:18Z",
-   "end": "2026-12-04T14:56:18Z",
-   "updated": "2026-12-04T07:59:47Z"
+   "end": "2026-12-04T16:00:00Z",
+   "updated": "2026-12-04T14:57:45.3195691Z"
   },
   {
    "type": "Crash",
@@ -82,22 +26,22 @@
    "lat": 34.446204,
    "lon": -86.75424799999999,
    "start": "2026-12-04T13:58:51Z",
-   "end": "2026-12-04T14:58:51Z",
-   "updated": "2026-12-04T07:59:13Z"
+   "end": "2026-12-04T15:15:00Z",
+   "updated": "2026-12-04T14:46:40.1024474Z"
   },
   {
    "type": "Incident",
    "severity": "ModerateDelay",
-   "title": "Congestion",
-   "where": "I-565 EB @ MP 5.28",
-   "detail": "Congestion is building in the area. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Huntsville",
-   "lat": 34.651852,
-   "lon": -86.815784,
-   "start": "2026-12-04T13:49:30Z",
-   "end": "2026-12-04T14:49:30Z",
-   "updated": "2026-12-04T07:49:48Z"
+   "title": "Debris",
+   "where": "AL133 NB/SB @ MP 11.98",
+   "detail": "Debris with lane blockage. Please use caution when traveling through this area.",
+   "county": "Lauderdale",
+   "city": "Florence",
+   "lat": 34.843931999999995,
+   "lon": -87.6494,
+   "start": "2026-12-04T14:20:21Z",
+   "end": "2026-12-04T15:20:21Z",
+   "updated": "2026-12-04T08:20:42Z"
   }
  ]
 }
