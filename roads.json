@@ -1,47 +1,33 @@
 {
- "updated": "2026-12-04T20:05:32+00:00",
+ "updated": "2026-12-04T21:05:31+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 WB @ MP 75.38",
+   "title": "Overturned Vehicle",
+   "where": "AL101 NB/SB @ MP 13.68",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.787884,
-   "lon": -86.962536,
-   "start": "2026-12-04T19:27:30Z",
-   "end": "2026-12-04T20:27:30Z",
-   "updated": "2026-12-04T13:28:44Z"
+   "county": "Lawrence",
+   "city": "Hatton",
+   "lat": 34.649208,
+   "lon": -87.408408,
+   "start": "2026-12-04T19:16:37Z",
+   "end": "2026-12-04T21:30:00Z",
+   "updated": "2026-12-04T20:35:37.2008735Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231/431 NB/SB @ MP 343.94",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "where": "US72 WB @ MP 89.29",
+   "detail": "Crash with lane blockage. Please use cation when traveling through this area.",
    "county": "Madison",
-   "city": "Meridianville",
-   "lat": 34.863431999999996,
-   "lon": -86.571168,
-   "start": "2026-12-04T18:37:38Z",
-   "end": "2026-12-04T20:30:00Z",
-   "updated": "2026-12-04T19:57:37.7616211Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US231 NB @ MP 316.85",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.719372,
-   "lon": -86.591976,
-   "start": "2026-12-04T19:21:16Z",
-   "end": "2026-12-04T20:21:16Z",
-   "updated": "2026-12-04T13:33:35Z"
+   "city": "Madison",
+   "lat": 34.75602,
+   "lon": -86.730632,
+   "start": "2026-12-04T20:57:13Z",
+   "end": "2026-12-04T21:57:13Z",
+   "updated": "2026-12-04T15:00:26Z"
   }
  ]
 }
