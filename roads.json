@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-04T21:05:31+00:00",
+ "updated": "2026-12-04T22:05:33+00:00",
  "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Overturned Vehicle",
-   "where": "AL101 NB/SB @ MP 13.68",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lawrence",
-   "city": "Hatton",
-   "lat": 34.649208,
-   "lon": -87.408408,
-   "start": "2026-12-04T19:16:37Z",
-   "end": "2026-12-04T21:30:00Z",
-   "updated": "2026-12-04T20:35:37.2008735Z"
-  },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
@@ -26,8 +12,36 @@
    "lat": 34.75602,
    "lon": -86.730632,
    "start": "2026-12-04T20:57:13Z",
-   "end": "2026-12-04T21:57:13Z",
-   "updated": "2026-12-04T15:00:26Z"
+   "end": "2026-12-04T22:30:00Z",
+   "updated": "2026-12-04T21:57:10.03548Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL67 NB/SB @ MP 40",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Decatur",
+   "lat": 34.560227999999995,
+   "lon": -86.990624,
+   "start": "2026-12-04T21:02:28Z",
+   "end": "2026-12-04T22:20:00Z",
+   "updated": "2026-12-04T22:02:35.8831033Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL36 EB/WB @ MP 36.05",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Valhermoso Spngs",
+   "lat": 34.473712,
+   "lon": -86.69559199999999,
+   "start": "2026-12-04T21:28:37Z",
+   "end": "2026-12-04T22:28:37Z",
+   "updated": "2026-12-04T15:30:30Z"
   }
  ]
 }
