@@ -1,4 +1,19 @@
 {
- "updated": "2026-12-04T05:05:37+00:00",
- "events": []
+ "updated": "2026-12-04T06:05:37+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Overturned Vehicle",
+   "where": "I-59 NB @ MP 241.01",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "DeKalb",
+   "city": "Valley Head",
+   "lat": 34.712095999999995,
+   "lon": -85.555312,
+   "start": "2026-12-04T05:28:59Z",
+   "end": "2026-12-04T06:28:59Z",
+   "updated": "2026-12-03T23:30:04Z"
+  }
+ ]
 }
