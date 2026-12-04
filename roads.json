@@ -1,19 +1,33 @@
 {
- "updated": "2026-12-03T23:05:42+00:00",
+ "updated": "2026-12-04T00:05:31+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL35 NB/SB @ MP 49.71",
+   "where": "US43 NB/SB @ MP 297.73",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Jackson",
-   "city": "Scottsboro",
-   "lat": 34.664919999999995,
-   "lon": -86.017288,
-   "start": "2026-12-03T22:49:36Z",
-   "end": "2026-12-03T23:49:36Z",
-   "updated": "2026-12-03T16:50:41Z"
+   "county": "Franklin",
+   "city": "Russellville",
+   "lat": 34.539272,
+   "lon": -87.70927999999999,
+   "start": "2026-12-03T23:29:52Z",
+   "end": "2026-12-04T00:29:52Z",
+   "updated": "2026-12-03T17:31:07Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US43 NB/SB @ MP 297.32",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Franklin",
+   "city": "Russellville",
+   "lat": 34.534535999999996,
+   "lon": -87.71408799999999,
+   "start": "2026-12-03T23:32:22Z",
+   "end": "2026-12-04T00:32:22Z",
+   "updated": "2026-12-03T17:33:50Z"
   },
   {
    "type": "Crash",
@@ -26,64 +40,106 @@
    "lat": 34.831756,
    "lon": -87.31927999999999,
    "start": "2026-12-03T22:07:25Z",
-   "end": "2026-12-03T23:07:25Z",
-   "updated": "2026-12-03T16:10:28Z"
+   "end": "2026-12-04T00:45:00Z",
+   "updated": "2026-12-03T23:18:54.9053042Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL304 EB/WB",
+   "where": "US31 NB @ MP 359.29",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Limestone",
-   "city": "Tanner",
-   "lat": 34.731356,
-   "lon": -86.957104,
-   "start": "2026-12-03T22:39:31Z",
-   "end": "2026-12-03T23:39:31Z",
-   "updated": "2026-12-03T16:40:15Z"
+   "city": "Athens",
+   "lat": 34.619048,
+   "lon": -86.966672,
+   "start": "2026-12-03T23:17:47Z",
+   "end": "2026-12-04T00:17:47Z",
+   "updated": "2026-12-03T17:21:28Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231 NB/SB @ MP 309.46",
+   "where": "I-565 WB @ MP 15.09",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
    "city": "Huntsville",
-   "lat": 34.616096,
-   "lon": -86.56724,
-   "start": "2026-12-03T22:33:46Z",
-   "end": "2026-12-03T23:33:46Z",
-   "updated": "2026-12-03T16:36:43Z"
+   "lat": 34.711608,
+   "lon": -86.660416,
+   "start": "2026-12-03T23:52:40Z",
+   "end": "2026-12-04T00:52:40Z",
+   "updated": "2026-12-03T17:58:10Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231 NB @ MP 315.75",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "where": "I-565 WB @ MP 10.97",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area,.",
    "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.704352,
-   "lon": -86.587784,
-   "start": "2026-12-03T22:42:54Z",
-   "end": "2026-12-03T23:42:54Z",
-   "updated": "2026-12-03T16:44:08Z"
+   "city": "Madison",
+   "lat": 34.685604,
+   "lon": -86.72513599999999,
+   "start": "2026-12-03T23:06:51Z",
+   "end": "2026-12-04T00:06:51Z",
+   "updated": "2026-12-03T23:18:54.9320055Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "I-565 EB @ MP 17.12",
+   "where": "US231 NB @ MP 315.85",
+   "detail": "Crash with lane blockage. Please use cation when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.706336,
+   "lon": -86.589016,
+   "start": "2026-12-03T23:27:17Z",
+   "end": "2026-12-04T00:27:17Z",
+   "updated": "2026-12-03T17:28:32Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US231 NB @ MP 316.55",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
    "city": "Huntsville",
-   "lat": 34.719823999999996,
-   "lon": -86.626224,
-   "start": "2026-12-03T22:54:57Z",
-   "end": "2026-12-03T23:54:57Z",
-   "updated": "2026-12-03T16:58:05Z"
+   "lat": 34.715776,
+   "lon": -86.59149599999999,
+   "start": "2026-12-03T23:48:58Z",
+   "end": "2026-12-04T00:48:58Z",
+   "updated": "2026-12-03T17:51:23Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US231/431 NB @ MP 342.63",
+   "detail": "Crash with lane blockage. please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Meridianville",
+   "lat": 34.843348,
+   "lon": -86.571416,
+   "start": "2026-12-03T23:45:47Z",
+   "end": "2026-12-04T00:45:47Z",
+   "updated": "2026-12-03T17:46:57Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL67 NB/SB @ MP 30.4",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Somerville",
+   "lat": 34.496192,
+   "lon": -86.84711999999999,
+   "start": "2026-12-03T23:41:35Z",
+   "end": "2026-12-04T00:41:35Z",
+   "updated": "2026-12-03T17:42:33Z"
   },
   {
    "type": "Crash",
@@ -96,8 +152,8 @@
    "lat": 34.440444,
    "lon": -86.941408,
    "start": "2026-12-03T22:34:09Z",
-   "end": "2026-12-03T23:34:09Z",
-   "updated": "2026-12-03T16:35:17Z"
+   "end": "2026-12-04T00:15:00Z",
+   "updated": "2026-12-03T23:29:45.1583913Z"
   },
   {
    "type": "Incident",
@@ -110,8 +166,8 @@
    "lat": 34.628292,
    "lon": -86.906656,
    "start": "2026-12-03T22:21:32Z",
-   "end": "2026-12-03T23:21:32Z",
-   "updated": "2026-12-03T16:24:01Z"
+   "end": "2026-12-04T00:15:00Z",
+   "updated": "2026-12-03T23:24:18.6516239Z"
   }
  ]
 }
