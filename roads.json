@@ -1,19 +1,33 @@
 {
- "updated": "2026-12-04T02:05:30+00:00",
+ "updated": "2026-12-04T03:05:38+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL168 EB/WB",
+   "where": "US43 NB/SB @ MP 300.42",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Marshall",
-   "city": "Douglas",
-   "lat": 34.17406,
-   "lon": -86.323336,
-   "start": "2026-12-04T00:38:28Z",
-   "end": "2026-12-04T02:45:00Z",
-   "updated": "2026-12-04T01:34:34.423779Z"
+   "county": "Colbert",
+   "city": "Littleville",
+   "lat": 34.57028,
+   "lon": -87.68396,
+   "start": "2026-12-04T02:12:12Z",
+   "end": "2026-12-04T03:12:12Z",
+   "updated": "2026-12-03T20:13:42Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL40 EB/WB @ MP 5.5",
+   "detail": "Crash with lane blockage. please use caution when traveling through this area.",
+   "county": "Jackson",
+   "city": "Dutton",
+   "lat": 34.631028,
+   "lon": -85.900392,
+   "start": "2026-12-04T02:53:10Z",
+   "end": "2026-12-04T03:53:10Z",
+   "updated": "2026-12-03T20:54:35Z"
   }
  ]
 }
