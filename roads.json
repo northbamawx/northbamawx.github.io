@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:05:32+00:00",
+ "updated": "2026-12-04T16:05:30+00:00",
  "events": [
   {
    "type": "Crash",
@@ -12,36 +12,22 @@
    "lat": 34.713007999999995,
    "lon": -85.554296,
    "start": "2026-12-04T05:28:59Z",
-   "end": "2026-12-04T16:00:00Z",
-   "updated": "2026-12-04T14:57:45.3195691Z"
+   "end": "2026-12-04T17:00:00Z",
+   "updated": "2026-12-04T15:58:00.4632667Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL36 EB/WB @ MP 31.95",
+   "where": "US231/431 SB @ MP 339.05",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Hartselle",
-   "lat": 34.446204,
-   "lon": -86.75424799999999,
-   "start": "2026-12-04T13:58:51Z",
-   "end": "2026-12-04T15:15:00Z",
-   "updated": "2026-12-04T14:46:40.1024474Z"
-  },
-  {
-   "type": "Incident",
-   "severity": "ModerateDelay",
-   "title": "Debris",
-   "where": "AL133 NB/SB @ MP 11.98",
-   "detail": "Debris with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lauderdale",
-   "city": "Florence",
-   "lat": 34.843931999999995,
-   "lon": -87.6494,
-   "start": "2026-12-04T14:20:21Z",
-   "end": "2026-12-04T15:20:21Z",
-   "updated": "2026-12-04T08:20:42Z"
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.792851999999996,
+   "lon": -86.577608,
+   "start": "2026-12-04T15:07:36Z",
+   "end": "2026-12-04T16:07:36Z",
+   "updated": "2026-12-04T09:11:15Z"
   }
  ]
 }
