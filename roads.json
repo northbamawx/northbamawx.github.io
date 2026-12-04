@@ -1,33 +1,47 @@
 {
- "updated": "2026-12-04T12:05:31+00:00",
+ "updated": "2026-12-04T13:05:39+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "MajorDelay",
    "title": "Overturned Vehicle",
-   "where": "I-59 NB @ MP 241.01",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "where": "I-59 NB @ MP 239",
+   "detail": "Crash with northbound road closure. Detour: US 11.",
    "county": "DeKalb",
    "city": "Valley Head",
-   "lat": 34.712095999999995,
-   "lon": -85.555312,
+   "lat": 34.69668,
+   "lon": -85.568912,
    "start": "2026-12-04T05:28:59Z",
-   "end": "2026-12-04T13:00:00Z",
-   "updated": "2026-12-04T11:49:09.9343338Z"
+   "end": "2026-12-04T15:00:00Z",
+   "updated": "2026-12-04T13:02:57.9911392Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL157 NB/SB @ MP 38.53",
+   "where": "US72 EB/WB @ MP 71.48",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lawrence",
-   "city": "Moulton",
-   "lat": 34.498908,
-   "lon": -87.28272,
-   "start": "2026-12-04T09:51:41Z",
-   "end": "2026-12-04T12:30:00Z",
-   "updated": "2026-12-04T11:42:56.8981301Z"
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.791208,
+   "lon": -87.030256,
+   "start": "2026-12-04T12:29:40Z",
+   "end": "2026-12-04T13:29:40Z",
+   "updated": "2026-12-04T06:39:51Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB/WB @ MP 71.18",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.791596,
+   "lon": -87.036552,
+   "start": "2026-12-04T12:20:21Z",
+   "end": "2026-12-04T13:20:21Z",
+   "updated": "2026-12-04T06:57:26Z"
   }
  ]
 }
