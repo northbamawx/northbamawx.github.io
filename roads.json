@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:05:29+00:00",
+ "updated": "2026-12-04T08:05:29+00:00",
  "events": [
   {
    "type": "Crash",
@@ -12,22 +12,8 @@
    "lat": 34.712095999999995,
    "lon": -85.555312,
    "start": "2026-12-04T05:28:59Z",
-   "end": "2026-12-04T07:30:00Z",
-   "updated": "2026-12-04T06:27:20.8689718Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "I-65 SB @ MP 318",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Falkville",
-   "lat": 34.314879999999995,
-   "lon": -86.90187999999999,
-   "start": "2026-12-04T06:46:24Z",
-   "end": "2026-12-04T07:46:24Z",
-   "updated": "2026-12-04T00:47:42Z"
+   "end": "2026-12-04T08:30:00Z",
+   "updated": "2026-12-04T07:27:50.3220837Z"
   }
  ]
 }
