@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-04T03:05:38+00:00",
+ "updated": "2026-12-04T04:05:30+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US43 NB/SB @ MP 300.42",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Colbert",
-   "city": "Littleville",
-   "lat": 34.57028,
-   "lon": -87.68396,
-   "start": "2026-12-04T02:12:12Z",
-   "end": "2026-12-04T03:12:12Z",
-   "updated": "2026-12-03T20:13:42Z"
+   "where": "US72 EB/WB @ MP 31.76",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area,.",
+   "county": "Lauderdale",
+   "city": "Florence",
+   "lat": 34.789395999999996,
+   "lon": -87.67322399999999,
+   "start": "2026-12-04T03:46:36Z",
+   "end": "2026-12-04T04:46:36Z",
+   "updated": "2026-12-03T21:48:03Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL40 EB/WB @ MP 5.5",
-   "detail": "Crash with lane blockage. please use caution when traveling through this area.",
-   "county": "Jackson",
-   "city": "Dutton",
-   "lat": 34.631028,
-   "lon": -85.900392,
-   "start": "2026-12-04T02:53:10Z",
-   "end": "2026-12-04T03:53:10Z",
-   "updated": "2026-12-03T20:54:35Z"
+   "where": "US72 WB @ MP 89.19",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Madison",
+   "lat": 34.755856,
+   "lon": -86.73196,
+   "start": "2026-12-04T03:33:07Z",
+   "end": "2026-12-04T04:33:07Z",
+   "updated": "2026-12-03T21:35:08Z"
   }
  ]
 }
