@@ -1,33 +1,47 @@
 {
- "updated": "2026-12-05T02:05:31+00:00",
+ "updated": "2026-12-05T03:05:32+00:00",
  "events": [
   {
    "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL33 NB/SB @ MP 20.8",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lawrence",
-   "city": "Moulton",
-   "lat": 34.412472,
-   "lon": -87.306376,
-   "start": "2026-12-05T01:41:21Z",
-   "end": "2026-12-05T02:41:21Z",
-   "updated": "2026-12-04T19:42:07Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
+   "severity": "MajorDelay",
+   "title": "Major Crash",
    "where": "AL53 NB/SB @ MP 339.51",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "detail": "Crash with road closure. Please seek alternate route.",
    "county": "Limestone",
    "city": "Ardmore",
    "lat": 34.977236,
    "lon": -86.80564,
    "start": "2026-12-05T01:25:53Z",
-   "end": "2026-12-05T02:25:53Z",
-   "updated": "2026-12-05T02:03:03.5208931Z"
+   "end": "2026-12-05T03:30:00Z",
+   "updated": "2026-12-05T02:57:47.4117274Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB/WB @ MP 84.99",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.749216,
+   "lon": -86.804712,
+   "start": "2026-12-05T02:46:58Z",
+   "end": "2026-12-05T03:46:58Z",
+   "updated": "2026-12-04T20:48:59Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US431 SB @ MP 324.23",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.64546,
+   "lon": -86.475376,
+   "start": "2026-12-05T02:10:50Z",
+   "end": "2026-12-05T03:10:50Z",
+   "updated": "2026-12-04T20:12:24Z"
   }
  ]
 }
