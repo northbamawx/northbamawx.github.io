@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-05T20:06:01+00:00",
+ "updated": "2026-12-05T21:05:32+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
-   "title": "Minor Crash",
-   "where": "US31 NB/SB @ MP 371.37",
+   "title": "Moderate Crash",
+   "where": "I-565 EB/WB @ MP 7",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.787892,
-   "lon": -86.956848,
-   "start": "2026-12-05T19:22:31Z",
-   "end": "2026-12-05T20:22:31Z",
-   "updated": "2026-12-05T13:23:07Z"
+   "city": "Huntsville",
+   "lat": 34.655792,
+   "lon": -86.805968,
+   "start": "2026-12-05T20:45:59Z",
+   "end": "2026-12-05T21:45:59Z",
+   "updated": "2026-12-05T14:51:41Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
-   "title": "Overturned Vehicle",
-   "where": "AL69 NB/SB @ MP 274.15",
+   "title": "Moderate Crash",
+   "where": "US72 WB @ MP 88.69",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Marshall",
-   "city": "Guntersville",
-   "lat": 34.363296,
-   "lon": -86.407184,
-   "start": "2026-12-05T19:15:13Z",
-   "end": "2026-12-05T20:15:13Z",
-   "updated": "2026-12-05T13:27:43Z"
+   "county": "Madison",
+   "city": "Madison",
+   "lat": 34.754059999999996,
+   "lon": -86.741304,
+   "start": "2026-12-05T20:28:35Z",
+   "end": "2026-12-05T21:28:35Z",
+   "updated": "2026-12-05T14:36:04Z"
   }
  ]
 }
