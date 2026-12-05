@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-05T00:05:32+00:00",
+ "updated": "2026-12-05T00:40:34+00:00",
  "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL79 NB/SB @ MP 88.67",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Jackson",
+   "city": "Scottsboro",
+   "lat": 34.609688,
+   "lon": -86.069368,
+   "start": "2026-12-05T00:26:59Z",
+   "end": "2026-12-05T01:26:59Z",
+   "updated": "2026-12-04T18:28:22Z"
+  },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
@@ -19,29 +33,15 @@
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL53 NB/SB @ MP 329.09",
+   "where": "US72 WB @ MP 88.49",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
-   "city": "Harvest",
-   "lat": 34.846455999999996,
-   "lon": -86.712912,
-   "start": "2026-12-04T23:16:27Z",
-   "end": "2026-12-05T00:16:27Z",
-   "updated": "2026-12-04T17:17:53Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 WB @ MP 90.19",
-   "detail": "Crash with lane blockage. please use caution when traveling through this area.",
-   "county": "Madison",
    "city": "Madison",
-   "lat": 34.756236,
-   "lon": -86.714736,
-   "start": "2026-12-04T23:20:15Z",
-   "end": "2026-12-05T00:20:15Z",
-   "updated": "2026-12-04T17:21:23Z"
+   "lat": 34.753324,
+   "lon": -86.74469599999999,
+   "start": "2026-12-05T00:20:27Z",
+   "end": "2026-12-05T01:20:27Z",
+   "updated": "2026-12-04T18:21:36Z"
   },
   {
    "type": "Crash",
@@ -56,20 +56,6 @@
    "start": "2026-12-04T23:56:48Z",
    "end": "2026-12-05T00:56:48Z",
    "updated": "2026-12-04T17:57:37Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US31 NB/SB @ MP 346.49",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Hartselle",
-   "lat": 34.444688,
-   "lon": -86.94336,
-   "start": "2026-12-04T23:08:56Z",
-   "end": "2026-12-05T00:08:56Z",
-   "updated": "2026-12-04T17:11:18Z"
   }
  ]
 }
