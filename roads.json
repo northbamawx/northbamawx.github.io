@@ -1,75 +1,33 @@
 {
- "updated": "2026-12-05T01:05:31+00:00",
+ "updated": "2026-12-05T02:05:31+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL79 NB/SB @ MP 88.67",
+   "where": "AL33 NB/SB @ MP 20.8",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Jackson",
-   "city": "Scottsboro",
-   "lat": 34.609688,
-   "lon": -86.069368,
-   "start": "2026-12-05T00:26:59Z",
-   "end": "2026-12-05T01:26:59Z",
-   "updated": "2026-12-04T18:28:22Z"
+   "county": "Lawrence",
+   "city": "Moulton",
+   "lat": 34.412472,
+   "lon": -87.306376,
+   "start": "2026-12-05T01:41:21Z",
+   "end": "2026-12-05T02:41:21Z",
+   "updated": "2026-12-04T19:42:07Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 WB @ MP 88.49",
+   "where": "AL53 NB/SB @ MP 339.51",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Madison",
-   "lat": 34.753324,
-   "lon": -86.74469599999999,
-   "start": "2026-12-05T00:20:27Z",
-   "end": "2026-12-05T01:20:27Z",
-   "updated": "2026-12-04T18:21:36Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 EB @ MP 88.89",
-   "detail": "Crash with lane blockage. Please use cation when traveling through this area.",
-   "county": "Madison",
-   "city": "Madison",
-   "lat": 34.754792,
-   "lon": -86.737752,
-   "start": "2026-12-05T00:45:27Z",
-   "end": "2026-12-05T01:45:27Z",
-   "updated": "2026-12-04T18:47:11Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US431 NB/SB @ MP 297.33",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Marshall",
-   "city": "Guntersville",
-   "lat": 34.363852,
-   "lon": -86.29039999999999,
-   "start": "2026-12-04T23:56:48Z",
-   "end": "2026-12-05T01:30:00Z",
-   "updated": "2026-12-05T00:57:10.7517592Z"
-  },
-  {
-   "type": "Incident",
-   "severity": "ModerateDelay",
-   "title": "Hazmat Spill",
-   "where": "AL36 EB/WB @ MP 11.85",
-   "detail": "HazMat Spill in area. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Hartselle",
-   "lat": 34.415016,
-   "lon": -87.09159199999999,
-   "start": "2026-12-05T00:58:51Z",
-   "end": "2026-12-05T01:58:51Z",
-   "updated": "2026-12-04T18:59:55Z"
+   "county": "Limestone",
+   "city": "Ardmore",
+   "lat": 34.977236,
+   "lon": -86.80564,
+   "start": "2026-12-05T01:25:53Z",
+   "end": "2026-12-05T02:25:53Z",
+   "updated": "2026-12-05T02:03:03.5208931Z"
   }
  ]
 }
