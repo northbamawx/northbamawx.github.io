@@ -1,19 +1,47 @@
 {
- "updated": "2026-12-05T13:05:31+00:00",
+ "updated": "2026-12-05T15:05:32+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 EB @ MP 90.39",
+   "where": "US43 NB/SB @ MP 294.79",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.754439999999995,
-   "lon": -86.710928,
-   "start": "2026-12-05T12:47:13Z",
-   "end": "2026-12-05T13:47:13Z",
-   "updated": "2026-12-05T06:48:04Z"
+   "county": "Franklin",
+   "city": "Russellville",
+   "lat": 34.500451999999996,
+   "lon": -87.71824,
+   "start": "2026-12-05T13:36:44Z",
+   "end": "2026-12-05T16:15:00Z",
+   "updated": "2026-12-05T14:36:27.5029661Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB/WB @ MP 39.89",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Lauderdale",
+   "city": "Florence",
+   "lat": 34.851183999999996,
+   "lon": -87.569104,
+   "start": "2026-12-05T13:39:25Z",
+   "end": "2026-12-05T15:45:00Z",
+   "updated": "2026-12-05T14:42:00.5871962Z"
+  },
+  {
+   "type": "RoadCondition",
+   "severity": "MinorDelay",
+   "title": "Fog",
+   "where": "AL20 EB/WB @ MP 32.8",
+   "detail": "Fog is building in the area. Please use caution when traveling through this area.",
+   "county": "Colbert",
+   "city": "Leighton",
+   "lat": 34.686596,
+   "lon": -87.586816,
+   "start": "2026-12-05T12:16:25Z",
+   "end": "2026-12-05T16:15:00Z",
+   "updated": "2026-12-05T13:15:09.2265759Z"
   },
   {
    "type": "RoadCondition",
@@ -31,20 +59,6 @@
   },
   {
    "type": "RoadCondition",
-   "severity": "MinorDelay",
-   "title": "Fog",
-   "where": "AL20 EB/WB @ MP 32.8",
-   "detail": "Fog is building in the area. Please use caution when traveling through this area.",
-   "county": "Colbert",
-   "city": "Leighton",
-   "lat": 34.686596,
-   "lon": -87.586816,
-   "start": "2026-12-05T12:16:25Z",
-   "end": "2026-12-05T13:16:25Z",
-   "updated": "2026-12-05T06:18:41Z"
-  },
-  {
-   "type": "RoadCondition",
    "severity": "ModerateDelay",
    "title": "Fog",
    "where": "AL20 EB/WB @ MP 71.13",
@@ -54,8 +68,8 @@
    "lat": 34.629248,
    "lon": -86.952328,
    "start": "2026-12-05T05:31:09Z",
-   "end": "2026-12-05T14:50:00Z",
-   "updated": "2026-12-05T12:42:43.0570067Z"
+   "end": "2026-12-05T16:00:00Z",
+   "updated": "2026-12-05T14:58:11.9031012Z"
   },
   {
    "type": "RoadCondition",
@@ -68,8 +82,22 @@
    "lat": 34.64092,
    "lon": -86.844736,
    "start": "2026-12-05T10:01:40Z",
-   "end": "2026-12-05T14:30:00Z",
-   "updated": "2026-12-05T12:42:43.0571835Z"
+   "end": "2026-12-05T15:45:00Z",
+   "updated": "2026-12-05T14:31:05.1274606Z"
+  },
+  {
+   "type": "RoadCondition",
+   "severity": "ModerateDelay",
+   "title": "Fog",
+   "where": "I-565 EB/WB @ MP 12.89",
+   "detail": "Fog building in the area. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.698836,
+   "lon": -86.69443199999999,
+   "start": "2026-12-05T09:58:30Z",
+   "end": "2026-12-05T16:00:00Z",
+   "updated": "2026-12-05T14:58:11.9032386Z"
   },
   {
    "type": "RoadCondition",
@@ -89,62 +117,6 @@
    "type": "RoadCondition",
    "severity": "ModerateDelay",
    "title": "Fog",
-   "where": "I-565 EB/WB @ MP 12.89",
-   "detail": "Fog building in the area. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.698836,
-   "lon": -86.69443199999999,
-   "start": "2026-12-05T09:58:30Z",
-   "end": "2026-12-05T15:00:00Z",
-   "updated": "2026-12-05T12:31:44.4428374Z"
-  },
-  {
-   "type": "RoadCondition",
-   "severity": "ModerateDelay",
-   "title": "Fog",
-   "where": "I-65 NB/SB @ MP 319.19",
-   "detail": "Fog building in the area. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Falkville",
-   "lat": 34.330951999999996,
-   "lon": -86.89907199999999,
-   "start": "2026-12-05T11:32:32Z",
-   "end": "2026-12-05T14:00:00Z",
-   "updated": "2026-12-05T12:31:44.443075Z"
-  },
-  {
-   "type": "RoadCondition",
-   "severity": "ModerateDelay",
-   "title": "Fog",
-   "where": "AL20 All Directions @ MP 69.12",
-   "detail": "Fog building in the area. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Decatur",
-   "lat": 34.610144,
-   "lon": -86.977368,
-   "start": "2026-12-05T12:15:08Z",
-   "end": "2026-12-05T13:15:08Z",
-   "updated": "2026-12-05T06:15:52Z"
-  },
-  {
-   "type": "RoadCondition",
-   "severity": "ModerateDelay",
-   "title": "Fog",
-   "where": "AL67 NB/SB @ MP 38.6",
-   "detail": "Fog building in the area. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Decatur",
-   "lat": 34.560744,
-   "lon": -86.967344,
-   "start": "2026-12-05T10:16:28Z",
-   "end": "2026-12-05T15:00:00Z",
-   "updated": "2026-12-05T12:15:31.049865Z"
-  },
-  {
-   "type": "RoadCondition",
-   "severity": "ModerateDelay",
-   "title": "Fog",
    "where": "I-65 NB/SB @ MP 336.21",
    "detail": "Fog building in the area. Please use caution when traveling through this area.",
    "county": "Morgan",
@@ -159,6 +131,20 @@
    "type": "RoadCondition",
    "severity": "ModerateDelay",
    "title": "Fog",
+   "where": "AL67 NB/SB @ MP 38.6",
+   "detail": "Fog building in the area. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Decatur",
+   "lat": 34.560744,
+   "lon": -86.967344,
+   "start": "2026-12-05T10:16:28Z",
+   "end": "2026-12-05T16:00:00Z",
+   "updated": "2026-12-05T15:03:34.8928252Z"
+  },
+  {
+   "type": "RoadCondition",
+   "severity": "ModerateDelay",
+   "title": "Fog",
    "where": "I-65 NB/SB @ MP 331.4",
    "detail": "Fog building in the area. Please use caution when traveling through this area.",
    "county": "Morgan",
@@ -168,6 +154,20 @@
    "start": "2026-12-05T11:30:40Z",
    "end": "2026-12-05T15:30:00Z",
    "updated": "2026-12-05T12:31:44.443059Z"
+  },
+  {
+   "type": "RoadCondition",
+   "severity": "ModerateDelay",
+   "title": "Fog",
+   "where": "AL20 All Directions @ MP 69.12",
+   "detail": "Fog building in the area. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Decatur",
+   "lat": 34.610144,
+   "lon": -86.977368,
+   "start": "2026-12-05T12:15:08Z",
+   "end": "2026-12-05T16:00:00Z",
+   "updated": "2026-12-05T13:15:09.2265622Z"
   }
  ]
 }
