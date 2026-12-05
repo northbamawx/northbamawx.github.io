@@ -1,19 +1,33 @@
 {
- "updated": "2026-12-05T22:05:45+00:00",
+ "updated": "2026-12-05T23:05:31+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL69 NB/SB @ MP 267.35",
+   "where": "US72 EB/WB @ MP 87.39",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Madison",
+   "lat": 34.749939999999995,
+   "lon": -86.762304,
+   "start": "2026-12-05T22:18:06Z",
+   "end": "2026-12-05T23:18:06Z",
+   "updated": "2026-12-05T16:18:47Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US231 NB/SB @ MP 290.02",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Marshall",
    "city": "Arab",
-   "lat": 34.314992,
-   "lon": -86.50261599999999,
-   "start": "2026-12-05T21:16:33Z",
-   "end": "2026-12-05T22:16:33Z",
-   "updated": "2026-12-05T21:49:49.6725721Z"
+   "lat": 34.369112,
+   "lon": -86.511096,
+   "start": "2026-12-05T22:28:18Z",
+   "end": "2026-12-05T23:28:18Z",
+   "updated": "2026-12-05T16:35:25Z"
   }
  ]
 }
