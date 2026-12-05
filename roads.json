@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-05T11:05:38+00:00",
+ "updated": "2026-12-05T12:05:34+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "I-65 NB @ MP 300.05",
+   "where": "US72 EB/WB @ MP 92.38",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Cullman",
-   "lat": 34.06274,
-   "lon": -86.86655999999999,
-   "start": "2026-12-05T10:45:07Z",
-   "end": "2026-12-05T11:45:07Z",
-   "updated": "2026-12-05T04:46:17Z"
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.744364,
+   "lon": -86.67781599999999,
+   "start": "2026-12-05T11:36:04Z",
+   "end": "2026-12-05T12:36:04Z",
+   "updated": "2026-12-05T05:37:21Z"
   },
   {
    "type": "RoadCondition",
@@ -33,20 +33,6 @@
    "type": "RoadCondition",
    "severity": "ModerateDelay",
    "title": "Fog",
-   "where": "AL133 NB/SB @ MP 7.35",
-   "detail": "Fog building in the area. Please use caution when traveling through this area.",
-   "county": "Lauderdale",
-   "city": "Florence",
-   "lat": 34.799924,
-   "lon": -87.649952,
-   "start": "2026-12-05T05:59:43Z",
-   "end": "2026-12-05T11:30:00Z",
-   "updated": "2026-12-05T09:52:37.2527481Z"
-  },
-  {
-   "type": "RoadCondition",
-   "severity": "ModerateDelay",
-   "title": "Fog",
    "where": "I-565 EB/WB @ MP 3.48",
    "detail": "Fog building in the area. Please use caution when traveling through this area.",
    "county": "Limestone",
@@ -54,8 +40,8 @@
    "lat": 34.64092,
    "lon": -86.844736,
    "start": "2026-12-05T10:01:40Z",
-   "end": "2026-12-05T11:45:00Z",
-   "updated": "2026-12-05T10:09:00.6572274Z"
+   "end": "2026-12-05T12:45:00Z",
+   "updated": "2026-12-05T11:32:01.1875901Z"
   },
   {
    "type": "RoadCondition",
@@ -68,8 +54,22 @@
    "lat": 34.629248,
    "lon": -86.952328,
    "start": "2026-12-05T05:31:09Z",
-   "end": "2026-12-05T12:00:00Z",
-   "updated": "2026-12-05T10:53:50.1175067Z"
+   "end": "2026-12-05T12:45:00Z",
+   "updated": "2026-12-05T11:32:01.187381Z"
+  },
+  {
+   "type": "RoadCondition",
+   "severity": "ModerateDelay",
+   "title": "Fog",
+   "where": "I-565 EB/WB @ MP 12.89",
+   "detail": "Fog building in the area. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.698836,
+   "lon": -86.69443199999999,
+   "start": "2026-12-05T09:58:30Z",
+   "end": "2026-12-05T12:30:00Z",
+   "updated": "2026-12-05T11:32:01.1875781Z"
   },
   {
    "type": "RoadCondition",
@@ -89,15 +89,29 @@
    "type": "RoadCondition",
    "severity": "ModerateDelay",
    "title": "Fog",
-   "where": "I-565 EB/WB @ MP 12.89",
+   "where": "I-65 NB/SB @ MP 319.19",
    "detail": "Fog building in the area. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.698836,
-   "lon": -86.69443199999999,
-   "start": "2026-12-05T09:58:30Z",
-   "end": "2026-12-05T11:30:00Z",
-   "updated": "2026-12-05T10:09:00.6572085Z"
+   "county": "Morgan",
+   "city": "Falkville",
+   "lat": 34.330951999999996,
+   "lon": -86.89907199999999,
+   "start": "2026-12-05T11:32:32Z",
+   "end": "2026-12-05T12:32:32Z",
+   "updated": "2026-12-05T05:33:25Z"
+  },
+  {
+   "type": "RoadCondition",
+   "severity": "ModerateDelay",
+   "title": "Fog",
+   "where": "I-65 NB/SB @ MP 336.21",
+   "detail": "Fog building in the area. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Priceville",
+   "lat": 34.57484,
+   "lon": -86.90960799999999,
+   "start": "2026-12-05T10:05:16Z",
+   "end": "2026-12-05T12:15:00Z",
+   "updated": "2026-12-05T11:04:45.7748494Z"
   },
   {
    "type": "RoadCondition",
@@ -117,15 +131,15 @@
    "type": "RoadCondition",
    "severity": "ModerateDelay",
    "title": "Fog",
-   "where": "I-65 NB/SB @ MP 336.21",
+   "where": "I-65 NB/SB @ MP 331.4",
    "detail": "Fog building in the area. Please use caution when traveling through this area.",
    "county": "Morgan",
    "city": "Priceville",
-   "lat": 34.57484,
-   "lon": -86.90960799999999,
-   "start": "2026-12-05T10:05:16Z",
-   "end": "2026-12-05T12:15:00Z",
-   "updated": "2026-12-05T11:04:45.7748494Z"
+   "lat": 34.506236,
+   "lon": -86.898504,
+   "start": "2026-12-05T11:30:40Z",
+   "end": "2026-12-05T12:30:40Z",
+   "updated": "2026-12-05T05:31:35Z"
   }
  ]
 }
