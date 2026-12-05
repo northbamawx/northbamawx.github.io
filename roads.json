@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-05T12:05:34+00:00",
+ "updated": "2026-12-05T13:05:31+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 92.38",
+   "where": "US72 EB @ MP 90.39",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
    "city": "Huntsville",
-   "lat": 34.744364,
-   "lon": -86.67781599999999,
-   "start": "2026-12-05T11:36:04Z",
-   "end": "2026-12-05T12:36:04Z",
-   "updated": "2026-12-05T05:37:21Z"
+   "lat": 34.754439999999995,
+   "lon": -86.710928,
+   "start": "2026-12-05T12:47:13Z",
+   "end": "2026-12-05T13:47:13Z",
+   "updated": "2026-12-05T06:48:04Z"
   },
   {
    "type": "RoadCondition",
@@ -26,22 +26,22 @@
    "lat": 34.6854,
    "lon": -87.599128,
    "start": "2026-12-05T10:14:48Z",
-   "end": "2026-12-05T12:15:00Z",
-   "updated": "2026-12-05T10:48:20.2214183Z"
+   "end": "2026-12-05T15:15:00Z",
+   "updated": "2026-12-05T12:15:31.0498544Z"
   },
   {
    "type": "RoadCondition",
-   "severity": "ModerateDelay",
+   "severity": "MinorDelay",
    "title": "Fog",
-   "where": "I-565 EB/WB @ MP 3.48",
-   "detail": "Fog building in the area. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Huntsville",
-   "lat": 34.64092,
-   "lon": -86.844736,
-   "start": "2026-12-05T10:01:40Z",
-   "end": "2026-12-05T12:45:00Z",
-   "updated": "2026-12-05T11:32:01.1875901Z"
+   "where": "AL20 EB/WB @ MP 32.8",
+   "detail": "Fog is building in the area. Please use caution when traveling through this area.",
+   "county": "Colbert",
+   "city": "Leighton",
+   "lat": 34.686596,
+   "lon": -87.586816,
+   "start": "2026-12-05T12:16:25Z",
+   "end": "2026-12-05T13:16:25Z",
+   "updated": "2026-12-05T06:18:41Z"
   },
   {
    "type": "RoadCondition",
@@ -54,22 +54,22 @@
    "lat": 34.629248,
    "lon": -86.952328,
    "start": "2026-12-05T05:31:09Z",
-   "end": "2026-12-05T12:45:00Z",
-   "updated": "2026-12-05T11:32:01.187381Z"
+   "end": "2026-12-05T14:50:00Z",
+   "updated": "2026-12-05T12:42:43.0570067Z"
   },
   {
    "type": "RoadCondition",
    "severity": "ModerateDelay",
    "title": "Fog",
-   "where": "I-565 EB/WB @ MP 12.89",
+   "where": "I-565 EB/WB @ MP 3.48",
    "detail": "Fog building in the area. Please use caution when traveling through this area.",
-   "county": "Madison",
+   "county": "Limestone",
    "city": "Huntsville",
-   "lat": 34.698836,
-   "lon": -86.69443199999999,
-   "start": "2026-12-05T09:58:30Z",
-   "end": "2026-12-05T12:30:00Z",
-   "updated": "2026-12-05T11:32:01.1875781Z"
+   "lat": 34.64092,
+   "lon": -86.844736,
+   "start": "2026-12-05T10:01:40Z",
+   "end": "2026-12-05T14:30:00Z",
+   "updated": "2026-12-05T12:42:43.0571835Z"
   },
   {
    "type": "RoadCondition",
@@ -82,8 +82,22 @@
    "lat": 34.666824,
    "lon": -86.76883199999999,
    "start": "2026-12-05T10:14:39Z",
-   "end": "2026-12-05T12:30:00Z",
-   "updated": "2026-12-05T11:04:45.7748721Z"
+   "end": "2026-12-05T15:15:00Z",
+   "updated": "2026-12-05T12:31:44.4429146Z"
+  },
+  {
+   "type": "RoadCondition",
+   "severity": "ModerateDelay",
+   "title": "Fog",
+   "where": "I-565 EB/WB @ MP 12.89",
+   "detail": "Fog building in the area. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.698836,
+   "lon": -86.69443199999999,
+   "start": "2026-12-05T09:58:30Z",
+   "end": "2026-12-05T15:00:00Z",
+   "updated": "2026-12-05T12:31:44.4428374Z"
   },
   {
    "type": "RoadCondition",
@@ -96,22 +110,22 @@
    "lat": 34.330951999999996,
    "lon": -86.89907199999999,
    "start": "2026-12-05T11:32:32Z",
-   "end": "2026-12-05T12:32:32Z",
-   "updated": "2026-12-05T05:33:25Z"
+   "end": "2026-12-05T14:00:00Z",
+   "updated": "2026-12-05T12:31:44.443075Z"
   },
   {
    "type": "RoadCondition",
    "severity": "ModerateDelay",
    "title": "Fog",
-   "where": "I-65 NB/SB @ MP 336.21",
+   "where": "AL20 All Directions @ MP 69.12",
    "detail": "Fog building in the area. Please use caution when traveling through this area.",
    "county": "Morgan",
-   "city": "Priceville",
-   "lat": 34.57484,
-   "lon": -86.90960799999999,
-   "start": "2026-12-05T10:05:16Z",
-   "end": "2026-12-05T12:15:00Z",
-   "updated": "2026-12-05T11:04:45.7748494Z"
+   "city": "Decatur",
+   "lat": 34.610144,
+   "lon": -86.977368,
+   "start": "2026-12-05T12:15:08Z",
+   "end": "2026-12-05T13:15:08Z",
+   "updated": "2026-12-05T06:15:52Z"
   },
   {
    "type": "RoadCondition",
@@ -124,8 +138,22 @@
    "lat": 34.560744,
    "lon": -86.967344,
    "start": "2026-12-05T10:16:28Z",
-   "end": "2026-12-05T12:15:00Z",
-   "updated": "2026-12-05T10:53:50.1178235Z"
+   "end": "2026-12-05T15:00:00Z",
+   "updated": "2026-12-05T12:15:31.049865Z"
+  },
+  {
+   "type": "RoadCondition",
+   "severity": "ModerateDelay",
+   "title": "Fog",
+   "where": "I-65 NB/SB @ MP 336.21",
+   "detail": "Fog building in the area. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Priceville",
+   "lat": 34.57484,
+   "lon": -86.90960799999999,
+   "start": "2026-12-05T10:05:16Z",
+   "end": "2026-12-05T15:30:00Z",
+   "updated": "2026-12-05T12:15:31.0498254Z"
   },
   {
    "type": "RoadCondition",
@@ -138,8 +166,8 @@
    "lat": 34.506236,
    "lon": -86.898504,
    "start": "2026-12-05T11:30:40Z",
-   "end": "2026-12-05T12:30:40Z",
-   "updated": "2026-12-05T05:31:35Z"
+   "end": "2026-12-05T15:30:00Z",
+   "updated": "2026-12-05T12:31:44.443059Z"
   }
  ]
 }

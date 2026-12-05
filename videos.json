@@ -1,6 +1,12 @@
 {
- "updated": 1796472334,
+ "updated": 1796475931,
  "items": [
+  {
+   "id": "cNFpSio40wU",
+   "title": "Huntsville Weather Forecast: Areas Of Fog & 75° Saturday",
+   "short": true,
+   "published": 1796474571
+  },
   {
    "id": "820hFIH0Ecg",
    "title": "Flood Watch - Giles - December 04, 2026",
@@ -42,12 +48,6 @@
    "title": "Huntsville Weather Forecast: Areas Of Fog & 60° Tuesday",
    "short": true,
    "published": 1796128928
-  },
-  {
-   "id": "LSEfyO8JV5A",
-   "title": "Pattern Watch: Slightly Warmer First Week, Near Normal Later",
-   "short": true,
-   "published": 1796072882
   }
  ]
 }
