@@ -1,19 +1,33 @@
 {
- "updated": "2026-12-05T19:05:32+00:00",
+ "updated": "2026-12-05T20:06:01+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US43 NB/SB @ MP 293.68",
+   "title": "Minor Crash",
+   "where": "US31 NB/SB @ MP 371.37",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Franklin",
-   "city": "Russellville",
-   "lat": 34.488464,
-   "lon": -87.73265599999999,
-   "start": "2026-12-05T18:47:07Z",
-   "end": "2026-12-05T19:47:07Z",
-   "updated": "2026-12-05T12:47:33Z"
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.787892,
+   "lon": -86.956848,
+   "start": "2026-12-05T19:22:31Z",
+   "end": "2026-12-05T20:22:31Z",
+   "updated": "2026-12-05T13:23:07Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Overturned Vehicle",
+   "where": "AL69 NB/SB @ MP 274.15",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Marshall",
+   "city": "Guntersville",
+   "lat": 34.363296,
+   "lon": -86.407184,
+   "start": "2026-12-05T19:15:13Z",
+   "end": "2026-12-05T20:15:13Z",
+   "updated": "2026-12-05T13:27:43Z"
   }
  ]
 }
