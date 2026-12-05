@@ -1,33 +1,19 @@
 {
- "updated": "2026-12-05T21:05:32+00:00",
+ "updated": "2026-12-05T22:05:45+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "I-565 EB/WB @ MP 7",
+   "where": "AL69 NB/SB @ MP 267.35",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Huntsville",
-   "lat": 34.655792,
-   "lon": -86.805968,
-   "start": "2026-12-05T20:45:59Z",
-   "end": "2026-12-05T21:45:59Z",
-   "updated": "2026-12-05T14:51:41Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 WB @ MP 88.69",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Madison",
-   "lat": 34.754059999999996,
-   "lon": -86.741304,
-   "start": "2026-12-05T20:28:35Z",
-   "end": "2026-12-05T21:28:35Z",
-   "updated": "2026-12-05T14:36:04Z"
+   "county": "Marshall",
+   "city": "Arab",
+   "lat": 34.314992,
+   "lon": -86.50261599999999,
+   "start": "2026-12-05T21:16:33Z",
+   "end": "2026-12-05T22:16:33Z",
+   "updated": "2026-12-05T21:49:49.6725721Z"
   }
  ]
 }
