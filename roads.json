@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-05T09:05:32+00:00",
+ "updated": "2026-12-05T10:05:32+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231/431 NB @ MP 336.81",
+   "where": "US231 NB/SB @ MP 307.33",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
    "city": "Huntsville",
-   "lat": 34.761584,
-   "lon": -86.590192,
-   "start": "2026-12-05T08:45:17Z",
-   "end": "2026-12-05T09:45:17Z",
-   "updated": "2026-12-05T02:46:11Z"
+   "lat": 34.586628,
+   "lon": -86.563456,
+   "start": "2026-12-05T09:52:25Z",
+   "end": "2026-12-05T10:52:25Z",
+   "updated": "2026-12-05T03:54:52Z"
   },
   {
    "type": "RoadCondition",
@@ -26,8 +26,22 @@
    "lat": 34.799924,
    "lon": -87.649952,
    "start": "2026-12-05T05:59:43Z",
-   "end": "2026-12-05T10:00:00Z",
-   "updated": "2026-12-05T08:30:38.0335242Z"
+   "end": "2026-12-05T11:30:00Z",
+   "updated": "2026-12-05T09:52:37.2527481Z"
+  },
+  {
+   "type": "RoadCondition",
+   "severity": "ModerateDelay",
+   "title": "Fog",
+   "where": "I-565 EB/WB @ MP 3.48",
+   "detail": "Fog building in the area. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Huntsville",
+   "lat": 34.64092,
+   "lon": -86.844736,
+   "start": "2026-12-05T10:01:40Z",
+   "end": "2026-12-05T11:01:40Z",
+   "updated": "2026-12-05T04:02:13Z"
   },
   {
    "type": "RoadCondition",
@@ -40,8 +54,22 @@
    "lat": 34.629248,
    "lon": -86.952328,
    "start": "2026-12-05T05:31:09Z",
-   "end": "2026-12-05T09:30:00Z",
-   "updated": "2026-12-05T08:30:38.0334499Z"
+   "end": "2026-12-05T10:30:00Z",
+   "updated": "2026-12-05T09:30:41.097781Z"
+  },
+  {
+   "type": "RoadCondition",
+   "severity": "ModerateDelay",
+   "title": "Fog",
+   "where": "I-565 EB/WB @ MP 12.89",
+   "detail": "Fog building in the area. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.698836,
+   "lon": -86.69443199999999,
+   "start": "2026-12-05T09:58:30Z",
+   "end": "2026-12-05T10:58:30Z",
+   "updated": "2026-12-05T04:00:01Z"
   }
  ]
 }
