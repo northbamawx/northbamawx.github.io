@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-05T04:05:30+00:00",
+ "updated": "2026-12-05T05:05:32+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US31 NB/SB @ MP 324.35",
+   "where": "US31 SB @ MP 367.06",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Cullman",
-   "lat": 34.145296,
-   "lon": -86.830872,
-   "start": "2026-12-05T03:39:16Z",
-   "end": "2026-12-05T04:39:16Z",
-   "updated": "2026-12-04T21:41:02Z"
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.724267999999995,
+   "lon": -86.957104,
+   "start": "2026-12-05T04:21:14Z",
+   "end": "2026-12-05T05:21:14Z",
+   "updated": "2026-12-04T22:22:29Z"
   },
   {
    "type": "Crash",
@@ -26,8 +26,22 @@
    "lat": 34.977236,
    "lon": -86.80564,
    "start": "2026-12-05T01:25:53Z",
-   "end": "2026-12-05T04:15:00Z",
-   "updated": "2026-12-05T03:30:28.8611908Z"
+   "end": "2026-12-05T05:15:00Z",
+   "updated": "2026-12-05T04:13:51.855535Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US231/431 NB/SB @ MP 334.03",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.7243,
+   "lon": -86.59590399999999,
+   "start": "2026-12-05T04:39:16Z",
+   "end": "2026-12-05T05:39:16Z",
+   "updated": "2026-12-05T05:02:46.9970892Z"
   }
  ]
 }
