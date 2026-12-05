@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-05T07:05:39+00:00",
+ "updated": "2026-12-05T08:05:40+00:00",
  "events": [
-  {
-   "type": "Crash",
-   "severity": "MajorDelay",
-   "title": "Major Crash",
-   "where": "AL53 NB/SB @ MP 339.51",
-   "detail": "Crash with road closure. Please seek alternate route.",
-   "county": "Limestone",
-   "city": "Ardmore",
-   "lat": 34.977236,
-   "lon": -86.80564,
-   "start": "2026-12-05T01:25:53Z",
-   "end": "2026-12-05T07:30:00Z",
-   "updated": "2026-12-05T06:18:53.3025259Z"
-  },
   {
    "type": "RoadCondition",
    "severity": "ModerateDelay",
@@ -40,22 +26,8 @@
    "lat": 34.629248,
    "lon": -86.952328,
    "start": "2026-12-05T05:31:09Z",
-   "end": "2026-12-05T08:00:00Z",
-   "updated": "2026-12-05T06:29:45.3167138Z"
-  },
-  {
-   "type": "RoadCondition",
-   "severity": "ModerateDelay",
-   "title": "Fog",
-   "where": "I-565 EB/WB @ MP 3.38",
-   "detail": "Fog building in the area. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Huntsville",
-   "lat": 34.640747999999995,
-   "lon": -86.844976,
-   "start": "2026-12-05T05:17:54Z",
-   "end": "2026-12-05T08:00:00Z",
-   "updated": "2026-12-05T06:07:57.9608314Z"
+   "end": "2026-12-05T08:45:00Z",
+   "updated": "2026-12-05T07:57:51.6495628Z"
   }
  ]
 }
