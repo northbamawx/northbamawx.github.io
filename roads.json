@@ -1,33 +1,19 @@
 {
- "updated": "2026-12-05T16:05:37+00:00",
+ "updated": "2026-12-05T17:46:23+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US43 NB/SB @ MP 294.79",
+   "where": "US72 EB/WB @ MP 90.19",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Franklin",
-   "city": "Russellville",
-   "lat": 34.500451999999996,
-   "lon": -87.71824,
-   "start": "2026-12-05T13:36:44Z",
-   "end": "2026-12-05T16:15:00Z",
-   "updated": "2026-12-05T14:36:27.5029661Z"
-  },
-  {
-   "type": "Incident",
-   "severity": "ModerateDelay",
-   "title": "Congestion",
-   "where": "I-565 EB @ MP 6.79",
-   "detail": "Congestion is building in the area. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Huntsville",
-   "lat": 34.65958,
-   "lon": -86.791152,
-   "start": "2026-12-05T15:49:27Z",
-   "end": "2026-12-05T16:49:27Z",
-   "updated": "2026-12-05T16:03:23.5270797Z"
+   "county": "Madison",
+   "city": "Madison",
+   "lat": 34.755612,
+   "lon": -86.71439199999999,
+   "start": "2026-12-05T17:43:44Z",
+   "end": "2026-12-05T18:43:44Z",
+   "updated": "2026-12-05T11:44:44Z"
   }
  ]
 }
