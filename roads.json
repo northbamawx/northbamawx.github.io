@@ -1,19 +1,33 @@
 {
- "updated": "2026-12-05T10:05:32+00:00",
+ "updated": "2026-12-05T11:05:38+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231 NB/SB @ MP 307.33",
+   "where": "I-65 NB @ MP 300.05",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.586628,
-   "lon": -86.563456,
-   "start": "2026-12-05T09:52:25Z",
-   "end": "2026-12-05T10:52:25Z",
-   "updated": "2026-12-05T03:54:52Z"
+   "county": "Cullman",
+   "city": "Cullman",
+   "lat": 34.06274,
+   "lon": -86.86655999999999,
+   "start": "2026-12-05T10:45:07Z",
+   "end": "2026-12-05T11:45:07Z",
+   "updated": "2026-12-05T04:46:17Z"
+  },
+  {
+   "type": "RoadCondition",
+   "severity": "ModerateDelay",
+   "title": "Fog",
+   "where": "AL20 EB/WB @ MP 32.05",
+   "detail": "Fog building in the area. Please use caution when traveling through this area.",
+   "county": "Colbert",
+   "city": "Muscle Shoals",
+   "lat": 34.6854,
+   "lon": -87.599128,
+   "start": "2026-12-05T10:14:48Z",
+   "end": "2026-12-05T12:15:00Z",
+   "updated": "2026-12-05T10:48:20.2214183Z"
   },
   {
    "type": "RoadCondition",
@@ -40,8 +54,8 @@
    "lat": 34.64092,
    "lon": -86.844736,
    "start": "2026-12-05T10:01:40Z",
-   "end": "2026-12-05T11:01:40Z",
-   "updated": "2026-12-05T04:02:13Z"
+   "end": "2026-12-05T11:45:00Z",
+   "updated": "2026-12-05T10:09:00.6572274Z"
   },
   {
    "type": "RoadCondition",
@@ -54,8 +68,22 @@
    "lat": 34.629248,
    "lon": -86.952328,
    "start": "2026-12-05T05:31:09Z",
-   "end": "2026-12-05T10:30:00Z",
-   "updated": "2026-12-05T09:30:41.097781Z"
+   "end": "2026-12-05T12:00:00Z",
+   "updated": "2026-12-05T10:53:50.1175067Z"
+  },
+  {
+   "type": "RoadCondition",
+   "severity": "ModerateDelay",
+   "title": "Fog",
+   "where": "I-565 EB/WB @ MP 8.08",
+   "detail": "Fog building in the area. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Madison",
+   "lat": 34.666824,
+   "lon": -86.76883199999999,
+   "start": "2026-12-05T10:14:39Z",
+   "end": "2026-12-05T12:30:00Z",
+   "updated": "2026-12-05T11:04:45.7748721Z"
   },
   {
    "type": "RoadCondition",
@@ -68,8 +96,36 @@
    "lat": 34.698836,
    "lon": -86.69443199999999,
    "start": "2026-12-05T09:58:30Z",
-   "end": "2026-12-05T10:58:30Z",
-   "updated": "2026-12-05T04:00:01Z"
+   "end": "2026-12-05T11:30:00Z",
+   "updated": "2026-12-05T10:09:00.6572085Z"
+  },
+  {
+   "type": "RoadCondition",
+   "severity": "ModerateDelay",
+   "title": "Fog",
+   "where": "AL67 NB/SB @ MP 38.6",
+   "detail": "Fog building in the area. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Decatur",
+   "lat": 34.560744,
+   "lon": -86.967344,
+   "start": "2026-12-05T10:16:28Z",
+   "end": "2026-12-05T12:15:00Z",
+   "updated": "2026-12-05T10:53:50.1178235Z"
+  },
+  {
+   "type": "RoadCondition",
+   "severity": "ModerateDelay",
+   "title": "Fog",
+   "where": "I-65 NB/SB @ MP 336.21",
+   "detail": "Fog building in the area. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Priceville",
+   "lat": 34.57484,
+   "lon": -86.90960799999999,
+   "start": "2026-12-05T10:05:16Z",
+   "end": "2026-12-05T12:15:00Z",
+   "updated": "2026-12-05T11:04:45.7748494Z"
   }
  ]
 }
