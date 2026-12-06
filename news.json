@@ -1,7 +1,19 @@
 {
- "updated": 1796588103,
+ "updated": 1796591703,
  "local": true,
  "items": [
+  {
+   "title": "Tornado Warning Issued for Cullman County, Alabama, Until 1 PM CST",
+   "source": "Forth.News",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yZ19RYWRfYV9UaWdWT2Q4N21wQU0wbFM0ZjZTUlNIcjJ2VkFneTFCampPcUZXak4takVRQXBlc2dNeENXTU5fTjVGYnFaUUNnSmdza1hDSFUwY1dyY013anp3?oc=5",
+   "published": 1796586646
+  },
+  {
+   "title": "Severe Storms Damage North Alabama as Tornado Warnings Spread",
+   "source": "bsinews.id",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rMmFYeHYyWVpmeWR4amI0bDIySjNQX0tpOFZ0TTQ0UXhFejB0X2VaMFhFS3RQcUM0NTlpMFlURWVxSFJ3dERKOTRLd1JMVDhfM0tjSGhhNVlaM0JMRk1lQTIyTlBPUQ?oc=5",
+   "published": 1796583780
+  },
   {
    "title": "Damage, flooding from severe storms across North Alabama",
    "source": "WAFF",
@@ -33,12 +45,6 @@
    "published": 1796580146
   },
   {
-   "title": "Tornado Warning issued December 6 at 11:58AM CST until December 6 at 12:30PM CST by NWS Huntsville AL",
-   "source": "Forth.News",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wRTRfNzNpOU03ODJqcGpnR3dhNkRHNkJ2ZnUySGRSR1M3M1FaNGNUOGFMbW9ySk0wOVdxYl9qTTh1S0lpTkJKU1pTMjVlR05WVXpDSlNiVUhGNzJUQlBQTXdQdDJjSzA?oc=5",
-   "published": 1796580146
-  },
-  {
    "title": "Severe thunderstorm warning issued for Marshall County",
    "source": "Gadsden Times",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNb0ExeFc1Rk1QLWFSV1U3RHo1NFpsekdPaXZFS0p0T21JTjlXUGdnemFhZVJTbFQydUN0R01aS3gyR0EwWExkNTFlM1c0Z05FY0RfbDZpelN3RzF4YzlfTFJzUkhQRjNiTmZTLWtqcUxpLXFUZkZKTFVhbFgwSnIyM1VleXpicEU?oc=5",
@@ -49,12 +55,6 @@
    "source": "Yahoo",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRmFLWGhjelo3cml2aFp5VlBmUWthUVNRSkhVbERBOEFrTFV4TzRUZy1ucWpJTVkwaVY4Sm5neUhxSkV1cXFZdm9pVlFra01LMEI5VEdWalpwdUtYVVROcFhwN1hZaldBcXJTOFcwb1B2UlZBRUJ2emo1NWxBRVN5OWV6TTBReVlIWTRqNVdEYUYtUG1ITnNOd1hocjY?oc=5",
    "published": 1796577523
-  },
-  {
-   "title": "Tornado Warning issued December 6 at 10:59AM CST until December 6 at 11:30AM CST by NWS Huntsville AL",
-   "source": "Forth.News",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41YkdqMkpIYjdUYlRsakl2QThseU9fWXJZZVcwTGFQMmlhcEhCVWV0SmxFOUQ0X3dqMndNQ0h2WnlrbU52TmsySmYyaWNpc1h5R0dkeXRvZmJhZzJscnUtLUVpb1BISm8?oc=5",
-   "published": 1796576546
   }
  ]
 }
