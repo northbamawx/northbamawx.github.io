@@ -1,33 +1,19 @@
 {
- "updated": "2026-12-06T02:05:40+00:00",
+ "updated": "2026-12-06T03:05:38+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "I-65 SB @ MP 347.8",
+   "where": "US31 SB @ MP 324.85",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.  n",
-   "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.735932,
-   "lon": -86.937992,
-   "start": "2026-12-06T01:37:56Z",
-   "end": "2026-12-06T02:37:56Z",
-   "updated": "2026-12-05T19:38:44Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US231/431 SB @ MP 333.82",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.720056,
-   "lon": -86.595328,
-   "start": "2026-12-06T01:10:03Z",
-   "end": "2026-12-06T02:10:03Z",
-   "updated": "2026-12-05T19:11:31Z"
+   "county": "Cullman",
+   "city": "Cullman",
+   "lat": 34.151644,
+   "lon": -86.83408,
+   "start": "2026-12-06T02:26:40Z",
+   "end": "2026-12-06T03:26:40Z",
+   "updated": "2026-12-05T20:27:38Z"
   }
  ]
 }
