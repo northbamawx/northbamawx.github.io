@@ -1,34 +1,6 @@
 {
- "updated": "2026-12-06T00:05:33+00:00",
+ "updated": "2026-12-06T01:05:32+00:00",
  "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "I-65 NB/SB @ MP 337.62",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Decatur",
-   "lat": 34.594775999999996,
-   "lon": -86.901488,
-   "start": "2026-12-05T23:59:19Z",
-   "end": "2026-12-06T00:59:19Z",
-   "updated": "2026-12-05T18:03:01Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 87.39",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Madison",
-   "lat": 34.749939999999995,
-   "lon": -86.762304,
-   "start": "2026-12-05T22:18:06Z",
-   "end": "2026-12-06T00:15:00Z",
-   "updated": "2026-12-05T23:16:08.6365587Z"
-  },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
@@ -40,22 +12,8 @@
    "lat": 34.827768,
    "lon": -86.571584,
    "start": "2026-12-05T23:10:24Z",
-   "end": "2026-12-06T00:10:24Z",
-   "updated": "2026-12-05T23:26:59.0217317Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US431 NB/SB @ MP 281.7",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Marshall",
-   "city": "Boaz",
-   "lat": 34.216364,
-   "lon": -86.15721599999999,
-   "start": "2026-12-05T23:45:53Z",
-   "end": "2026-12-06T00:45:53Z",
-   "updated": "2026-12-05T23:53:56.7692359Z"
+   "end": "2026-12-06T01:15:00Z",
+   "updated": "2026-12-06T00:10:28.0165988Z"
   },
   {
    "type": "Crash",
@@ -68,22 +26,8 @@
    "lat": 34.369112,
    "lon": -86.511096,
    "start": "2026-12-05T22:28:18Z",
-   "end": "2026-12-06T00:30:00Z",
-   "updated": "2026-12-05T23:26:59.0216608Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US31 NB @ MP 356.9",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Decatur",
-   "lat": 34.589183999999996,
-   "lon": -86.980432,
-   "start": "2026-12-06T00:01:53Z",
-   "end": "2026-12-06T01:01:53Z",
-   "updated": "2026-12-05T18:02:43Z"
+   "end": "2026-12-06T01:30:00Z",
+   "updated": "2026-12-06T00:32:02.370618Z"
   }
  ]
 }
