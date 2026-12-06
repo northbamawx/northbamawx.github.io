@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:05:38+00:00",
+ "updated": "2026-12-06T04:05:31+00:00",
  "events": [
   {
    "type": "Crash",
@@ -12,8 +12,22 @@
    "lat": 34.151644,
    "lon": -86.83408,
    "start": "2026-12-06T02:26:40Z",
-   "end": "2026-12-06T03:26:40Z",
-   "updated": "2026-12-05T20:27:38Z"
+   "end": "2026-12-06T04:30:00Z",
+   "updated": "2026-12-06T03:30:21.9754056Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US231 SB @ MP 307.94",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.595452,
+   "lon": -86.562112,
+   "start": "2026-12-06T03:35:10Z",
+   "end": "2026-12-06T04:35:10Z",
+   "updated": "2026-12-05T21:36:20Z"
   }
  ]
 }
