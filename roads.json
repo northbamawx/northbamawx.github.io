@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-06T04:05:31+00:00",
+ "updated": "2026-12-06T05:05:34+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US31 SB @ MP 324.85",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.  n",
+   "where": "US278 WB @ MP 70.94",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Cullman",
    "city": "Cullman",
-   "lat": 34.151644,
-   "lon": -86.83408,
-   "start": "2026-12-06T02:26:40Z",
-   "end": "2026-12-06T04:30:00Z",
-   "updated": "2026-12-06T03:30:21.9754056Z"
+   "lat": 34.195755999999996,
+   "lon": -86.97000799999999,
+   "start": "2026-12-06T04:52:53Z",
+   "end": "2026-12-06T05:52:53Z",
+   "updated": "2026-12-05T22:53:35Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231 SB @ MP 307.94",
+   "where": "US72 EB @ MP 93.68",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
    "city": "Huntsville",
-   "lat": 34.595452,
-   "lon": -86.562112,
-   "start": "2026-12-06T03:35:10Z",
-   "end": "2026-12-06T04:35:10Z",
-   "updated": "2026-12-05T21:36:20Z"
+   "lat": 34.738504,
+   "lon": -86.65761599999999,
+   "start": "2026-12-06T04:03:52Z",
+   "end": "2026-12-06T06:30:00Z",
+   "updated": "2026-12-06T05:01:54.1816713Z"
   }
  ]
 }
