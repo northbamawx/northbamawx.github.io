@@ -1,3 +1,16 @@
+// Confirmed tornado / Tornado Emergency (2026-12-06, same as the stream maps): NWS sends both as
+// "Tornado Warning"; the parameters say OBSERVED (confirmed) or CATASTROPHIC (emergency).
+function nbwxTornadoTier(p) {
+  try {
+    if (!p || !/^tornado (warning|emergency)$/i.test(p.event || '')) return p;
+    const prm = p.parameters || {};
+    const one = v => String(Array.isArray(v) ? v[0] : (v || '')).toUpperCase();
+    const txt = (p.description || '') + ' ' + (p.headline || '');
+    if (/emergency/i.test(p.event) || one(prm.tornadoDamageThreat) === 'CATASTROPHIC' || /TORNADO EMERGENCY/i.test(txt)) p.event = 'Tornado Emergency';
+    else if (one(prm.tornadoDetection) === 'OBSERVED') p.event = 'Tornado Warning (confirmed)';
+  } catch (e) {}
+  return p;
+}
 // Plain-English rain timing for the next 12 hours from NWS hourly periods.
 window.rainTiming = function (periods) {
   const hrs = (periods || []).filter(h => new Date(h.endTime) > Date.now()).slice(0, 12).map(h => ({
@@ -80,7 +93,7 @@ window.rainNowText = function (hits, forecast) {
   function alertColor(ev) {
     // NWS colors (weather.gov/help-map), same shades as the stream ticker (2026-11-28). Keep the 4 copies in sync:
     // index.html, alertas.html, town.js, lite.html.
-    const C = {"Areal Flood Advisory":"#00FF7F","Areal Flood Warning":"#00FF00","Areal Flood Watch":"#439768","Avalanche Advisory":"#CD853F","Avalanche Warning":"#1E90FF","Avalanche Watch":"#F4A460","Blizzard Warning":"#FF4500","Blowing Dust Advisory":"#BDB76B","Blowing Dust Warning":"#FFE4C4","Coastal Flood Advisory":"#7CFC00","Coastal Flood Warning":"#389738","Cold Weather Advisory":"#AFEEEE","Dense Fog Advisory":"#A9B8C8","Dense Smoke Advisory":"#F0E68C","Dust Advisory":"#BDB76B","Dust Storm Warning":"#FFE4C4","Excessive Heat Warning":"#D550A4","Excessive Heat Watch":"#B97373","Extreme Cold Warning":"#5E80E6","Extreme Cold Watch":"#5F9EA0","Extreme Heat Warning":"#D550A4","Extreme Heat Watch":"#B97373","Extreme Wind Warning":"#FFF0DD","Fire Weather Watch":"#FFDEAD","Flash Flood Emergency":"#FF2626","Flash Flood Warning":"#C96464","Flash Flood Watch":"#439768","Flood Advisory":"#00FF7F","Flood Statement":"#00FF00","Flood Warning":"#00FF00","Flood Watch":"#439768","Freeze Warning":"#887BD7","Freeze Watch":"#00FFFF","Frost Advisory":"#6495ED","Hard Freeze Warning":"#B959E2","Hard Freeze Watch":"#5E80E6","Hazardous Weather Outlook":"#EEE8AA","Heat Advisory":"#FF7F50","High Wind Warning":"#DAA520","High Wind Watch":"#B8860B","Hurricane Warning":"#E54F6D","Hurricane Watch":"#FF00FF","Hydrologic Outlook":"#90EE90","Ice Storm Warning":"#B966B9","Lake Effect Snow Warning":"#1A9797","Red Flag Warning":"#FF1493","Severe Thunderstorm Warning":"#FFA500","Severe Thunderstorm Watch":"#DB7093","Short Term Forecast":"#98FB98","Snow Squall Warning":"#D550A4","Special Marine Warning":"#FFA500","Special Weather Statement":"#FFE4B5","Storm Surge Warning":"#C450F9","Storm Surge Watch":"#DB7FF7","Tornado Emergency":"#FF2626","Tornado Warning":"#FF2626","Tornado Watch":"#FFFF00","Tropical Storm Warning":"#C96464","Tropical Storm Watch":"#F08080","Tsunami Advisory":"#D2691E","Tsunami Warning":"#FD6347","Tsunami Watch":"#FF00FF","Wind Advisory":"#D2B48C","Wind Chill Advisory":"#AFEEEE","Wind Chill Warning":"#5E80E6","Wind Chill Watch":"#5F9EA0","Winter Storm Warning":"#FF69B4","Winter Storm Watch":"#4F88B8","Winter Weather Advisory":"#8270EF"};
+    const C = {"Areal Flood Advisory":"#00FF7F","Areal Flood Warning":"#00FF00","Areal Flood Watch":"#439768","Avalanche Advisory":"#CD853F","Avalanche Warning":"#1E90FF","Avalanche Watch":"#F4A460","Blizzard Warning":"#FF4500","Blowing Dust Advisory":"#BDB76B","Blowing Dust Warning":"#FFE4C4","Coastal Flood Advisory":"#7CFC00","Coastal Flood Warning":"#389738","Cold Weather Advisory":"#AFEEEE","Dense Fog Advisory":"#A9B8C8","Dense Smoke Advisory":"#F0E68C","Dust Advisory":"#BDB76B","Dust Storm Warning":"#FFE4C4","Excessive Heat Warning":"#D550A4","Excessive Heat Watch":"#B97373","Extreme Cold Warning":"#5E80E6","Extreme Cold Watch":"#5F9EA0","Extreme Heat Warning":"#D550A4","Extreme Heat Watch":"#B97373","Extreme Wind Warning":"#FFF0DD","Fire Weather Watch":"#FFDEAD","Flash Flood Emergency":"#FF2626","Flash Flood Warning":"#C96464","Flash Flood Watch":"#439768","Flood Advisory":"#00FF7F","Flood Statement":"#00FF00","Flood Warning":"#00FF00","Flood Watch":"#439768","Freeze Warning":"#887BD7","Freeze Watch":"#00FFFF","Frost Advisory":"#6495ED","Hard Freeze Warning":"#B959E2","Hard Freeze Watch":"#5E80E6","Hazardous Weather Outlook":"#EEE8AA","Heat Advisory":"#FF7F50","High Wind Warning":"#DAA520","High Wind Watch":"#B8860B","Hurricane Warning":"#E54F6D","Hurricane Watch":"#FF00FF","Hydrologic Outlook":"#90EE90","Ice Storm Warning":"#B966B9","Lake Effect Snow Warning":"#1A9797","Red Flag Warning":"#FF1493","Severe Thunderstorm Warning":"#FFA500","Severe Thunderstorm Watch":"#DB7093","Short Term Forecast":"#98FB98","Snow Squall Warning":"#D550A4","Special Marine Warning":"#FFA500","Special Weather Statement":"#FFE4B5","Storm Surge Warning":"#C450F9","Storm Surge Watch":"#DB7FF7","Tornado Emergency":"#8B00FF","Tornado Warning (confirmed)":"#FF1493","Tornado Warning":"#FF2626","Tornado Watch":"#FFFF00","Tropical Storm Warning":"#C96464","Tropical Storm Watch":"#F08080","Tsunami Advisory":"#D2691E","Tsunami Warning":"#FD6347","Tsunami Watch":"#FF00FF","Wind Advisory":"#D2B48C","Wind Chill Advisory":"#AFEEEE","Wind Chill Warning":"#5E80E6","Wind Chill Watch":"#5F9EA0","Winter Storm Warning":"#FF69B4","Winter Storm Watch":"#4F88B8","Winter Weather Advisory":"#8270EF"};
     if (C[ev]) return C[ev];
     const k = Object.keys(C).find(n => ev.toLowerCase().includes(n.toLowerCase()));
     return k ? C[k] : '#8a99ad';
@@ -91,7 +104,7 @@ window.rainNowText = function (hits, forecast) {
     const box = $('t-alerts');
     try {
       const d = await (await fetch(`https://api.weather.gov/alerts/active?point=${lat},${lon}`, NWS)).json();
-      const list = (d.features || []).map(x => x.properties).filter(p => p.messageType !== 'Cancel').sort((a, b) => rank(a.event) - rank(b.event));
+      const list = (d.features || []).map(x => nbwxTornadoTier(x.properties)).filter(p => p.messageType !== 'Cancel').sort((a, b) => rank(a.event) - rank(b.event));
       box.textContent = '';
       if (!list.length) {
         const p = document.createElement('p'); p.className = 'ok'; p.textContent = `No warnings, watches or advisories for ${name} right now.`;
