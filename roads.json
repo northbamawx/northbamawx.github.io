@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-06T05:05:34+00:00",
+ "updated": "2026-12-06T06:01:29+00:00",
  "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US278 WB @ MP 70.94",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Cullman",
-   "lat": 34.195755999999996,
-   "lon": -86.97000799999999,
-   "start": "2026-12-06T04:52:53Z",
-   "end": "2026-12-06T05:52:53Z",
-   "updated": "2026-12-05T22:53:35Z"
-  },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
