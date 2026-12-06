@@ -36,11 +36,33 @@ window.STATION_PLACES = { DCU: 'Decatur', HSV: 'Huntsville', MDQ: 'Madison Count
   '9A4': 'Courtland', CMD: 'Cullman', '8A1': 'Guntersville', BFZ: 'Albertville', '4A6': 'Scottsboro',
   '4A9': 'Fort Payne', '1M4': 'Haleyville', GZS: 'Pulaski, TN', FYM: 'Fayetteville, TN', BGF: 'Winchester, TN',
   '2M2': 'Lawrenceburg, TN', THA: 'Tullahoma, TN', SYI: 'Shelbyville, TN', LUG: 'Lewisburg, TN' };
+// 2026-12-06: when Iowa State doesn't answer within 6 s, the same rows come from the NWS station
+// feed (it can run behind, so it's only the backup).
+async function nbwxNwsStations() {
+  const ids = Object.keys(window.STATION_PLACES || {});
+  const rows = await Promise.all(ids.map(id =>
+    fetch(`https://api.weather.gov/stations/K${id}/observations/latest`, { headers: { Accept: 'application/geo+json' } })
+      .then(r => (r.ok ? r.json() : null)).catch(() => null)
+      .then(j => {
+        if (!j || !j.properties || !j.properties.timestamp) return null;
+        const p = j.properties, c = (j.geometry || {}).coordinates || [];
+        const place = window.STATION_PLACES[id] || id;
+        return { station: id, name: place, state: /, TN$/.test(place) ? 'TN' : 'AL', utc_valid: p.timestamp,
+                 wxcodes: (p.presentWeather || []).map(w => w.rawString || '').join(' '), lat: c[1], lon: c[0] };
+      })));
+  return rows.filter(Boolean);
+}
+function nbwxFetchTimeout(url, ms) {
+  const c = new AbortController();
+  const t = setTimeout(() => c.abort(), ms);
+  return fetch(url, { signal: c.signal }).finally(() => clearTimeout(t));
+}
 window.stationsNow = async function () {
   const nets = await Promise.all(['AL_ASOS', 'TN_ASOS'].map(n =>
-    fetch(`https://mesonet.agron.iastate.edu/api/1/currents.json?network=${n}`)
+    nbwxFetchTimeout(`https://mesonet.agron.iastate.edu/api/1/currents.json?network=${n}`, 6000)
       .then(r => (r.ok ? r.json() : {})).catch(() => ({}))));
-  return nets.flatMap(j => j.data || []);
+  const rows = nets.flatMap(j => j.data || []);
+  return rows.length ? rows : nbwxNwsStations();
 };
 // 'Light rain', 'Thunderstorms'... for an IEM current report, or null. Only a station's
 // newest report counts, and only if it's under 60 minutes old; mist (BR) and vicinity-only

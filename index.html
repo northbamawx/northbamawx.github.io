@@ -2367,11 +2367,33 @@ window.STATION_PLACES = { DCU: 'Decatur', HSV: 'Huntsville', MDQ: 'Madison Count
   '4A9': 'Fort Payne', '1M4': 'Haleyville', GZS: 'Pulaski, TN', FYM: 'Fayetteville, TN', BGF: 'Winchester, TN',
   '2M2': 'Lawrenceburg, TN', THA: 'Tullahoma, TN', SYI: 'Shelbyville, TN', LUG: 'Lewisburg, TN' };
 const RAIN_NOW_STATIONS = ['DCU', 'HSV', 'MDQ', 'MSL', '9A4', 'CMD', '8A1', 'BFZ', '4A6', '4A9', 'GZS', 'FYM', 'BGF'];
+// 2026-12-06: when Iowa State doesn't answer within 6 s, the same rows come from the NWS station
+// feed (it can run behind, so it's only the backup).
+async function nbwxNwsStations() {
+  const ids = Object.keys(window.STATION_PLACES || {});
+  const rows = await Promise.all(ids.map(id =>
+    fetch(`https://api.weather.gov/stations/K${id}/observations/latest`, { headers: { Accept: 'application/geo+json' } })
+      .then(r => (r.ok ? r.json() : null)).catch(() => null)
+      .then(j => {
+        if (!j || !j.properties || !j.properties.timestamp) return null;
+        const p = j.properties, c = (j.geometry || {}).coordinates || [];
+        const place = window.STATION_PLACES[id] || id;
+        return { station: id, name: place, state: /, TN$/.test(place) ? 'TN' : 'AL', utc_valid: p.timestamp,
+                 wxcodes: (p.presentWeather || []).map(w => w.rawString || '').join(' '), lat: c[1], lon: c[0] };
+      })));
+  return rows.filter(Boolean);
+}
+function nbwxFetchTimeout(url, ms) {
+  const c = new AbortController();
+  const t = setTimeout(() => c.abort(), ms);
+  return fetch(url, { signal: c.signal }).finally(() => clearTimeout(t));
+}
 window.stationsNow = async function () {
   const nets = await Promise.all(['AL_ASOS', 'TN_ASOS'].map(n =>
-    fetch(`https://mesonet.agron.iastate.edu/api/1/currents.json?network=${n}`)
+    nbwxFetchTimeout(`https://mesonet.agron.iastate.edu/api/1/currents.json?network=${n}`, 6000)
       .then(r => (r.ok ? r.json() : {})).catch(() => ({}))));
-  return nets.flatMap(j => j.data || []);
+  const rows = nets.flatMap(j => j.data || []);
+  return rows.length ? rows : nbwxNwsStations();
 };
 // 'Light rain', 'Thunderstorms'... for an IEM current report, or null if nothing is falling.
 window.precipNow = function (row) {
@@ -2864,12 +2886,49 @@ if (!isIOS) document.getElementById('install-how').innerHTML = '<strong>Add Nort
 
 // ---- Rainfall totals (MRMS 24/48/72 h tiles from IEM) ----
 let rainMap = null, rainLayer = null;
+// 2026-12-06: Iowa State down -> NOAA River Forecast Center rainfall (mapservices.weather.noaa.gov),
+// with its own color key built from NOAA's legend.
+const NBWX_QPE = 'https://mapservices.weather.noaa.gov/raster/rest/services/obs/rfc_qpe/MapServer';
+const NBWX_QPE_LAYER = { 24: 25, 48: 33, 72: 37 };
+let nbwxQpeKey = null;
+function nbwxQpeLayer(h, opts) {
+  const Arc = L.TileLayer.extend({ getTileUrl(c) {
+    const R = 20037508.342789244, s = 2 * R / 2 ** c.z;
+    return `${this._url}&bbox=${-R + c.x * s},${R - (c.y + 1) * s},${-R + (c.x + 1) * s},${R - c.y * s}`;
+  } });
+  return new Arc(`${NBWX_QPE}/export?bboxSR=3857&imageSR=3857&size=256,256&format=png32&transparent=true&f=image&layers=show:${NBWX_QPE_LAYER[h] || 25}&_t=${Math.floor(Date.now() / 900000)}`, opts);
+}
+async function nbwxQpeLegend() {
+  if (nbwxQpeKey) return nbwxQpeKey;
+  const j = await (await fetch(`${NBWX_QPE}/legend?f=json`)).json();
+  const lay = (j.layers || []).find(l => l.layerId === 28);
+  nbwxQpeKey = (lay ? lay.legend : []).filter(x => !/less than|missing/i.test(x.label)).reverse();
+  return nbwxQpeKey;
+}
+function nbwxShowRainKey(noaa) {
+  const key = document.querySelector('.rain-key');
+  if (!key) return;
+  if (!key.dataset.iem) key.dataset.iem = key.innerHTML;
+  if (!noaa) { key.innerHTML = key.dataset.iem; return; }
+  nbwxQpeLegend().then(items => {
+    key.textContent = '';
+    const s = document.createElement('span'); s.textContent = 'Inches of rain'; key.appendChild(s);
+    const bar = document.createElement('span'); bar.style.cssText = 'display:inline-flex;gap:0;align-items:center;flex-wrap:wrap';
+    items.forEach(x => { const i = document.createElement('img'); i.src = `data:${x.contentType};base64,${x.imageData}`; i.alt = x.label; i.title = x.label + ' in'; i.width = 14; i.height = 14; bar.appendChild(i); });
+    key.appendChild(bar);
+    const e = document.createElement('span'); e.textContent = '0.01 to 10+ in. Source: NOAA River Forecast Centers (backup while Iowa State is down)'; key.appendChild(e);
+  }).catch(() => {});
+}
 function setRainPeriod(h) {
   if (!rainMap) return;
-  if (rainLayer) rainMap.removeLayer(rainLayer);
-  const slot = Math.floor(Date.now() / 900000);
-  rainLayer = L.tileLayer(`https://mesonet.agron.iastate.edu/cache/tile.py/1.0.0/q2-p${h}h-900913/{z}/{x}/{y}.png?${slot}`,
-    { opacity: 0.75, maxNativeZoom: 10, maxZoom: 11, zIndex: 5 }).addTo(rainMap);
+  nbwxIemUp().then(up => {
+    if (rainLayer) rainMap.removeLayer(rainLayer);
+    const slot = Math.floor(Date.now() / 900000);
+    rainLayer = (up
+      ? L.tileLayer(`https://mesonet.agron.iastate.edu/cache/tile.py/1.0.0/q2-p${h}h-900913/{z}/{x}/{y}.png?${slot}`, { opacity: 0.75, maxNativeZoom: 10, maxZoom: 11, zIndex: 5 })
+      : nbwxQpeLayer(h, { opacity: 0.75, maxZoom: 11, zIndex: 5 })).addTo(rainMap);
+    nbwxShowRainKey(!up);
+  });
 }
 async function initRainMap() {
   if (!window.L) return;
@@ -2958,12 +3017,57 @@ const LSR_TYPES = [[/tornado|funnel/i, '#FF2B2B', 'Tornado'], [/hail/i, '#22c3ff
   [/wnd|wind|gust/i, '#FFA500', 'Wind'], [/snow|ice|sleet|freez/i, '#b9a7ff', 'Winter'], [/./, '#DAA520', 'Report']];
 let lsrLayer = null, lsrShowAll = false;
 function lsrStyle(t) { return LSR_TYPES.find(([re]) => re.test(t || '')); }
+// 2026-12-06: Iowa State's storm-report feed down -> the NWS offices' own Local Storm Report
+// bulletins (api.weather.gov), parsed here into the same shape.
+const NBWX_TZ = { EST: -5, EDT: -4, CST: -6, CDT: -5 };
+function nbwxParseLsr(text, wfo) {
+  const m = /^\s*\d{3,4} (?:AM|PM) ([A-Z]{3,4}) /m.exec(text || '');
+  const off = NBWX_TZ[m && m[1]] ?? -6;
+  const L = (text || '').replace(/\r/g, '').split('\n'), out = [];
+  const r1 = /^(\d{4}) (AM|PM)\s+(.{16})\s(.{23})\s*(\d+\.\d+)N\s+(\d+\.\d+)W\s*$/;
+  const r2 = /^(\d{2})\/(\d{2})\/(\d{4})\s+(.{16})\s(.{18})\s*([A-Z]{2})\s+(.*)$/;
+  for (let i = 0; i < L.length - 1; i++) {
+    const a = r1.exec(L[i].trimEnd()), b = a && r2.exec(L[i + 1].trimEnd());
+    if (!a || !b) continue;
+    let h = parseInt(a[1].slice(0, -2), 10) % 12 + (a[2] === 'PM' ? 12 : 0), mi = parseInt(a[1].slice(-2), 10);
+    const valid = new Date(Date.UTC(+b[3], +b[1] - 1, +b[2], h - off, mi));
+    let j = i + 2; const rem = [];
+    while (j < L.length && !L[j].trim()) j++;
+    while (j < L.length && L[j].startsWith('            ') && L[j].trim()) rem.push(L[j++].trim());
+    const mm = /^[EMU]?(\d+(?:\.\d+)?)\s*([A-Z]+)?/.exec(b[4].trim());
+    out.push({ type: 'Feature', geometry: { type: 'Point', coordinates: [-parseFloat(a[6]), parseFloat(a[5])] },
+      properties: { valid: valid.toISOString().replace('.000', ''), typetext: a[3].trim().replace(/\s+/g, ' ').toUpperCase(),
+        magnitude: mm ? parseFloat(mm[1]) : null, unit: mm ? (mm[2] || '') : '', city: a[4].trim().replace(/\s+/g, ' '),
+        county: b[5].trim().replace(/\s+/g, ' '), st: b[6], source: b[7].trim(), remark: rem.join(' '), wfo } });
+    i = j - 1;
+  }
+  return out;
+}
+async function nbwxNwsReports(wfos, hours) {
+  const since = Date.now() - hours * 3600000, seen = new Set(), feats = [];
+  for (const w of wfos) {
+    let g = [];
+    try { g = (await (await fetch(`https://api.weather.gov/products/types/LSR/locations/${w}`)).json())['@graph'] || []; } catch (e) { continue; }
+    g = g.filter(it => new Date(it.issuanceTime) >= since - 3600000).slice(0, 40);
+    const texts = await Promise.all(g.map(it => fetch(it['@id']).then(r => r.json()).then(j => j.productText || '').catch(() => '')));
+    texts.forEach(t => nbwxParseLsr(t, w).forEach(f => {
+      const p = f.properties, k = p.valid + p.city + p.typetext;
+      if (new Date(p.valid) < since || seen.has(k)) return;
+      seen.add(k); feats.push(f);
+    }));
+  }
+  return { features: feats };
+}
 async function loadReports() {
   const list = document.getElementById('lsr');
   try {
-    const r = await fetch('https://mesonet.agron.iastate.edu/geojson/lsr.php?wfos=HUN,OHX&hours=48');
-    if (!r.ok) throw new Error(r.status);
-    const feats = ((await r.json()).features || []).filter(f => LSR_COUNTIES.has((f.properties.st || '') + ':' + (f.properties.county || '')))
+    let data = null;
+    try {
+      const r = await nbwxFetchTimeout('https://mesonet.agron.iastate.edu/geojson/lsr.php?wfos=HUN,OHX&hours=48', 8000);
+      if (r.ok) data = await r.json();
+    } catch (e) { data = null; }
+    if (!data) data = await nbwxNwsReports(['HUN', 'OHX'], 48);
+    const feats = (data.features || []).filter(f => LSR_COUNTIES.has((f.properties.st || '') + ':' + (f.properties.county || '')))
       .sort((a, b) => (b.properties.valid || '').localeCompare(a.properties.valid || ''));
     list.textContent = '';
     if (!feats.length) { list.innerHTML = '<li class="news-empty">No storm reports from our counties in the last 48 hours.</li>'; }
