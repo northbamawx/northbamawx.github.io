@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-06T01:05:32+00:00",
+ "updated": "2026-12-06T02:05:40+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231/431 SB @ MP 341.53",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.827768,
-   "lon": -86.571584,
-   "start": "2026-12-05T23:10:24Z",
-   "end": "2026-12-06T01:15:00Z",
-   "updated": "2026-12-06T00:10:28.0165988Z"
+   "where": "I-65 SB @ MP 347.8",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.  n",
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.735932,
+   "lon": -86.937992,
+   "start": "2026-12-06T01:37:56Z",
+   "end": "2026-12-06T02:37:56Z",
+   "updated": "2026-12-05T19:38:44Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231 NB/SB @ MP 290.02",
+   "where": "US231/431 SB @ MP 333.82",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Marshall",
-   "city": "Arab",
-   "lat": 34.369112,
-   "lon": -86.511096,
-   "start": "2026-12-05T22:28:18Z",
-   "end": "2026-12-06T01:30:00Z",
-   "updated": "2026-12-06T00:32:02.370618Z"
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.720056,
+   "lon": -86.595328,
+   "start": "2026-12-06T01:10:03Z",
+   "end": "2026-12-06T02:10:03Z",
+   "updated": "2026-12-05T19:11:31Z"
   }
  ]
 }
