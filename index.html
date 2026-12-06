@@ -1513,6 +1513,29 @@ async function loadForecast() {
   }
 }
 
+// 2026-12-06: Iowa State's radar tiles went down mid-outbreak and the radar here went blank.
+// nbwxIemUp() checks them (once per 2 minutes); when they're down the radar comes from NOAA's
+// national mosaic instead (latest picture only -- NOAA's has no 5-minute loop frames).
+const NBWX_IEM_PROBE = 'https://mesonet.agron.iastate.edu/cache/tile.py/1.0.0/nexrad-n0q-900913/6/16/25.png';
+let _nbwxIemCheck = null;
+function nbwxIemUp() {
+  if (_nbwxIemCheck && Date.now() - _nbwxIemCheck.t < 120000) return _nbwxIemCheck.p;
+  const p = new Promise(res => {
+    const img = new Image();
+    const to = setTimeout(() => { img.onload = img.onerror = null; res(false); }, 6000);
+    img.onload = () => { clearTimeout(to); res(true); };
+    img.onerror = () => { clearTimeout(to); res(false); };
+    img.src = NBWX_IEM_PROBE + '?' + Date.now();
+  });
+  _nbwxIemCheck = { t: Date.now(), p };
+  return p;
+}
+function nbwxNoaaRadarLayer(opts) {
+  return L.tileLayer.wms('https://opengeo.ncep.noaa.gov/geoserver/conus/ows', Object.assign({
+    layers: 'conus_bref_qcd', format: 'image/png', transparent: true, version: '1.3.0' }, opts));
+}
+let nbwxNoaaRadar = false;
+
 // ---- Radar: Iowa State Mesonet NEXRAD mosaic, 5-minute frames for the last 50 min ----
 const RADAR_FRAMES = ['m50m','m45m','m40m','m35m','m30m','m25m','m20m','m15m','m10m','m05m',''];
 let radarMap = null, radarLayers = [], radarIdx = RADAR_FRAMES.length - 1, radarTimer = null, warnLayer = null;
@@ -1527,6 +1550,11 @@ function frameLabel(i) {
   return t.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
 }
 function showFrame(i) {
+  if (nbwxNoaaRadar) {
+    radarLayers.forEach(l => l.setOpacity(0.75));
+    document.getElementById('radar-time').textContent = frameLabel(RADAR_FRAMES.length - 1) + ' (latest, NOAA backup radar)';
+    return;
+  }
   radarLayers.forEach((l, j) => l.setOpacity(j === i ? 0.75 : 0));
   document.getElementById('radar-time').textContent = frameLabel(i) + (i === RADAR_FRAMES.length - 1 ? ' (latest)' : '');
 }
@@ -1546,11 +1574,16 @@ function setPlaying(on) {
   btn.setAttribute('aria-label', on ? 'Pause animation' : 'Play animation');
 }
 function buildRadarLayers() {
-  radarLayers.forEach(l => radarMap.removeLayer(l));
-  // Cache-bust per 5-minute slot so a long-open page keeps up.
-  const slot = Math.floor(Date.now() / 300000);
-  radarLayers = RADAR_FRAMES.map(f => L.tileLayer(radarUrl(f) + '?' + slot, { opacity: 0, zIndex: 5, maxNativeZoom: 10, maxZoom: 12 }).addTo(radarMap));
-  showFrame(radarIdx);
+  nbwxIemUp().then(up => {
+    radarLayers.forEach(l => radarMap.removeLayer(l));
+    // Cache-bust per 5-minute slot so a long-open page keeps up.
+    const slot = Math.floor(Date.now() / 300000);
+    nbwxNoaaRadar = !up;
+    radarLayers = up
+      ? RADAR_FRAMES.map(f => L.tileLayer(radarUrl(f) + '?' + slot, { opacity: 0, zIndex: 5, maxNativeZoom: 10, maxZoom: 12 }).addTo(radarMap))
+      : [nbwxNoaaRadarLayer({ opacity: 0.75, zIndex: 5, maxZoom: 12, _t: slot }).addTo(radarMap)];
+    showFrame(radarIdx);
+  });
 }
 async function loadWarnings() {
   try {
@@ -2128,9 +2161,11 @@ async function loadLightning() {
   try { await loadLightningGLM(); } catch (e) {
     try { await loadLightningBackup(); } catch (e2) { document.getElementById('ltg-time').textContent = 'Lightning data unavailable right now'; }
   }
+  const up = await nbwxIemUp();
   if (ltgRadar) ltgMap.removeLayer(ltgRadar);
-  ltgRadar = L.tileLayer(`https://mesonet.agron.iastate.edu/cache/tile.py/1.0.0/nexrad-n0q-900913/{z}/{x}/{y}.png?${Math.floor(Date.now() / 120000)}`,
-    { opacity: 0.35, zIndex: 5 }).addTo(ltgMap);
+  ltgRadar = (up
+    ? L.tileLayer(`https://mesonet.agron.iastate.edu/cache/tile.py/1.0.0/nexrad-n0q-900913/{z}/{x}/{y}.png?${Math.floor(Date.now() / 120000)}`, { opacity: 0.35, zIndex: 5 })
+    : nbwxNoaaRadarLayer({ opacity: 0.35, zIndex: 5, _t: Math.floor(Date.now() / 120000) })).addTo(ltgMap);
 }
 async function initLightning() {
   if (!window.L) return;

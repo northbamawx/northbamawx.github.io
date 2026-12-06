@@ -197,6 +197,28 @@ window.rainNowText = function (hits, forecast) {
     } catch (e) { box.innerHTML = '<p>Forecast unavailable right now.</p>'; }
   }
 
+  // 2026-12-06: Iowa State's radar tiles went down mid-outbreak and the radar here went blank.
+  // nbwxIemUp() checks them (once per 2 minutes); when they're down the radar comes from NOAA's
+  // national mosaic instead (latest picture only -- NOAA's has no 5-minute loop frames).
+  const NBWX_IEM_PROBE = 'https://mesonet.agron.iastate.edu/cache/tile.py/1.0.0/nexrad-n0q-900913/6/16/25.png';
+  let _nbwxIemCheck = null;
+  function nbwxIemUp() {
+    if (_nbwxIemCheck && Date.now() - _nbwxIemCheck.t < 120000) return _nbwxIemCheck.p;
+    const p = new Promise(res => {
+      const img = new Image();
+      const to = setTimeout(() => { img.onload = img.onerror = null; res(false); }, 6000);
+      img.onload = () => { clearTimeout(to); res(true); };
+      img.onerror = () => { clearTimeout(to); res(false); };
+      img.src = NBWX_IEM_PROBE + '?' + Date.now();
+    });
+    _nbwxIemCheck = { t: Date.now(), p };
+    return p;
+  }
+  function nbwxNoaaRadarLayer(opts) {
+    return L.tileLayer.wms('https://opengeo.ncep.noaa.gov/geoserver/conus/ows', Object.assign({
+      layers: 'conus_bref_qcd', format: 'image/png', transparent: true, version: '1.3.0' }, opts));
+  }
+
   function initRadar() {
     if (!window.L) return;
     const map = L.map('t-radar', { scrollWheelZoom: false, zoomSnap: 0.5 }).setView([+lat, +lon], 9);
@@ -205,8 +227,11 @@ window.rainNowText = function (hits, forecast) {
     map.createPane('labels'); map.getPane('labels').style.zIndex = 650; map.getPane('labels').style.pointerEvents = 'none';
     L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}', { pane: 'labels' }).addTo(map);
     let radar = null;
-    const refresh = () => {
-      const next = L.tileLayer(`https://mesonet.agron.iastate.edu/cache/tile.py/1.0.0/nexrad-n0q-900913/{z}/{x}/{y}.png?${Math.floor(Date.now() / 300000)}`, { opacity: 0.75 }).addTo(map);
+    const refresh = async () => {
+      const slot = Math.floor(Date.now() / 300000);
+      const next = ((await nbwxIemUp())
+        ? L.tileLayer(`https://mesonet.agron.iastate.edu/cache/tile.py/1.0.0/nexrad-n0q-900913/{z}/{x}/{y}.png?${slot}`, { opacity: 0.75 })
+        : nbwxNoaaRadarLayer({ opacity: 0.75, _t: slot })).addTo(map);
       if (radar) setTimeout(((old) => () => map.removeLayer(old))(radar), 1500);
       radar = next;
     };
