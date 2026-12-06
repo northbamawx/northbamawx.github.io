@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-05T23:52:02+00:00",
+ "updated": "2026-12-06T00:05:33+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231/431 SB @ MP 341.53",
+   "where": "I-65 NB/SB @ MP 337.62",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.827768,
-   "lon": -86.571584,
-   "start": "2026-12-05T23:10:24Z",
-   "end": "2026-12-06T00:10:24Z",
-   "updated": "2026-12-05T23:26:59.0217317Z"
+   "county": "Limestone",
+   "city": "Decatur",
+   "lat": 34.594775999999996,
+   "lon": -86.901488,
+   "start": "2026-12-05T23:59:19Z",
+   "end": "2026-12-06T00:59:19Z",
+   "updated": "2026-12-05T18:03:01Z"
   },
   {
    "type": "Crash",
@@ -33,6 +33,20 @@
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
+   "where": "US231/431 SB @ MP 341.53",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.827768,
+   "lon": -86.571584,
+   "start": "2026-12-05T23:10:24Z",
+   "end": "2026-12-06T00:10:24Z",
+   "updated": "2026-12-05T23:26:59.0217317Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
    "where": "US431 NB/SB @ MP 281.7",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Marshall",
@@ -41,7 +55,7 @@
    "lon": -86.15721599999999,
    "start": "2026-12-05T23:45:53Z",
    "end": "2026-12-06T00:45:53Z",
-   "updated": "2026-12-05T17:45:59Z"
+   "updated": "2026-12-05T23:53:56.7692359Z"
   },
   {
    "type": "Crash",
@@ -56,6 +70,20 @@
    "start": "2026-12-05T22:28:18Z",
    "end": "2026-12-06T00:30:00Z",
    "updated": "2026-12-05T23:26:59.0216608Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US31 NB @ MP 356.9",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Decatur",
+   "lat": 34.589183999999996,
+   "lon": -86.980432,
+   "start": "2026-12-06T00:01:53Z",
+   "end": "2026-12-06T01:01:53Z",
+   "updated": "2026-12-05T18:02:43Z"
   }
  ]
 }
