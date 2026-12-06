@@ -1,11 +1,17 @@
 {
- "updated": 1796573703,
+ "updated": 1796575503,
  "local": true,
  "items": [
   {
    "title": "Tracking severe weather: Latest warnings across North Alabama",
    "source": "WAFF",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ3RBa2FjWEVURGhrZkFqMGJmdWFXSjhFcUdlaWdnV1QzOFp2TXBpclhVRktQdVBXVkVfZ1YzcGtaR3NTbG1wVy1TODNkLU1Eb0ZaQVhxb1c1aHRTZmR0aU51blRxUnVUS1A5VE13UGNqajJnUWxyVEtteGlnSXlmUU0yZTRwRTlHNmlOaGc1V0NnT2lHMUdPcQ?oc=5",
+   "published": 1796571360
+  },
+  {
+   "title": "Tracking severe weather: Latest warnings, watches across North Alabama",
+   "source": "WAFF",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMzlYcGFzaGxONE14ZzMxbzFfWHFaaHRkeTBUTVh6QWJFejJuTTJTelFzZmxod2Y1amJPUGE0bWNiSTlNc3Y0cGdoTzVpVW5PVW1mTGd2VC1STl9oV0VoYXFKTjU4SU53SUI1V0x1WlZ0TDdvSzZCRno2YTFxSmFHR0RublBhZXJxdkxPbDZiUFBKMW9HcUt1Y25SeUtlUERiZFNR?oc=5",
    "published": 1796571360
   },
   {
@@ -27,10 +33,10 @@
    "published": 1796566374
   },
   {
-   "title": "Tornado Watch through 3 P.M. CST for North Alabama Counties",
+   "title": "Strong/severe thunderstorms today",
    "source": "WAFF",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNGpxTFJGb1FkOVhRc0EwS0I3NGpvLXplY1g0X0dsWE9XaG93Z0FBcnVCNldUTHZfTV9jZmc4dy1qOWZCb25qeGt6M0hLVXoyYnFhOVMzQ1hXVXBsaW8wU2s0Njh0S2dGV3l3cG91aG5kNGt6SFowNTdFT1VwQVVWbjRVNklPbVpRbHFDNWhUSQ?oc=5",
-   "published": 1796566260
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92VmhFT01tQVdsemhwY3F4MzFUQzE3b1NySjRBOHRSNFhXUXhoTXF0dThyQ3pNWTlTYXNWZUFtbVJ2Z3lvYUprNnloaEZuQjg4MGRJSzliQk1QNUxYWkI3TExDbTVTMVBoSEVfbVZqbTVZUUHSAYcBQVVfeXFMUDNfVllhRFlFRzdSVGNFOVVfcU5CeU5oaW9haFNRcmhSdEJERFZlWG82NFl4LWxZYzhFNkR6NEU5LUNLNG5vcVdRRWVKX29zLXp4N2M0TVRCNEVjR3BaUzNSVHphTm96MHNNaExXSGEtWUxnYUF5VnpXQ2RVMzdsa2ZicEpucEJj?oc=5",
+   "published": 1796548980
   },
   {
    "title": "Sunday Tornado Risk Could Disrupt Huntsville, Birmingham Drives",
@@ -49,12 +55,6 @@
    "source": "rocketcitynow.com",
    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOa25hR0toNENzYVQycVZDUktrVjl6SDRPLTQyZkRUMDh3eldLS0FITENhR3NaeVpXVFZNU3NvNWVPM1p1NUZrMWNUajJkdzdTRC1oMkxRZEwzMS1LQW1wTjRpQ3paVHdIT00yTkdMV1NhMkwwUGpIQ1ZoZS1YMXFrem9uLVB5enJJcHg4RVFQS1p0dEI4UTVnSlVPclNSQ3I1XzFEcGtKcEYwVEgtQWRJdzNqWjhYampGcDd1SWQxNk9ZMy1nN1M4TERVeTFQQVN6TkRGcWo1UTlubTFfcXlzR1JoUURSbUZ3enZJV096TDRsckFaQjl2d3hNYS0?oc=5",
    "published": 1796414013
-  },
-  {
-   "title": "Sunday Severe Storm Risk Upgraded to Level 3 for Parts of North Alabama",
-   "source": "weisradio.com",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBoT0gyZE16YWN0WVRSU3RfUVJ4NVVyM00wY1BibTZHejJEclAyaFFhVFVDa1dFVDE0TWF4N1JRSDN4MWU2dzlnM2ExQUVkOHZla2dMYWhrdFZVZGloS0hwYldyTFMzUDZDaTZEalloTUNSeW9YVFpocXhTcTg?oc=5",
-   "published": 1796394113
   }
  ]
 }
