@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-07T20:05:33+00:00",
+ "updated": "2026-12-07T21:05:34+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 92.18",
+   "where": "I-59 SB @ MP 241.01",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.745591999999995,
-   "lon": -86.68197599999999,
-   "start": "2026-12-07T19:36:55Z",
-   "end": "2026-12-07T20:36:55Z",
-   "updated": "2026-12-07T13:37:14Z"
+   "county": "DeKalb",
+   "city": "Valley Head",
+   "lat": 34.711804,
+   "lon": -85.55676,
+   "start": "2026-12-07T20:45:50Z",
+   "end": "2026-12-07T21:15:00Z",
+   "updated": "2026-12-07T21:03:41.7761512Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL205 SB @ MP 8",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Marshall",
-   "city": "Albertville",
-   "lat": 34.257912,
-   "lon": -86.198752,
-   "start": "2026-12-07T19:53:24Z",
-   "end": "2026-12-07T20:53:24Z",
-   "updated": "2026-12-07T13:54:24Z"
+   "where": "US31 SB @ MP 358.88",
+   "detail": "Crash with lane blockage. Please use caution when traveling thorough this area.",
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.614656,
+   "lon": -86.97175999999999,
+   "start": "2026-12-07T20:57:23Z",
+   "end": "2026-12-07T21:57:23Z",
+   "updated": "2026-12-07T14:59:13Z"
   }
  ]
 }

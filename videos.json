@@ -1,6 +1,12 @@
 {
- "updated": 1796673933,
+ "updated": 1796677534,
  "items": [
+  {
+   "id": "VIxlV2342CY",
+   "title": "Pattern Watch: Near Normal Temperatures This Week",
+   "short": true,
+   "published": 1796677381
+  },
   {
    "id": "Mm_WwvZ9R6U",
    "title": "December 6, 2026 Tornado Warnings Recap - North Alabama & Southern Tennessee",
@@ -42,12 +48,6 @@
    "title": "Flood Warning - Madison, Jackson, Franklin and 2 more counties - December 06, 2026",
    "short": true,
    "published": 1796601239
-  },
-  {
-   "id": "RjRO5gs6eJg",
-   "title": "Flash Flood Warning - Giles, Jackson, DeKalb and 4 more counties - December 06, 2026",
-   "short": true,
-   "published": 1796600964
   }
  ]
 }
