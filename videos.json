@@ -1,6 +1,12 @@
 {
- "updated": 1796681133,
+ "updated": 1796684734,
  "items": [
+  {
+   "id": "WCCQ_SvMmHA",
+   "title": "Flood Warning - Lawrence County - December 07, 2026",
+   "short": true,
+   "published": 1796684591
+  },
   {
    "id": "VIxlV2342CY",
    "title": "Pattern Watch: Near Normal Temperatures This Week",
@@ -42,12 +48,6 @@
    "title": "Flash Flood Warning - Giles, Jackson, DeKalb Counties - December 06, 2026",
    "short": true,
    "published": 1796602891
-  },
-  {
-   "id": "GYCc8F7vQQI",
-   "title": "Flood Warning - Madison, Jackson, Franklin and 2 more counties - December 06, 2026",
-   "short": true,
-   "published": 1796601239
   }
  ]
 }

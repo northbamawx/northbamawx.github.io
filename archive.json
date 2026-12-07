@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T21:05:34+00:00",
+ "updated": "2026-12-07T23:05:34+00:00",
  "days": [
   {
    "date": "2026-12-06",
@@ -91,8 +91,8 @@
     {
      "url": "https://mesonet.agron.iastate.edu/vtec/?year=2026&wfo=KHUN&phenomena=TO&significance=W&eventid=0017",
      "counties": [
-      "Cullman",
-      "Marshall"
+      "Marshall",
+      "Cullman"
      ],
      "time": "12:48 PM"
     },
