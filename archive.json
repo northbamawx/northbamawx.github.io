@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:05:33+00:00",
+ "updated": "2026-12-07T06:05:33+00:00",
  "days": [
   {
    "date": "2026-12-06",
@@ -66,17 +66,17 @@
     {
      "url": "https://mesonet.agron.iastate.edu/vtec/?year=2026&wfo=KHUN&phenomena=TO&significance=W&eventid=0014",
      "counties": [
-      "DeKalb",
       "Jackson",
-      "Marshall"
+      "Marshall",
+      "DeKalb"
      ],
      "time": "11:58 AM"
     },
     {
      "url": "https://mesonet.agron.iastate.edu/vtec/?year=2026&wfo=KHUN&phenomena=TO&significance=W&eventid=0015",
      "counties": [
-      "DeKalb",
       "Cullman",
+      "DeKalb",
       "Marshall"
      ],
      "time": "12:00 PM"
