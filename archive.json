@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T04:05:33+00:00",
+ "updated": "2026-12-07T05:05:33+00:00",
  "days": [
   {
    "date": "2026-12-06",
-   "tor": 10,
-   "svr": 17,
-   "ffw": 8,
+   "tor": 12,
+   "svr": 21,
+   "ffw": 9,
    "counties": [
     "Colbert",
     "Cullman",
@@ -36,8 +36,8 @@
      "url": "https://mesonet.agron.iastate.edu/vtec/?year=2026&wfo=KHUN&phenomena=TO&significance=W&eventid=0010",
      "counties": [
       "Franklin TN",
-      "Lincoln TN",
-      "Moore TN"
+      "Moore TN",
+      "Lincoln TN"
      ],
      "time": "9:40 AM"
     },
@@ -67,17 +67,17 @@
      "url": "https://mesonet.agron.iastate.edu/vtec/?year=2026&wfo=KHUN&phenomena=TO&significance=W&eventid=0014",
      "counties": [
       "DeKalb",
-      "Marshall",
-      "Jackson"
+      "Jackson",
+      "Marshall"
      ],
      "time": "11:58 AM"
     },
     {
      "url": "https://mesonet.agron.iastate.edu/vtec/?year=2026&wfo=KHUN&phenomena=TO&significance=W&eventid=0015",
      "counties": [
+      "DeKalb",
       "Cullman",
-      "Marshall",
-      "DeKalb"
+      "Marshall"
      ],
      "time": "12:00 PM"
     },
@@ -102,6 +102,20 @@
       "Cullman"
      ],
      "time": "1:09 PM"
+    },
+    {
+     "url": "https://mesonet.agron.iastate.edu/vtec/?year=2026&wfo=KHUN&phenomena=TO&significance=W&eventid=0019",
+     "counties": [
+      "DeKalb"
+     ],
+     "time": "1:37 PM"
+    },
+    {
+     "url": "https://mesonet.agron.iastate.edu/vtec/?year=2026&wfo=KHUN&phenomena=TO&significance=W&eventid=0020",
+     "counties": [
+      "DeKalb"
+     ],
+     "time": "2:25 PM"
     }
    ]
   },
@@ -525,8 +539,8 @@
     {
      "url": "https://mesonet.agron.iastate.edu/vtec/?year=2026&wfo=KHUN&phenomena=TO&significance=W&eventid=0005",
      "counties": [
-      "Jackson",
       "Madison",
+      "Jackson",
       "Franklin TN"
      ],
      "time": "4:03 PM"
@@ -550,8 +564,8 @@
     {
      "url": "https://mesonet.agron.iastate.edu/vtec/?year=2026&wfo=KHUN&phenomena=TO&significance=W&eventid=0008",
      "counties": [
-      "Madison",
-      "Jackson"
+      "Jackson",
+      "Madison"
      ],
      "time": "7:17 PM"
     }
@@ -826,8 +840,8 @@
     {
      "url": "https://mesonet.agron.iastate.edu/vtec/?year=2026&wfo=KHUN&phenomena=TO&significance=W&eventid=0001",
      "counties": [
-      "Colbert",
-      "Lauderdale"
+      "Lauderdale",
+      "Colbert"
      ],
      "time": "9:32 PM"
     },
