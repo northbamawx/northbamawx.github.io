@@ -1,6 +1,12 @@
 {
- "updated": 1796731533,
+ "updated": 1796735134,
  "items": [
+  {
+   "id": "M1gLCKSnk98",
+   "title": "Huntsville Weather Forecast: Patchy Freezing Fog & 59° Tuesday",
+   "short": true,
+   "published": 1796733763
+  },
   {
    "id": "WCCQ_SvMmHA",
    "title": "Flood Warning - Lawrence County - December 07, 2026",
@@ -42,12 +48,6 @@
    "title": "Flash Flood Warning - Jackson, DeKalb Counties - December 06, 2026",
    "short": true,
    "published": 1796606446
-  },
-  {
-   "id": "ZF_wem-MsY8",
-   "title": "Flash Flood Warning - Giles, Jackson, DeKalb Counties - December 06, 2026",
-   "short": true,
-   "published": 1796602891
   }
  ]
 }

@@ -1,4 +1,33 @@
 {
- "updated": "2026-12-08T12:05:33+00:00",
- "events": []
+ "updated": "2026-12-08T13:05:35+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US231/431 SB @ MP 341.43",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.826916,
+   "lon": -86.571576,
+   "start": "2026-12-08T12:55:03Z",
+   "end": "2026-12-08T13:55:03Z",
+   "updated": "2026-12-08T06:58:47Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US31 NB/SB @ MP 358.11",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Decatur",
+   "lat": 34.605608,
+   "lon": -86.97995999999999,
+   "start": "2026-12-08T12:26:12Z",
+   "end": "2026-12-08T13:26:12Z",
+   "updated": "2026-12-08T06:26:31Z"
+  }
+ ]
 }
