@@ -1,19 +1,4 @@
 {
- "updated": "2026-12-08T04:55:00+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL69 NB/SB @ MP 250.53",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Cullman",
-   "lat": 34.21824,
-   "lon": -86.756008,
-   "start": "2026-12-08T03:11:02Z",
-   "end": "2026-12-08T05:00:00Z",
-   "updated": "2026-12-08T04:13:14.7349492Z"
-  }
- ]
+ "updated": "2026-12-08T05:05:34+00:00",
+ "events": []
 }
