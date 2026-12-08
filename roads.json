@@ -1,33 +1,47 @@
 {
- "updated": "2026-12-08T22:05:35+00:00",
+ "updated": "2026-12-08T23:05:35+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US31 NB/SB @ MP 373.19",
+   "where": "AL157 NB/SB @ MP 0.59",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.812847999999995,
-   "lon": -86.94722399999999,
-   "start": "2026-12-08T21:27:37Z",
-   "end": "2026-12-08T22:27:37Z",
-   "updated": "2026-12-08T15:28:35Z"
+   "county": "Cullman",
+   "city": "Cullman",
+   "lat": 34.192464,
+   "lon": -86.786296,
+   "start": "2026-12-08T22:53:39Z",
+   "end": "2026-12-08T23:53:39Z",
+   "updated": "2026-12-08T16:55:00Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231/431 SB @ MP 334.24",
+   "where": "AL17 NB/SB @ MP 338.77",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Lauderdale",
+   "city": "Florence",
+   "lat": 34.891024,
+   "lon": -87.671784,
+   "start": "2026-12-08T22:37:47Z",
+   "end": "2026-12-08T23:37:47Z",
+   "updated": "2026-12-08T16:38:49Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "I-565 EB @ MP 18.71",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
    "city": "Huntsville",
-   "lat": 34.726864,
-   "lon": -86.596648,
-   "start": "2026-12-08T21:13:46Z",
-   "end": "2026-12-08T22:13:46Z",
-   "updated": "2026-12-08T21:26:47.8370914Z"
+   "lat": 34.729228,
+   "lon": -86.60163999999999,
+   "start": "2026-12-08T22:43:12Z",
+   "end": "2026-12-08T23:43:12Z",
+   "updated": "2026-12-08T16:48:13Z"
   },
   {
    "type": "Crash",
@@ -40,36 +54,50 @@
    "lat": 34.362528,
    "lon": -86.40395199999999,
    "start": "2026-12-08T21:33:42Z",
-   "end": "2026-12-08T22:33:42Z",
-   "updated": "2026-12-08T15:34:59Z"
+   "end": "2026-12-08T23:30:00Z",
+   "updated": "2026-12-08T22:32:40.6707965Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US31 NB/SB @ MP 356.6",
+   "where": "AL67 SB @ MP 29.1",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Morgan",
-   "city": "Decatur",
-   "lat": 34.583912,
-   "lon": -86.980552,
-   "start": "2026-12-08T21:29:50Z",
-   "end": "2026-12-08T22:29:50Z",
-   "updated": "2026-12-08T21:37:48.0239848Z"
+   "city": "Somerville",
+   "lat": 34.484704,
+   "lon": -86.82996,
+   "start": "2026-12-08T22:41:49Z",
+   "end": "2026-12-08T23:41:49Z",
+   "updated": "2026-12-08T16:42:29Z"
   },
   {
-   "type": "Crash",
+   "type": "Incident",
    "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL67 NB/SB @ MP 42.19",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Decatur",
-   "lat": 34.576952,
-   "lon": -87.017832,
-   "start": "2026-12-08T21:50:23Z",
-   "end": "2026-12-08T22:50:23Z",
-   "updated": "2026-12-08T15:51:27Z"
+   "title": "Congestion",
+   "where": "I-565 EB @ MP 20.08",
+   "detail": "Congestion building in the area eastbound. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.741448,
+   "lon": -86.583344,
+   "start": "2026-12-08T22:25:09Z",
+   "end": "2026-12-09T00:45:00Z",
+   "updated": "2026-12-08T22:32:40.671072Z"
+  },
+  {
+   "type": "Incident",
+   "severity": "ModerateDelay",
+   "title": "Congestion",
+   "where": "I-565 WB @ MP 14.49",
+   "detail": "Congestion building westbound. Please use caution when traveling through this area",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.70726,
+   "lon": -86.669856,
+   "start": "2026-12-08T22:27:11Z",
+   "end": "2026-12-08T23:45:00Z",
+   "updated": "2026-12-08T16:28:46Z"
   }
  ]
 }
