@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T10:05:35+00:00",
+ "updated": "2026-12-08T11:05:36+00:00",
  "days": [
   {
    "date": "2026-12-06",
@@ -27,17 +27,17 @@
     {
      "url": "https://mesonet.agron.iastate.edu/vtec/?year=2026&wfo=KHUN&phenomena=TO&significance=W&eventid=0009",
      "counties": [
-      "Franklin",
-      "Lawrence"
+      "Lawrence",
+      "Franklin"
      ],
      "time": "9:28 AM"
     },
     {
      "url": "https://mesonet.agron.iastate.edu/vtec/?year=2026&wfo=KHUN&phenomena=TO&significance=W&eventid=0010",
      "counties": [
-      "Franklin TN",
+      "Moore TN",
       "Lincoln TN",
-      "Moore TN"
+      "Franklin TN"
      ],
      "time": "9:40 AM"
     },
@@ -66,8 +66,8 @@
     {
      "url": "https://mesonet.agron.iastate.edu/vtec/?year=2026&wfo=KHUN&phenomena=TO&significance=W&eventid=0014",
      "counties": [
-      "Marshall",
       "DeKalb",
+      "Marshall",
       "Jackson"
      ],
      "time": "11:58 AM"
@@ -75,9 +75,9 @@
     {
      "url": "https://mesonet.agron.iastate.edu/vtec/?year=2026&wfo=KHUN&phenomena=TO&significance=W&eventid=0015",
      "counties": [
+      "Cullman",
       "DeKalb",
-      "Marshall",
-      "Cullman"
+      "Marshall"
      ],
      "time": "12:00 PM"
     },
@@ -91,8 +91,8 @@
     {
      "url": "https://mesonet.agron.iastate.edu/vtec/?year=2026&wfo=KHUN&phenomena=TO&significance=W&eventid=0017",
      "counties": [
-      "Marshall",
-      "Cullman"
+      "Cullman",
+      "Marshall"
      ],
      "time": "12:48 PM"
     },
