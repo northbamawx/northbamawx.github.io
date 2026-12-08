@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-08T17:05:36+00:00",
+ "updated": "2026-12-08T18:05:36+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
-   "title": "Overturned Vehicle",
-   "where": "AL168 EB/WB @ MP 6",
+   "title": "Moderate Crash",
+   "where": "AL20 EB/WB @ MP 48.62",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Marshall",
-   "city": "Douglas",
-   "lat": 34.191027999999996,
-   "lon": -86.231752,
-   "start": "2026-12-08T16:12:33Z",
-   "end": "2026-12-08T17:12:33Z",
-   "updated": "2026-12-08T17:03:04.1491704Z"
+   "county": "Lawrence",
+   "city": "North Courltland",
+   "lat": 34.685359999999996,
+   "lon": -87.30900799999999,
+   "start": "2026-12-08T17:11:07Z",
+   "end": "2026-12-08T18:11:07Z",
+   "updated": "2026-12-08T11:11:24Z"
   }
  ]
 }
