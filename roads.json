@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:05:36+00:00",
+ "updated": "2026-12-08T19:05:41+00:00",
  "events": [
   {
    "type": "Crash",
@@ -12,8 +12,22 @@
    "lat": 34.685359999999996,
    "lon": -87.30900799999999,
    "start": "2026-12-08T17:11:07Z",
-   "end": "2026-12-08T18:11:07Z",
-   "updated": "2026-12-08T11:11:24Z"
+   "end": "2026-12-08T19:15:00Z",
+   "updated": "2026-12-08T18:09:07.1126222Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL53 NB/SB @ MP 328.99",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Harvest",
+   "lat": 34.845904,
+   "lon": -86.712576,
+   "start": "2026-12-08T18:48:20Z",
+   "end": "2026-12-08T19:48:20Z",
+   "updated": "2026-12-08T12:49:42Z"
   }
  ]
 }
