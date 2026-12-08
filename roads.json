@@ -1,33 +1,4 @@
 {
- "updated": "2026-12-08T02:05:34+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL101 NB/SB @ MP 17.08",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lawrence",
-   "city": "Town Creek",
-   "lat": 34.699059999999996,
-   "lon": -87.406296,
-   "start": "2026-12-08T01:24:54Z",
-   "end": "2026-12-08T02:24:54Z",
-   "updated": "2026-12-07T19:25:35Z"
-  },
-  {
-   "type": "Incident",
-   "severity": "ModerateDelay",
-   "title": "Tree Down",
-   "where": "AL117 NB/SB @ MP 41",
-   "detail": "Tree Down with lane blockage. Please use caution when traveling through this area.",
-   "county": "Jackson",
-   "city": "Stevenson",
-   "lat": 34.897819999999996,
-   "lon": -85.868448,
-   "start": "2026-12-08T01:25:10Z",
-   "end": "2026-12-08T02:25:10Z",
-   "updated": "2026-12-07T19:25:57Z"
-  }
- ]
+ "updated": "2026-12-08T03:05:33+00:00",
+ "events": []
 }
