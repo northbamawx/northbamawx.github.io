@@ -1,4 +1,33 @@
 {
- "updated": "2026-12-08T15:05:35+00:00",
- "events": []
+ "updated": "2026-12-08T16:05:34+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL69 NB/SB @ MP 242.27",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Cullman",
+   "city": "Cullman",
+   "lat": 34.152212,
+   "lon": -86.842528,
+   "start": "2026-12-08T15:58:55Z",
+   "end": "2026-12-08T16:58:55Z",
+   "updated": "2026-12-08T09:59:09Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB/WB @ MP 99.32",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.761804,
+   "lon": -86.579144,
+   "start": "2026-12-08T15:07:00Z",
+   "end": "2026-12-08T16:07:00Z",
+   "updated": "2026-12-08T15:29:44.8837233Z"
+  }
+ ]
 }
