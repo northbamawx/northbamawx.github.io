@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:05:36+00:00",
+ "updated": "2026-12-09T14:39:53+00:00",
  "events": [
   {
    "type": "Crash",
@@ -27,7 +27,7 @@
    "lon": -86.577984,
    "start": "2026-12-09T13:53:20Z",
    "end": "2026-12-09T14:53:20Z",
-   "updated": "2026-12-09T14:01:15.5638812Z"
+   "updated": "2026-12-09T14:12:23.7755808Z"
   },
   {
    "type": "Incident",
@@ -40,12 +40,12 @@
    "lat": 34.685212,
    "lon": -87.309024,
    "start": "2026-12-09T12:56:00Z",
-   "end": "2026-12-09T14:30:00Z",
-   "updated": "2026-12-09T13:55:43.5460369Z"
+   "end": "2026-12-09T15:00:00Z",
+   "updated": "2026-12-09T14:29:14.071881Z"
   },
   {
    "type": "Incident",
-   "severity": "MajorDelay",
+   "severity": "ModerateDelay",
    "title": "Congestion",
    "where": "I-565 EB @ MP 3.28",
    "detail": "Congestion is building in the area. Please use caution when traveling through this area.",
@@ -55,7 +55,21 @@
    "lon": -86.846488,
    "start": "2026-12-09T13:36:38Z",
    "end": "2026-12-09T15:00:00Z",
-   "updated": "2026-12-09T14:01:15.5185906Z"
+   "updated": "2026-12-09T14:12:23.7368362Z"
+  },
+  {
+   "type": "Incident",
+   "severity": "ModerateDelay",
+   "title": "Congestion",
+   "where": "AL255 SB @ MP 5.88",
+   "detail": "Congestion is building in the area. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.786196,
+   "lon": -86.672416,
+   "start": "2026-12-09T14:04:39Z",
+   "end": "2026-12-09T15:04:39Z",
+   "updated": "2026-12-09T08:05:04Z"
   }
  ]
 }
