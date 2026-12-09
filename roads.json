@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-09T15:05:38+00:00",
+ "updated": "2026-12-09T16:05:36+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 EB @ MP 47.12",
+   "where": "US231/431 SB @ MP 342.63",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lauderdale",
-   "city": "Centerstar",
-   "lat": 34.85982,
-   "lon": -87.442376,
-   "start": "2026-12-09T14:48:17Z",
-   "end": "2026-12-09T15:48:17Z",
-   "updated": "2026-12-09T08:49:03Z"
+   "county": "Madison",
+   "city": "Meridianville",
+   "lat": 34.84326,
+   "lon": -86.571304,
+   "start": "2026-12-09T15:24:37Z",
+   "end": "2026-12-09T16:24:37Z",
+   "updated": "2026-12-09T15:51:48.2317388Z"
   },
   {
    "type": "Crash",
@@ -26,8 +26,8 @@
    "lat": 34.743448,
    "lon": -86.67453599999999,
    "start": "2026-12-09T14:52:17Z",
-   "end": "2026-12-09T15:52:17Z",
-   "updated": "2026-12-09T15:02:06.2062883Z"
+   "end": "2026-12-09T16:15:00Z",
+   "updated": "2026-12-09T15:51:48.2316073Z"
   }
  ]
 }
