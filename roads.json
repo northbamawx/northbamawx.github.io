@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-09T13:05:35+00:00",
+ "updated": "2026-12-09T14:05:36+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 WB @ MP 73.18",
+   "where": "US43 NB/SB @ MP 331",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.790976,
-   "lon": -87.00139999999999,
-   "start": "2026-12-09T12:22:36Z",
-   "end": "2026-12-09T13:22:36Z",
-   "updated": "2026-12-09T06:24:30Z"
+   "county": "Lauderdale",
+   "city": "Killen",
+   "lat": 34.945232,
+   "lon": -87.531656,
+   "start": "2026-12-09T13:45:24Z",
+   "end": "2026-12-09T14:45:24Z",
+   "updated": "2026-12-09T13:55:43.7043526Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231 NB/SB @ MP 304.44",
+   "where": "US231 NB @ MP 314.26",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Lacey Spring",
-   "lat": 34.549456,
-   "lon": -86.58635199999999,
-   "start": "2026-12-09T12:10:20Z",
-   "end": "2026-12-09T13:10:20Z",
-   "updated": "2026-12-09T06:16:12Z"
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.68394,
+   "lon": -86.577984,
+   "start": "2026-12-09T13:53:20Z",
+   "end": "2026-12-09T14:53:20Z",
+   "updated": "2026-12-09T14:01:15.5638812Z"
   },
   {
    "type": "Incident",
@@ -40,8 +40,22 @@
    "lat": 34.685212,
    "lon": -87.309024,
    "start": "2026-12-09T12:56:00Z",
-   "end": "2026-12-09T13:56:00Z",
-   "updated": "2026-12-09T06:57:19Z"
+   "end": "2026-12-09T14:30:00Z",
+   "updated": "2026-12-09T13:55:43.5460369Z"
+  },
+  {
+   "type": "Incident",
+   "severity": "MajorDelay",
+   "title": "Congestion",
+   "where": "I-565 EB @ MP 3.28",
+   "detail": "Congestion is building in the area. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Huntsville",
+   "lat": 34.640276,
+   "lon": -86.846488,
+   "start": "2026-12-09T13:36:38Z",
+   "end": "2026-12-09T15:00:00Z",
+   "updated": "2026-12-09T14:01:15.5185906Z"
   }
  ]
 }
