@@ -1,19 +1,4 @@
 {
- "updated": "2026-12-09T06:05:55+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "I-565 EB @ MP 8.57",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Madison",
-   "lat": 34.664476,
-   "lon": -86.779448,
-   "start": "2026-12-09T04:52:39Z",
-   "end": "2026-12-09T06:30:00Z",
-   "updated": "2026-12-09T05:54:40.197446Z"
-  }
- ]
+ "updated": "2026-12-09T07:05:56+00:00",
+ "events": []
 }
