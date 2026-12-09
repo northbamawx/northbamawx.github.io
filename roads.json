@@ -1,33 +1,47 @@
 {
- "updated": "2026-12-09T12:05:36+00:00",
+ "updated": "2026-12-09T13:05:35+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL17 NB/SB @ MP 301.66",
+   "where": "US72 WB @ MP 73.18",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Franklin",
-   "city": "Phil Campbell",
-   "lat": 34.400704,
-   "lon": -87.752016,
-   "start": "2026-12-09T11:34:58Z",
-   "end": "2026-12-09T12:34:58Z",
-   "updated": "2026-12-09T05:36:11Z"
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.790976,
+   "lon": -87.00139999999999,
+   "start": "2026-12-09T12:22:36Z",
+   "end": "2026-12-09T13:22:36Z",
+   "updated": "2026-12-09T06:24:30Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US31 SB @ MP 371.07",
+   "where": "US231 NB/SB @ MP 304.44",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.78356,
-   "lon": -86.95684,
-   "start": "2026-12-09T11:11:05Z",
-   "end": "2026-12-09T12:11:05Z",
-   "updated": "2026-12-09T05:12:03Z"
+   "county": "Morgan",
+   "city": "Lacey Spring",
+   "lat": 34.549456,
+   "lon": -86.58635199999999,
+   "start": "2026-12-09T12:10:20Z",
+   "end": "2026-12-09T13:10:20Z",
+   "updated": "2026-12-09T06:16:12Z"
+  },
+  {
+   "type": "Incident",
+   "severity": "ModerateDelay",
+   "title": "Signal Outage",
+   "where": "AL20 EB/WB @ MP 48.62",
+   "detail": "Signal outage in the area. Please use caution when traveling through this area.",
+   "county": "Lawrence",
+   "city": "North Courltland",
+   "lat": 34.685212,
+   "lon": -87.309024,
+   "start": "2026-12-09T12:56:00Z",
+   "end": "2026-12-09T13:56:00Z",
+   "updated": "2026-12-09T06:57:19Z"
   }
  ]
 }
