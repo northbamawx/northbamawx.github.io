@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-09T18:05:52+00:00",
+ "updated": "2026-12-09T19:05:37+00:00",
  "events": [
   {
-   "type": "Incident",
+   "type": "Crash",
    "severity": "ModerateDelay",
-   "title": "Debris",
-   "where": "US72 EB/WB @ MP 37.63",
-   "detail": "Debris with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lauderdale",
-   "city": "Florence",
-   "lat": 34.837648,
-   "lon": -87.603944,
-   "start": "2026-12-09T16:40:58Z",
-   "end": "2026-12-09T18:15:00Z",
-   "updated": "2026-12-09T17:42:01.8415248Z"
+   "title": "Overturned Vehicle",
+   "where": "AL20 WB @ MP 73.27",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Decatur",
+   "lat": 34.627911999999995,
+   "lon": -86.91335199999999,
+   "start": "2026-12-09T18:13:39Z",
+   "end": "2026-12-09T19:13:39Z",
+   "updated": "2026-12-09T18:59:07.4189664Z"
   }
  ]
 }
