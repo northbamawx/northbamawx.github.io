@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:05:37+00:00",
+ "updated": "2026-12-09T20:05:37+00:00",
  "events": [
   {
    "type": "Crash",
@@ -12,8 +12,22 @@
    "lat": 34.627911999999995,
    "lon": -86.91335199999999,
    "start": "2026-12-09T18:13:39Z",
-   "end": "2026-12-09T19:13:39Z",
-   "updated": "2026-12-09T18:59:07.4189664Z"
+   "end": "2026-12-09T20:15:00Z",
+   "updated": "2026-12-09T19:46:31.1353547Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 WB @ MP 92.28",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.744752,
+   "lon": -86.679592,
+   "start": "2026-12-09T19:19:55Z",
+   "end": "2026-12-09T20:19:55Z",
+   "updated": "2026-12-09T19:41:00.0070589Z"
   }
  ]
 }
