@@ -1,33 +1,47 @@
 {
- "updated": "2026-12-09T16:05:36+00:00",
+ "updated": "2026-12-09T17:05:37+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231/431 SB @ MP 342.63",
+   "where": "US72 EB/WB @ MP 33.68",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Meridianville",
-   "lat": 34.84326,
-   "lon": -86.571304,
-   "start": "2026-12-09T15:24:37Z",
-   "end": "2026-12-09T16:24:37Z",
-   "updated": "2026-12-09T15:51:48.2317388Z"
+   "county": "Lauderdale",
+   "city": "Florence",
+   "lat": 34.814631999999996,
+   "lon": -87.664264,
+   "start": "2026-12-09T16:47:48Z",
+   "end": "2026-12-09T17:47:48Z",
+   "updated": "2026-12-09T10:48:48Z"
   },
   {
-   "type": "Crash",
+   "type": "Incident",
    "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 WB @ MP 92.58",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.743448,
-   "lon": -86.67453599999999,
-   "start": "2026-12-09T14:52:17Z",
-   "end": "2026-12-09T16:15:00Z",
-   "updated": "2026-12-09T15:51:48.2316073Z"
+   "title": "Signal Outage",
+   "where": "AL133 NB/SB @ MP 9.78",
+   "detail": "Signal outage in the area. Please use caution when traveling through this area.",
+   "county": "Lauderdale",
+   "city": "Florence",
+   "lat": 34.822792,
+   "lon": -87.626408,
+   "start": "2026-12-09T16:34:19Z",
+   "end": "2026-12-09T17:34:19Z",
+   "updated": "2026-12-09T10:34:39Z"
+  },
+  {
+   "type": "Incident",
+   "severity": "ModerateDelay",
+   "title": "Debris",
+   "where": "US72 EB/WB @ MP 37.63",
+   "detail": "Debris with lane blockage. Please use caution when traveling through this area.",
+   "county": "Lauderdale",
+   "city": "Florence",
+   "lat": 34.837648,
+   "lon": -87.603944,
+   "start": "2026-12-09T16:40:58Z",
+   "end": "2026-12-09T17:40:58Z",
+   "updated": "2026-12-09T10:41:41Z"
   }
  ]
 }
