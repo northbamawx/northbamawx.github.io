@@ -1,33 +1,75 @@
 {
- "updated": "2026-12-09T20:05:37+00:00",
+ "updated": "2026-12-09T21:05:39+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
-   "title": "Overturned Vehicle",
-   "where": "AL20 WB @ MP 73.27",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Decatur",
-   "lat": 34.627911999999995,
-   "lon": -86.91335199999999,
-   "start": "2026-12-09T18:13:39Z",
-   "end": "2026-12-09T20:15:00Z",
-   "updated": "2026-12-09T19:46:31.1353547Z"
+   "title": "Moderate Crash",
+   "where": "AL69 NB/SB @ MP 244.37",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this areas.",
+   "county": "Cullman",
+   "city": "Cullman",
+   "lat": 34.176131999999996,
+   "lon": -86.84077599999999,
+   "start": "2026-12-09T20:45:07Z",
+   "end": "2026-12-09T21:45:07Z",
+   "updated": "2026-12-09T14:46:31Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 WB @ MP 92.28",
+   "where": "AL17 NB/SB @ MP 335.87",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Lauderdale",
+   "city": "Florence",
+   "lat": 34.849332,
+   "lon": -87.674352,
+   "start": "2026-12-09T20:53:38Z",
+   "end": "2026-12-09T21:53:38Z",
+   "updated": "2026-12-09T14:54:57Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB/WB @ MP 36.1",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Lauderdale",
+   "city": "Florence",
+   "lat": 34.829879999999996,
+   "lon": -87.62804799999999,
+   "start": "2026-12-09T20:08:04Z",
+   "end": "2026-12-09T21:08:04Z",
+   "updated": "2026-12-09T14:09:11Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "I-565 EB @ MP 18.61",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
    "city": "Huntsville",
-   "lat": 34.744752,
-   "lon": -86.679592,
-   "start": "2026-12-09T19:19:55Z",
-   "end": "2026-12-09T20:19:55Z",
-   "updated": "2026-12-09T19:41:00.0070589Z"
+   "lat": 34.728235999999995,
+   "lon": -86.603056,
+   "start": "2026-12-09T20:43:06Z",
+   "end": "2026-12-09T21:43:06Z",
+   "updated": "2026-12-09T20:58:17.4366257Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB/WB @ MP 86.39",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Madison",
+   "lat": 34.747648,
+   "lon": -86.779488,
+   "start": "2026-12-09T20:32:03Z",
+   "end": "2026-12-09T21:32:03Z",
+   "updated": "2026-12-09T14:34:05Z"
   }
  ]
 }
