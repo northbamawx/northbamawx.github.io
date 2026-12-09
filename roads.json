@@ -1,33 +1,4 @@
 {
- "updated": "2026-12-09T08:05:35+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US43 NB/SB @ MP 292",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.  n",
-   "county": "Franklin",
-   "city": "Russellville",
-   "lat": 34.468592,
-   "lon": -87.751344,
-   "start": "2026-12-09T07:08:01Z",
-   "end": "2026-12-09T08:08:01Z",
-   "updated": "2026-12-09T01:09:06Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 164.91",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Jackson",
-   "city": "Bridgeport",
-   "lat": 34.961748,
-   "lon": -85.744664,
-   "start": "2026-12-09T07:53:01Z",
-   "end": "2026-12-09T08:53:01Z",
-   "updated": "2026-12-09T01:54:27Z"
-  }
- ]
+ "updated": "2026-12-09T09:05:43+00:00",
+ "events": []
 }
