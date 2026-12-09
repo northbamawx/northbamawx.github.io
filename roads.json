@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-09T22:05:38+00:00",
+ "updated": "2026-12-09T23:05:36+00:00",
  "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL69 NB/SB @ MP 244.37",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this areas.",
-   "county": "Cullman",
-   "city": "Cullman",
-   "lat": 34.176131999999996,
-   "lon": -86.84077599999999,
-   "start": "2026-12-09T20:45:07Z",
-   "end": "2026-12-09T22:30:00Z",
-   "updated": "2026-12-09T21:47:58.1916621Z"
-  },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
@@ -26,22 +12,64 @@
    "lat": 34.771527999999996,
    "lon": -86.65096799999999,
    "start": "2026-12-09T21:36:07Z",
-   "end": "2026-12-09T22:36:07Z",
-   "updated": "2026-12-09T15:40:15Z"
+   "end": "2026-12-09T23:15:00Z",
+   "updated": "2026-12-09T22:37:09.5364575Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231 NB/SB @ MP 309.25",
+   "where": "I-565 WB @ MP 14.69",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
    "city": "Huntsville",
-   "lat": 34.613332,
-   "lon": -86.56709599999999,
-   "start": "2026-12-09T21:12:36Z",
-   "end": "2026-12-09T22:12:36Z",
-   "updated": "2026-12-09T21:36:41.5975235Z"
+   "lat": 34.7086,
+   "lon": -86.666752,
+   "start": "2026-12-09T22:36:34Z",
+   "end": "2026-12-09T23:36:34Z",
+   "updated": "2026-12-09T22:48:06.3366867Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US231 SB @ MP 314.76",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.688939999999995,
+   "lon": -86.579984,
+   "start": "2026-12-09T22:20:02Z",
+   "end": "2026-12-09T23:20:02Z",
+   "updated": "2026-12-09T22:37:09.536731Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL67 NB/SB @ MP 41.19",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Decatur",
+   "lat": 34.564324,
+   "lon": -87.00988,
+   "start": "2026-12-09T22:22:34Z",
+   "end": "2026-12-09T23:22:34Z",
+   "updated": "2026-12-09T16:23:33Z"
+  },
+  {
+   "type": "Incident",
+   "severity": "ModerateDelay",
+   "title": "Congestion",
+   "where": "I-565 EB @ MP 19.65",
+   "detail": "Congestion building eastbound. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.738403999999996,
+   "lon": -86.588824,
+   "start": "2026-12-09T22:02:31Z",
+   "end": "2026-12-10T00:30:00Z",
+   "updated": "2026-12-09T22:58:57.6561933Z"
   },
   {
    "type": "Incident",
@@ -54,8 +82,8 @@
    "lat": 34.707332,
    "lon": -86.669152,
    "start": "2026-12-09T21:57:08Z",
-   "end": "2026-12-09T23:00:00Z",
-   "updated": "2026-12-09T16:02:50Z"
+   "end": "2026-12-10T00:30:00Z",
+   "updated": "2026-12-09T22:58:57.65612Z"
   }
  ]
 }
