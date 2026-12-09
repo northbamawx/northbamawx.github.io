@@ -1,4 +1,33 @@
 {
- "updated": "2026-12-09T11:05:36+00:00",
- "events": []
+ "updated": "2026-12-09T12:05:36+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL17 NB/SB @ MP 301.66",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Franklin",
+   "city": "Phil Campbell",
+   "lat": 34.400704,
+   "lon": -87.752016,
+   "start": "2026-12-09T11:34:58Z",
+   "end": "2026-12-09T12:34:58Z",
+   "updated": "2026-12-09T05:36:11Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US31 SB @ MP 371.07",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.78356,
+   "lon": -86.95684,
+   "start": "2026-12-09T11:11:05Z",
+   "end": "2026-12-09T12:11:05Z",
+   "updated": "2026-12-09T05:12:03Z"
+  }
+ ]
 }
