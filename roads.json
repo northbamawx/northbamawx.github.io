@@ -1,75 +1,33 @@
 {
- "updated": "2026-12-09T14:39:53+00:00",
+ "updated": "2026-12-09T15:05:38+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US43 NB/SB @ MP 331",
+   "where": "US72 EB @ MP 47.12",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Lauderdale",
-   "city": "Killen",
-   "lat": 34.945232,
-   "lon": -87.531656,
-   "start": "2026-12-09T13:45:24Z",
-   "end": "2026-12-09T14:45:24Z",
-   "updated": "2026-12-09T13:55:43.7043526Z"
+   "city": "Centerstar",
+   "lat": 34.85982,
+   "lon": -87.442376,
+   "start": "2026-12-09T14:48:17Z",
+   "end": "2026-12-09T15:48:17Z",
+   "updated": "2026-12-09T08:49:03Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231 NB @ MP 314.26",
+   "where": "US72 WB @ MP 92.58",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
    "city": "Huntsville",
-   "lat": 34.68394,
-   "lon": -86.577984,
-   "start": "2026-12-09T13:53:20Z",
-   "end": "2026-12-09T14:53:20Z",
-   "updated": "2026-12-09T14:12:23.7755808Z"
-  },
-  {
-   "type": "Incident",
-   "severity": "ModerateDelay",
-   "title": "Signal Outage",
-   "where": "AL20 EB/WB @ MP 48.62",
-   "detail": "Signal outage in the area. Please use caution when traveling through this area.",
-   "county": "Lawrence",
-   "city": "North Courltland",
-   "lat": 34.685212,
-   "lon": -87.309024,
-   "start": "2026-12-09T12:56:00Z",
-   "end": "2026-12-09T15:00:00Z",
-   "updated": "2026-12-09T14:29:14.071881Z"
-  },
-  {
-   "type": "Incident",
-   "severity": "ModerateDelay",
-   "title": "Congestion",
-   "where": "I-565 EB @ MP 3.28",
-   "detail": "Congestion is building in the area. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Huntsville",
-   "lat": 34.640276,
-   "lon": -86.846488,
-   "start": "2026-12-09T13:36:38Z",
-   "end": "2026-12-09T15:00:00Z",
-   "updated": "2026-12-09T14:12:23.7368362Z"
-  },
-  {
-   "type": "Incident",
-   "severity": "ModerateDelay",
-   "title": "Congestion",
-   "where": "AL255 SB @ MP 5.88",
-   "detail": "Congestion is building in the area. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.786196,
-   "lon": -86.672416,
-   "start": "2026-12-09T14:04:39Z",
-   "end": "2026-12-09T15:04:39Z",
-   "updated": "2026-12-09T08:05:04Z"
+   "lat": 34.743448,
+   "lon": -86.67453599999999,
+   "start": "2026-12-09T14:52:17Z",
+   "end": "2026-12-09T15:52:17Z",
+   "updated": "2026-12-09T15:02:06.2062883Z"
   }
  ]
 }
