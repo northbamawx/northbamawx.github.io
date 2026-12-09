@@ -1,5 +1,5 @@
 {
- "updated": 1796831103,
+ "updated": 1796836503,
  "local": true,
  "items": [
   {
@@ -33,6 +33,12 @@
    "published": 1796598660
   },
   {
+   "title": "Tornado Warning issued December 6 at 2:25PM CST until December 6 at 3:00PM CST by NWS Huntsville AL",
+   "source": "Forth.News",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOQWZEb0EydXh1U3BrTWhCUUg0X0ZtWkUyZTJsOHJLTU03aWZZS2lZSjFOZVFWNl9LcmdpSDdMVW9qcVNnVzJTbU1WZ25UbDVrQ3NTcHBRbV9FSDNQMk9xUVJnaW96eFE?oc=5",
+   "published": 1796588846
+  },
+  {
    "title": "Confirmed Tornado Near Guntersville Triggers Extended Warning for DeKalb and Marshall Counties",
    "source": "Forth.News",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NbjkwNlZ5WXFuWWRKLVRVQl9ZTjJoVGQxMmtRTG4yT2Y0WWNiSFNOcnl4SWRjV2VueEpyMW4tVFZlUlltU1MxOUFXODhlZUdvcGNVR1J3bXZGd1l1VWRDTHNR?oc=5",
@@ -49,12 +55,6 @@
    "source": "WAFF",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNm9McHFCNUZyRGJ2Y096QWx2Z1E5eGJnTkt2SkhRY3NpelRvSkF3TUs0Y01WbVhWV2FqRlFMQ1M4S0pvVHVGaFRoblZaVzZwUlk0MXJmSlF1NGhDWlE3cFh5Nkd2RFNGVHNLUG9PSTVCYnFrS3k3Rm4yNTBVeVltYXRkQ0NYUTJZRmdJakp1dnlBd1hCMUE?oc=5",
    "published": 1796583360
-  },
-  {
-   "title": "Athens roads closed due to flooding, flooding reported around Tennessee Valley",
-   "source": "Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRmFLWGhjelo3cml2aFp5VlBmUWthUVNRSkhVbERBOEFrTFV4TzRUZy1ucWpJTVkwaVY4Sm5neUhxSkV1cXFZdm9pVlFra01LMEI5VEdWalpwdUtYVVROcFhwN1hZaldBcXJTOFcwb1B2UlZBRUJ2emo1NWxBRVN5OWV6TTBReVlIWTRqNVdEYUYtUG1ITnNOd1hocjY?oc=5",
-   "published": 1796577523
   }
  ]
 }
