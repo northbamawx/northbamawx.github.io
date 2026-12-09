@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:05:43+00:00",
+ "updated": "2026-12-09T06:05:55+00:00",
  "events": [
   {
    "type": "Crash",
@@ -9,11 +9,11 @@
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
    "city": "Madison",
-   "lat": 34.669576,
-   "lon": -86.76232,
+   "lat": 34.664476,
+   "lon": -86.779448,
    "start": "2026-12-09T04:52:39Z",
-   "end": "2026-12-09T05:52:39Z",
-   "updated": "2026-12-08T22:53:45Z"
+   "end": "2026-12-09T06:30:00Z",
+   "updated": "2026-12-09T05:54:40.197446Z"
   }
  ]
 }
