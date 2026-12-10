@@ -1,4 +1,47 @@
 {
- "updated": "2026-12-10T04:05:37+00:00",
- "events": []
+ "updated": "2026-12-10T05:05:36+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB/WB @ MP 53.03",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Lauderdale",
+   "city": "Elgin",
+   "lat": 34.835664,
+   "lon": -87.342976,
+   "start": "2026-12-10T04:16:18Z",
+   "end": "2026-12-10T05:16:18Z",
+   "updated": "2026-12-09T22:17:26Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 WB @ MP 88.69",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Madison",
+   "lat": 34.754068,
+   "lon": -86.740984,
+   "start": "2026-12-10T04:09:30Z",
+   "end": "2026-12-10T05:09:30Z",
+   "updated": "2026-12-09T22:11:34Z"
+  },
+  {
+   "type": "RoadCondition",
+   "severity": "ModerateDelay",
+   "title": "Fog",
+   "where": "I-65 NB/SB @ MP 318.49",
+   "detail": "Fog building in the area. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Falkville",
+   "lat": 34.320631999999996,
+   "lon": -86.899352,
+   "start": "2026-12-10T04:26:46Z",
+   "end": "2026-12-10T05:26:46Z",
+   "updated": "2026-12-09T22:27:39Z"
+  }
+ ]
 }
