@@ -1,19 +1,75 @@
 {
- "updated": "2026-12-10T21:15:09+00:00",
+ "updated": "2026-12-10T22:05:37+00:00",
  "events": [
   {
    "type": "Crash",
-   "severity": "MinorDelay",
-   "title": "Minor Crash",
-   "where": "US-231 SB @ MP 316.25",
-   "detail": "",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL133 NB/SB @ MP 8.37",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Lauderdale",
+   "city": "Florence",
+   "lat": 34.807836,
+   "lon": -87.640408,
+   "start": "2026-12-10T21:41:51Z",
+   "end": "2026-12-10T22:41:51Z",
+   "updated": "2026-12-10T21:54:01.9400891Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB/WB @ MP 37.63",
+   "detail": "Disabled Vehicle with lane blockage. Please use caution when traveling through this area.",
+   "county": "Lauderdale",
+   "city": "Florence",
+   "lat": 34.837416,
+   "lon": -87.604008,
+   "start": "2026-12-10T21:45:12Z",
+   "end": "2026-12-10T22:45:12Z",
+   "updated": "2026-12-10T15:46:25Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "I-565 EB @ MP 9.76",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
+   "city": "Madison",
+   "lat": 34.677852,
+   "lon": -86.74220799999999,
+   "start": "2026-12-10T21:34:58Z",
+   "end": "2026-12-10T22:34:58Z",
+   "updated": "2026-12-10T21:59:39.8069773Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US31 SB @ MP 355",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Decatur",
+   "lat": 34.562936,
+   "lon": -86.973472,
+   "start": "2026-12-10T21:35:23Z",
+   "end": "2026-12-10T22:35:23Z",
+   "updated": "2026-12-10T15:36:38Z"
+  },
+  {
+   "type": "Incident",
+   "severity": "ModerateDelay",
+   "title": "Congestion",
+   "where": "I-565 EB @ MP 5.78",
+   "detail": "Congestion building in the area eastbound. Please use caution when traveling through this area.",
+   "county": "Limestone",
    "city": "Huntsville",
-   "lat": 34.710972,
-   "lon": -86.590464,
-   "start": "2026-12-10T20:49:43Z",
-   "end": "2026-12-10T21:27:54Z",
-   "updated": "2026-12-10T15:07:54Z"
+   "lat": 34.65492,
+   "lon": -86.807176,
+   "start": "2026-12-10T21:47:03Z",
+   "end": "2026-12-11T00:15:00Z",
+   "updated": "2026-12-10T15:48:10Z"
   }
  ]
 }
