@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-10T11:05:47+00:00",
+ "updated": "2026-12-10T12:05:37+00:00",
  "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB/WB @ MP 157.31",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Jackson",
+   "city": "Stevenson",
+   "lat": 34.872944,
+   "lon": -85.81272,
+   "start": "2026-12-10T11:46:34Z",
+   "end": "2026-12-10T12:46:34Z",
+   "updated": "2026-12-10T05:47:41Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL277 NB/SB @ MP 1.89",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Jackson",
+   "city": "Stevenson",
+   "lat": 34.90298,
+   "lon": -85.789368,
+   "start": "2026-12-10T11:40:15Z",
+   "end": "2026-12-10T12:40:15Z",
+   "updated": "2026-12-10T05:42:42Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL157 NB/SB @ MP 38.43",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Lawrence",
+   "city": "Moulton",
+   "lat": 34.4985,
+   "lon": -87.2822,
+   "start": "2026-12-10T11:38:58Z",
+   "end": "2026-12-10T12:38:58Z",
+   "updated": "2026-12-10T05:39:27Z"
+  },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
@@ -12,36 +54,22 @@
    "lat": 34.790196,
    "lon": -87.380048,
    "start": "2026-12-10T10:23:28Z",
-   "end": "2026-12-10T11:23:28Z",
-   "updated": "2026-12-10T10:44:57.2173978Z"
+   "end": "2026-12-10T12:15:00Z",
+   "updated": "2026-12-10T11:46:08.1540409Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 EB @ MP 112.87",
+   "where": "US72 EB/WB @ MP 68.78",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Gurley",
-   "lat": 34.698436,
-   "lon": -86.38097599999999,
-   "start": "2026-12-10T10:46:50Z",
-   "end": "2026-12-10T11:46:50Z",
-   "updated": "2026-12-10T11:01:12.796995Z"
-  },
-  {
-   "type": "RoadCondition",
-   "severity": "ModerateDelay",
-   "title": "Fog",
-   "where": "I-65 NB/SB @ MP 318.49",
-   "detail": "Fog building in the area. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Falkville",
-   "lat": 34.320631999999996,
-   "lon": -86.899352,
-   "start": "2026-12-10T04:26:46Z",
-   "end": "2026-12-10T11:30:00Z",
-   "updated": "2026-12-10T10:17:21.0314584Z"
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.790372,
+   "lon": -87.07916,
+   "start": "2026-12-10T11:31:39Z",
+   "end": "2026-12-10T12:31:39Z",
+   "updated": "2026-12-10T05:32:48Z"
   },
   {
    "type": "RoadCondition",
@@ -54,8 +82,22 @@
    "lat": 34.44704,
    "lon": -86.901688,
    "start": "2026-12-10T10:31:22Z",
-   "end": "2026-12-10T11:31:22Z",
-   "updated": "2026-12-10T04:32:40Z"
+   "end": "2026-12-10T12:15:00Z",
+   "updated": "2026-12-10T11:28:56.0331086Z"
+  },
+  {
+   "type": "RoadCondition",
+   "severity": "ModerateDelay",
+   "title": "Fog",
+   "where": "I-65 NB/SB @ MP 318.49",
+   "detail": "Fog building in the area. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Falkville",
+   "lat": 34.320631999999996,
+   "lon": -86.899352,
+   "start": "2026-12-10T04:26:46Z",
+   "end": "2026-12-10T12:30:00Z",
+   "updated": "2026-12-10T11:46:08.1535347Z"
   }
  ]
 }
