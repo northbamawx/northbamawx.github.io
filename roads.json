@@ -1,19 +1,33 @@
 {
- "updated": "2026-12-10T18:05:46+00:00",
+ "updated": "2026-12-10T19:05:37+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231 NB @ MP 315.06",
+   "where": "US43 NB @ MP 296",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Franklin",
+   "city": "Russellville",
+   "lat": 34.515512,
+   "lon": -87.717264,
+   "start": "2026-12-10T18:22:35Z",
+   "end": "2026-12-10T19:22:35Z",
+   "updated": "2026-12-10T12:24:18Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB @ MP 92.38",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
    "city": "Huntsville",
-   "lat": 34.695596,
-   "lon": -86.583,
-   "start": "2026-12-10T17:36:14Z",
-   "end": "2026-12-10T18:36:14Z",
-   "updated": "2026-12-10T18:00:32.8851134Z"
+   "lat": 34.744108,
+   "lon": -86.677928,
+   "start": "2026-12-10T18:58:39Z",
+   "end": "2026-12-10T19:58:39Z",
+   "updated": "2026-12-10T12:59:42Z"
   }
  ]
 }
