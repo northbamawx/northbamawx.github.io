@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-10T19:05:37+00:00",
+ "updated": "2026-12-10T20:05:40+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US43 NB @ MP 296",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Franklin",
-   "city": "Russellville",
-   "lat": 34.515512,
-   "lon": -87.717264,
-   "start": "2026-12-10T18:22:35Z",
-   "end": "2026-12-10T19:22:35Z",
-   "updated": "2026-12-10T12:24:18Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 EB @ MP 92.38",
+   "where": "US72 EB/WB @ MP 91.98",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
    "city": "Huntsville",
-   "lat": 34.744108,
-   "lon": -86.677928,
-   "start": "2026-12-10T18:58:39Z",
-   "end": "2026-12-10T19:58:39Z",
-   "updated": "2026-12-10T12:59:42Z"
+   "lat": 34.746432,
+   "lon": -86.685248,
+   "start": "2026-12-10T19:51:26Z",
+   "end": "2026-12-10T20:51:26Z",
+   "updated": "2026-12-10T13:52:57Z"
+  },
+  {
+   "type": "Incident",
+   "severity": "ModerateDelay",
+   "title": "Congestion",
+   "where": "I-65 NB @ MP 309.79",
+   "detail": "Congestion is building in the area. Please use caution when traveling through this area.",
+   "county": "Cullman",
+   "city": "Cullman",
+   "lat": 34.203688,
+   "lon": -86.87804,
+   "start": "2026-12-10T19:48:52Z",
+   "end": "2026-12-10T20:48:52Z",
+   "updated": "2026-12-10T13:49:11Z"
   }
  ]
 }
