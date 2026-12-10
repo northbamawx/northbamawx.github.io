@@ -1,47 +1,4 @@
 {
- "updated": "2026-12-10T14:05:45+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 159.31",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Jackson",
-   "city": "Bridgeport",
-   "lat": 34.901936,
-   "lon": -85.806096,
-   "start": "2026-12-10T12:20:50Z",
-   "end": "2026-12-10T14:30:00Z",
-   "updated": "2026-12-10T13:56:48.1653013Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL277 NB/SB @ MP 1.89",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Jackson",
-   "city": "Stevenson",
-   "lat": 34.90298,
-   "lon": -85.789368,
-   "start": "2026-12-10T11:40:15Z",
-   "end": "2026-12-10T14:15:00Z",
-   "updated": "2026-12-10T13:45:56.3972706Z"
-  },
-  {
-   "type": "Incident",
-   "severity": "ModerateDelay",
-   "title": "Congestion",
-   "where": "I-565 EB @ MP 4.18",
-   "detail": "Congestion is building in the area. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Huntsville",
-   "lat": 34.645164,
-   "lon": -86.83308799999999,
-   "start": "2026-12-10T13:22:30Z",
-   "end": "2026-12-10T14:22:30Z",
-   "updated": "2026-12-10T07:22:50Z"
-  }
- ]
+ "updated": "2026-12-10T15:05:41+00:00",
+ "events": []
 }
