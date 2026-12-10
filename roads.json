@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:05:37+00:00",
+ "updated": "2026-12-10T10:05:39+00:00",
  "events": [
   {
    "type": "RoadCondition",
@@ -14,20 +14,6 @@
    "start": "2026-12-10T07:16:55Z",
    "end": "2026-12-10T10:15:00Z",
    "updated": "2026-12-10T08:00:11.9987494Z"
-  },
-  {
-   "type": "RoadCondition",
-   "severity": "ModerateDelay",
-   "title": "Fog",
-   "where": "US31 NB/SB @ MP 359.09",
-   "detail": "Fog building in the area. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.617488,
-   "lon": -86.96826399999999,
-   "start": "2026-12-10T07:07:50Z",
-   "end": "2026-12-10T10:00:00Z",
-   "updated": "2026-12-10T08:00:11.9987097Z"
   },
   {
    "type": "RoadCondition",
