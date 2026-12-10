@@ -1,4 +1,19 @@
 {
- "updated": "2026-12-10T21:05:39+00:00",
- "events": []
+ "updated": "2026-12-10T21:15:09+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "MinorDelay",
+   "title": "Minor Crash",
+   "where": "US-231 SB @ MP 316.25",
+   "detail": "",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.710972,
+   "lon": -86.590464,
+   "start": "2026-12-10T20:49:43Z",
+   "end": "2026-12-10T21:27:54Z",
+   "updated": "2026-12-10T15:07:54Z"
+  }
+ ]
 }
