@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:05:35+00:00",
+ "updated": "2026-12-10T02:05:36+00:00",
  "events": [
   {
    "type": "Crash",
@@ -12,50 +12,8 @@
    "lat": 34.977792,
    "lon": -86.80574399999999,
    "start": "2026-12-10T00:56:35Z",
-   "end": "2026-12-10T01:56:35Z",
-   "updated": "2026-12-09T18:59:10Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 86.29",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Madison",
-   "lat": 34.747796,
-   "lon": -86.78196799999999,
-   "start": "2026-12-10T00:02:18Z",
-   "end": "2026-12-10T01:30:00Z",
-   "updated": "2026-12-10T01:03:36.549627Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US231/431 NB @ MP 339.05",
-   "detail": "Crash with lane blockage northbound. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.792452,
-   "lon": -86.577552,
-   "start": "2026-12-10T00:50:00Z",
-   "end": "2026-12-10T01:50:00Z",
-   "updated": "2026-12-09T18:51:00Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL255 SB @ MP 1.8",
-   "detail": "",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.726832,
-   "lon": -86.67044,
-   "start": "2026-12-10T00:12:06Z",
-   "end": "2026-12-10T01:12:06Z",
-   "updated": "2026-12-09T18:16:22Z"
+   "end": "2026-12-10T02:30:00Z",
+   "updated": "2026-12-10T01:57:41.9219517Z"
   }
  ]
 }
