@@ -1,19 +1,33 @@
 {
- "updated": "2026-12-10T10:05:39+00:00",
+ "updated": "2026-12-10T11:05:47+00:00",
  "events": [
   {
-   "type": "RoadCondition",
+   "type": "Crash",
    "severity": "ModerateDelay",
-   "title": "Fog",
-   "where": "AL20 EB/WB @ MP 31.95",
-   "detail": "Fog building in the area. Please use caution when traveling through this area.",
-   "county": "Colbert",
-   "city": "Muscle Shoals",
-   "lat": 34.685643999999996,
-   "lon": -87.600048,
-   "start": "2026-12-10T07:16:55Z",
-   "end": "2026-12-10T10:15:00Z",
-   "updated": "2026-12-10T08:00:11.9987494Z"
+   "title": "Moderate Crash",
+   "where": "AL101 NB/SB @ MP 23.97",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Lawrence",
+   "city": "Town Creek",
+   "lat": 34.790196,
+   "lon": -87.380048,
+   "start": "2026-12-10T10:23:28Z",
+   "end": "2026-12-10T11:23:28Z",
+   "updated": "2026-12-10T10:44:57.2173978Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB @ MP 112.87",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Gurley",
+   "lat": 34.698436,
+   "lon": -86.38097599999999,
+   "start": "2026-12-10T10:46:50Z",
+   "end": "2026-12-10T11:46:50Z",
+   "updated": "2026-12-10T11:01:12.796995Z"
   },
   {
    "type": "RoadCondition",
@@ -26,8 +40,22 @@
    "lat": 34.320631999999996,
    "lon": -86.899352,
    "start": "2026-12-10T04:26:46Z",
-   "end": "2026-12-10T10:30:00Z",
-   "updated": "2026-12-10T08:10:59.1723453Z"
+   "end": "2026-12-10T11:30:00Z",
+   "updated": "2026-12-10T10:17:21.0314584Z"
+  },
+  {
+   "type": "RoadCondition",
+   "severity": "ModerateDelay",
+   "title": "Fog",
+   "where": "I-65 NB/SB @ MP 327.3",
+   "detail": "Fog building in the area. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Hartselle",
+   "lat": 34.44704,
+   "lon": -86.901688,
+   "start": "2026-12-10T10:31:22Z",
+   "end": "2026-12-10T11:31:22Z",
+   "updated": "2026-12-10T04:32:40Z"
   }
  ]
 }
