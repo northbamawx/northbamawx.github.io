@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-10T17:05:38+00:00",
+ "updated": "2026-12-10T18:05:46+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "I-65 All Directions @ MP 333.29",
+   "where": "US231 NB @ MP 315.06",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Priceville",
-   "lat": 34.532731999999996,
-   "lon": -86.904992,
-   "start": "2026-12-10T16:50:09Z",
-   "end": "2026-12-10T17:50:09Z",
-   "updated": "2026-12-10T17:01:13.6179703Z"
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.695596,
+   "lon": -86.583,
+   "start": "2026-12-10T17:36:14Z",
+   "end": "2026-12-10T18:36:14Z",
+   "updated": "2026-12-10T18:00:32.8851134Z"
   }
  ]
 }
