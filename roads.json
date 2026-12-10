@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:05:37+00:00",
+ "updated": "2026-12-10T14:05:45+00:00",
  "events": [
   {
    "type": "Crash",
@@ -12,8 +12,8 @@
    "lat": 34.901936,
    "lon": -85.806096,
    "start": "2026-12-10T12:20:50Z",
-   "end": "2026-12-10T13:20:50Z",
-   "updated": "2026-12-10T06:21:24Z"
+   "end": "2026-12-10T14:30:00Z",
+   "updated": "2026-12-10T13:56:48.1653013Z"
   },
   {
    "type": "Crash",
@@ -26,8 +26,22 @@
    "lat": 34.90298,
    "lon": -85.789368,
    "start": "2026-12-10T11:40:15Z",
-   "end": "2026-12-10T13:15:00Z",
-   "updated": "2026-12-10T12:40:40.9466095Z"
+   "end": "2026-12-10T14:15:00Z",
+   "updated": "2026-12-10T13:45:56.3972706Z"
+  },
+  {
+   "type": "Incident",
+   "severity": "ModerateDelay",
+   "title": "Congestion",
+   "where": "I-565 EB @ MP 4.18",
+   "detail": "Congestion is building in the area. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Huntsville",
+   "lat": 34.645164,
+   "lon": -86.83308799999999,
+   "start": "2026-12-10T13:22:30Z",
+   "end": "2026-12-10T14:22:30Z",
+   "updated": "2026-12-10T07:22:50Z"
   }
  ]
 }
