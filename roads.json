@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:05:40+00:00",
+ "updated": "2026-12-10T20:50:41+00:00",
  "events": [
   {
    "type": "Crash",
@@ -14,20 +14,6 @@
    "start": "2026-12-10T19:51:26Z",
    "end": "2026-12-10T20:51:26Z",
    "updated": "2026-12-10T13:52:57Z"
-  },
-  {
-   "type": "Incident",
-   "severity": "ModerateDelay",
-   "title": "Congestion",
-   "where": "I-65 NB @ MP 309.79",
-   "detail": "Congestion is building in the area. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Cullman",
-   "lat": 34.203688,
-   "lon": -86.87804,
-   "start": "2026-12-10T19:48:52Z",
-   "end": "2026-12-10T20:48:52Z",
-   "updated": "2026-12-10T13:49:11Z"
   }
  ]
 }
