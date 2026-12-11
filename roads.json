@@ -1,33 +1,19 @@
 {
- "updated": "2026-12-11T17:05:37+00:00",
+ "updated": "2026-12-11T18:05:39+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 32.13",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lauderdale",
-   "city": "Florence",
-   "lat": 34.79472,
-   "lon": -87.67240799999999,
-   "start": "2026-12-11T16:27:20Z",
-   "end": "2026-12-11T17:27:20Z",
-   "updated": "2026-12-11T10:30:13Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL99 NB/SB @ MP 9.26",
+   "where": "AL99 NB @ MP 6.76",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Limestone",
    "city": "Athens",
-   "lat": 34.879216,
-   "lon": -87.07562399999999,
-   "start": "2026-12-11T15:04:45Z",
-   "end": "2026-12-11T17:15:00Z",
-   "updated": "2026-12-11T16:44:44.4412551Z"
+   "lat": 34.85568,
+   "lon": -87.044896,
+   "start": "2026-12-11T17:33:42Z",
+   "end": "2026-12-11T18:33:42Z",
+   "updated": "2026-12-11T11:34:21Z"
   }
  ]
 }
