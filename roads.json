@@ -1,19 +1,33 @@
 {
- "updated": "2026-12-11T18:05:39+00:00",
+ "updated": "2026-12-11T19:05:43+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL99 NB @ MP 6.76",
+   "where": "AL99 NB/SB @ MP 6.76",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Limestone",
    "city": "Athens",
    "lat": 34.85568,
    "lon": -87.044896,
    "start": "2026-12-11T17:33:42Z",
-   "end": "2026-12-11T18:33:42Z",
-   "updated": "2026-12-11T11:34:21Z"
+   "end": "2026-12-11T19:30:00Z",
+   "updated": "2026-12-11T18:55:55.2026244Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL67 NB/SB @ MP 41.79",
+   "detail": "",
+   "county": "Morgan",
+   "city": "Decatur",
+   "lat": 34.571804,
+   "lon": -87.014344,
+   "start": "2026-12-11T18:38:49Z",
+   "end": "2026-12-11T19:38:49Z",
+   "updated": "2026-12-11T12:39:22Z"
   }
  ]
 }
