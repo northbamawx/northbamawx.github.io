@@ -1,19 +1,4 @@
 {
- "updated": "2026-12-11T07:05:39+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 WB @ MP 96.29",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.735288,
-   "lon": -86.61202399999999,
-   "start": "2026-12-11T06:32:07Z",
-   "end": "2026-12-11T07:32:07Z",
-   "updated": "2026-12-11T00:32:58Z"
-  }
- ]
+ "updated": "2026-12-11T08:05:37+00:00",
+ "events": []
 }
