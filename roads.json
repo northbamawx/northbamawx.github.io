@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-11T19:05:43+00:00",
+ "updated": "2026-12-11T20:05:36+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL99 NB/SB @ MP 6.76",
+   "where": "US72 EB @ MP 75.98",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Limestone",
    "city": "Athens",
-   "lat": 34.85568,
-   "lon": -87.044896,
-   "start": "2026-12-11T17:33:42Z",
-   "end": "2026-12-11T19:30:00Z",
-   "updated": "2026-12-11T18:55:55.2026244Z"
+   "lat": 34.7855,
+   "lon": -86.953272,
+   "start": "2026-12-11T19:17:45Z",
+   "end": "2026-12-11T20:17:45Z",
+   "updated": "2026-12-11T13:19:04Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL67 NB/SB @ MP 41.79",
-   "detail": "",
-   "county": "Morgan",
-   "city": "Decatur",
-   "lat": 34.571804,
-   "lon": -87.014344,
-   "start": "2026-12-11T18:38:49Z",
-   "end": "2026-12-11T19:38:49Z",
-   "updated": "2026-12-11T12:39:22Z"
+   "where": "US231/431 NB @ MP 338.46",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.78438,
+   "lon": -86.580952,
+   "start": "2026-12-11T19:27:45Z",
+   "end": "2026-12-11T20:27:45Z",
+   "updated": "2026-12-11T19:44:54.7875028Z"
   }
  ]
 }
