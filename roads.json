@@ -1,33 +1,4 @@
 {
- "updated": "2026-12-11T04:05:38+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL99 NB/SB @ MP 12.66",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.912276,
-   "lon": -87.109208,
-   "start": "2026-12-11T03:11:07Z",
-   "end": "2026-12-11T04:11:07Z",
-   "updated": "2026-12-10T21:12:26Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US231 NB/SB @ MP 309.46",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.616468,
-   "lon": -86.567568,
-   "start": "2026-12-11T03:53:14Z",
-   "end": "2026-12-11T04:53:14Z",
-   "updated": "2026-12-10T21:55:00Z"
-  }
- ]
+ "updated": "2026-12-11T05:05:45+00:00",
+ "events": []
 }
