@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:05:38+00:00",
+ "updated": "2026-12-11T22:05:36+00:00",
  "events": [
   {
    "type": "Crash",
@@ -12,8 +12,8 @@
    "lat": 34.942052,
    "lon": -87.669088,
    "start": "2026-12-11T20:49:08Z",
-   "end": "2026-12-11T21:49:08Z",
-   "updated": "2026-12-11T14:50:24Z"
+   "end": "2026-12-11T22:45:00Z",
+   "updated": "2026-12-11T21:50:09.9103432Z"
   },
   {
    "type": "Crash",
@@ -26,8 +26,8 @@
    "lat": 34.92724,
    "lon": -87.66955999999999,
    "start": "2026-12-11T20:45:48Z",
-   "end": "2026-12-11T21:45:48Z",
-   "updated": "2026-12-11T14:47:12Z"
+   "end": "2026-12-11T22:15:00Z",
+   "updated": "2026-12-11T21:44:43.3942164Z"
   },
   {
    "type": "Crash",
@@ -40,36 +40,78 @@
    "lat": 34.483571999999995,
    "lon": -87.398592,
    "start": "2026-12-11T20:30:44Z",
-   "end": "2026-12-11T21:30:44Z",
-   "updated": "2026-12-11T14:32:02Z"
+   "end": "2026-12-11T22:15:00Z",
+   "updated": "2026-12-11T21:28:14.3347174Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231 NB/SB @ MP 306.13",
+   "where": "AL20 WB @ MP 72.69",
+   "detail": "Congestion building in the area westbound. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Decatur",
+   "lat": 34.628432,
+   "lon": -86.924936,
+   "start": "2026-12-11T21:27:21Z",
+   "end": "2026-12-12T00:15:00Z",
+   "updated": "2026-12-11T15:28:33Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB/WB @ MP 81.39",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Lacey Spring",
-   "lat": 34.571,
-   "lon": -86.5718,
-   "start": "2026-12-11T20:46:08Z",
-   "end": "2026-12-11T21:46:08Z",
-   "updated": "2026-12-11T14:46:34Z"
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.764432,
+   "lon": -86.863872,
+   "start": "2026-12-11T21:16:23Z",
+   "end": "2026-12-11T22:16:23Z",
+   "updated": "2026-12-11T15:17:25Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US31 NB/SB @ MP 358.01",
+   "where": "US72 EB @ MP 100.5",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.760884,
+   "lon": -86.560408,
+   "start": "2026-12-11T21:22:16Z",
+   "end": "2026-12-11T22:22:16Z",
+   "updated": "2026-12-11T15:23:14Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL53 NB @ MP 321.08",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.749672,
+   "lon": -86.634456,
+   "start": "2026-12-11T21:13:34Z",
+   "end": "2026-12-11T22:13:34Z",
+   "updated": "2026-12-11T21:28:14.3348729Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL24 EB/WB @ MP 65.74",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Morgan",
    "city": "Decatur",
-   "lat": 34.604396,
-   "lon": -86.98008,
-   "start": "2026-12-11T20:05:49Z",
-   "end": "2026-12-11T21:05:49Z",
-   "updated": "2026-12-11T14:06:42Z"
+   "lat": 34.572372,
+   "lon": -87.087616,
+   "start": "2026-12-11T21:12:25Z",
+   "end": "2026-12-11T22:12:25Z",
+   "updated": "2026-12-11T15:13:32Z"
   }
  ]
 }
