@@ -1,19 +1,33 @@
 {
- "updated": "2026-12-11T02:05:39+00:00",
+ "updated": "2026-12-11T03:05:38+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL36 WB @ MP 21.84",
+   "where": "US72 EB/WB @ MP 91.49",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Hartselle",
-   "lat": 34.44498,
-   "lon": -86.93095199999999,
-   "start": "2026-12-11T01:13:42Z",
-   "end": "2026-12-11T02:13:42Z",
-   "updated": "2026-12-10T19:14:24Z"
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.748976,
+   "lon": -86.693416,
+   "start": "2026-12-11T02:37:54Z",
+   "end": "2026-12-11T03:37:54Z",
+   "updated": "2026-12-11T02:53:12.5097568Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US431 NB/SB @ MP 333.12",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.719496,
+   "lon": -86.573776,
+   "start": "2026-12-11T02:09:17Z",
+   "end": "2026-12-11T03:09:17Z",
+   "updated": "2026-12-10T20:11:51Z"
   }
  ]
 }
