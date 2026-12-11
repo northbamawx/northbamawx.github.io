@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-11T14:05:38+00:00",
+ "updated": "2026-12-11T15:05:39+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL17 NB/SB @ MP 333.25",
+   "where": "US72 EB/WB @ MP 32.23",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Lauderdale",
    "city": "Florence",
-   "lat": 34.820623999999995,
-   "lon": -87.667,
-   "start": "2026-12-11T13:10:11Z",
-   "end": "2026-12-11T14:10:11Z",
-   "updated": "2026-12-11T07:11:10Z"
+   "lat": 34.796763999999996,
+   "lon": -87.673768,
+   "start": "2026-12-11T15:00:03Z",
+   "end": "2026-12-11T16:00:03Z",
+   "updated": "2026-12-11T09:02:10Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL36 EB @ MP 35.55",
+   "where": "AL99 SB @ MP 1.19",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Hartselle",
-   "lat": 34.4743,
-   "lon": -86.69494399999999,
-   "start": "2026-12-11T13:13:12Z",
-   "end": "2026-12-11T14:13:12Z",
-   "updated": "2026-12-11T13:51:45.3156035Z"
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.819483999999996,
+   "lon": -86.96512,
+   "start": "2026-12-11T14:13:02Z",
+   "end": "2026-12-11T15:13:02Z",
+   "updated": "2026-12-11T14:53:31.8860814Z"
   }
  ]
 }
