@@ -1,4 +1,19 @@
 {
- "updated": "2026-12-11T05:05:45+00:00",
- "events": []
+ "updated": "2026-12-11T06:05:45+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB/WB @ MP 57.94",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Lauderdale",
+   "city": "Rogersville",
+   "lat": 34.815363999999995,
+   "lon": -87.25999999999999,
+   "start": "2026-12-11T05:33:28Z",
+   "end": "2026-12-11T06:33:28Z",
+   "updated": "2026-12-10T23:34:48Z"
+  }
+ ]
 }
