@@ -1,19 +1,61 @@
 {
- "updated": "2026-12-11T23:05:37+00:00",
+ "updated": "2026-12-12T00:05:38+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL157 NB/SB @ MP 3.2",
+   "where": "AL69 SB @ MP 242.96",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Cullman",
    "city": "Cullman",
-   "lat": 34.203359999999996,
-   "lon": -86.82776,
-   "start": "2026-12-11T22:08:31Z",
-   "end": "2026-12-11T23:08:31Z",
-   "updated": "2026-12-11T16:09:43Z"
+   "lat": 34.159264,
+   "lon": -86.834824,
+   "start": "2026-12-11T23:08:32Z",
+   "end": "2026-12-12T00:08:32Z",
+   "updated": "2026-12-11T17:11:17Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US43 NB/SB @ MP 298.94",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Franklin",
+   "city": "Russellville",
+   "lat": 34.551584,
+   "lon": -87.693928,
+   "start": "2026-12-11T23:32:43Z",
+   "end": "2026-12-12T00:32:43Z",
+   "updated": "2026-12-11T17:34:01Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL20 EB/WB @ MP 3",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Lauderdale",
+   "city": "Stewartville",
+   "lat": 34.976984,
+   "lon": -87.895,
+   "start": "2026-12-11T23:27:32Z",
+   "end": "2026-12-12T00:27:32Z",
+   "updated": "2026-12-11T17:30:05Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL157 NB/SB @ MP 38.23",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Lawrence",
+   "city": "Moulton",
+   "lat": 34.49564,
+   "lon": -87.28073599999999,
+   "start": "2026-12-11T23:57:05Z",
+   "end": "2026-12-12T00:57:05Z",
+   "updated": "2026-12-11T17:58:44Z"
   },
   {
    "type": "Crash",
@@ -33,15 +75,29 @@
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US31 NB/SB @ MP 346.29",
+   "where": "US72 EB/WB @ MP 93.88",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.73726,
+   "lon": -86.65298399999999,
+   "start": "2026-12-11T23:57:36Z",
+   "end": "2026-12-12T00:57:36Z",
+   "updated": "2026-12-11T17:58:07Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Minor Crash",
+   "where": "AL67 NB/SB @ MP 39.6",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Morgan",
-   "city": "Hartselle",
-   "lat": 34.441492,
-   "lon": -86.94184,
-   "start": "2026-12-11T22:14:25Z",
-   "end": "2026-12-11T23:14:25Z",
-   "updated": "2026-12-11T16:15:33Z"
+   "city": "Decatur",
+   "lat": 34.561476,
+   "lon": -86.98352799999999,
+   "start": "2026-12-11T23:41:34Z",
+   "end": "2026-12-12T00:41:34Z",
+   "updated": "2026-12-11T17:44:20Z"
   }
  ]
 }
