@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-12T10:05:38+00:00",
+ "updated": "2026-12-12T11:05:37+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
-   "title": "Overturned Vehicle",
-   "where": "AL91 NB/SB @ MP 29.85",
+   "title": "Moderate Crash",
+   "where": "AL40 EB/WB @ MP 5.5",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Hanceville",
-   "lat": 34.102696,
-   "lon": -86.711384,
-   "start": "2026-12-12T08:38:22Z",
-   "end": "2026-12-12T10:15:00Z",
-   "updated": "2026-12-12T09:39:34.5886169Z"
+   "county": "Jackson",
+   "city": "Dutton",
+   "lat": 34.631024,
+   "lon": -85.900216,
+   "start": "2026-12-12T10:24:29Z",
+   "end": "2026-12-12T11:24:29Z",
+   "updated": "2026-12-12T04:26:39Z"
   },
   {
    "type": "Crash",
@@ -26,8 +26,8 @@
    "lat": 34.880644,
    "lon": -86.56799199999999,
    "start": "2026-12-12T08:24:31Z",
-   "end": "2026-12-12T10:30:00Z",
-   "updated": "2026-12-12T09:39:34.5886005Z"
+   "end": "2026-12-12T11:15:00Z",
+   "updated": "2026-12-12T10:28:10.8695173Z"
   }
  ]
 }
