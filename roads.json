@@ -1,19 +1,33 @@
 {
- "updated": "2026-12-12T18:05:45+00:00",
+ "updated": "2026-12-12T19:05:37+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL67 NB/SB @ MP 35.21",
+   "where": "US43 NB/SB @ MP 333.17",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Priceville",
-   "lat": 34.538556,
-   "lon": -86.91416,
-   "start": "2026-12-12T17:53:03Z",
-   "end": "2026-12-12T18:53:03Z",
-   "updated": "2026-12-12T11:53:52Z"
+   "county": "Lauderdale",
+   "city": "Killen",
+   "lat": 34.964535999999995,
+   "lon": -87.524784,
+   "start": "2026-12-12T18:44:26Z",
+   "end": "2026-12-12T19:44:26Z",
+   "updated": "2026-12-12T18:54:52.1806889Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US431 NB @ MP 298.63",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Marshall",
+   "city": "Guntersville",
+   "lat": 34.382087999999996,
+   "lon": -86.28601599999999,
+   "start": "2026-12-12T18:12:42Z",
+   "end": "2026-12-12T19:12:42Z",
+   "updated": "2026-12-12T18:28:05.7268961Z"
   }
  ]
 }
