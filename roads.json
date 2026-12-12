@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:05:37+00:00",
+ "updated": "2026-12-12T04:05:37+00:00",
  "events": [
   {
    "type": "Crash",
@@ -12,8 +12,8 @@
    "lat": 34.244811999999996,
    "lon": -86.692936,
    "start": "2026-12-12T00:53:14Z",
-   "end": "2026-12-12T04:00:00Z",
-   "updated": "2026-12-12T02:43:56.5235183Z"
+   "end": "2026-12-12T05:30:00Z",
+   "updated": "2026-12-12T04:00:52.7733113Z"
   },
   {
    "type": "Crash",
@@ -26,22 +26,8 @@
    "lat": 34.410136,
    "lon": -87.14932,
    "start": "2026-12-12T01:32:15Z",
-   "end": "2026-12-12T04:00:00Z",
-   "updated": "2026-12-12T02:43:56.5235333Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL205 NB/SB @ MP 4.29",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Marshall",
-   "city": "Boaz",
-   "lat": 34.213248,
-   "lon": -86.16972,
-   "start": "2026-12-12T02:22:54Z",
-   "end": "2026-12-12T03:22:54Z",
-   "updated": "2026-12-11T20:23:58Z"
+   "end": "2026-12-12T05:30:00Z",
+   "updated": "2026-12-12T04:00:52.7733307Z"
   }
  ]
 }
