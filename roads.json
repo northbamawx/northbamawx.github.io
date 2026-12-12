@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:05:38+00:00",
+ "updated": "2026-12-12T21:05:47+00:00",
  "events": [
   {
    "type": "Crash",
@@ -12,22 +12,22 @@
    "lat": 34.748992,
    "lon": -86.79554399999999,
    "start": "2026-12-12T20:03:32Z",
-   "end": "2026-12-12T21:03:32Z",
-   "updated": "2026-12-12T14:03:38Z"
+   "end": "2026-12-12T21:30:00Z",
+   "updated": "2026-12-12T21:03:54.5110496Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "I-65 SB @ MP 328",
+   "where": "US231 NB/SB @ MP 298.7",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Morgan",
-   "city": "Hartselle",
-   "lat": 34.44956,
-   "lon": -86.90127199999999,
-   "start": "2026-12-12T19:52:10Z",
-   "end": "2026-12-12T20:52:10Z",
-   "updated": "2026-12-12T13:55:28Z"
+   "city": "Lacey Spring",
+   "lat": 34.48018,
+   "lon": -86.576312,
+   "start": "2026-12-12T20:50:10Z",
+   "end": "2026-12-12T21:50:10Z",
+   "updated": "2026-12-12T14:59:35Z"
   }
  ]
 }
