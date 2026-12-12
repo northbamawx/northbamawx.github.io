@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-12T21:05:47+00:00",
+ "updated": "2026-12-12T22:05:41+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 WB @ MP 85.49",
+   "where": "AL53 SB @ MP 325",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.748992,
-   "lon": -86.79554399999999,
-   "start": "2026-12-12T20:03:32Z",
-   "end": "2026-12-12T21:30:00Z",
-   "updated": "2026-12-12T21:03:54.5110496Z"
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.797543999999995,
+   "lon": -86.672488,
+   "start": "2026-12-12T21:06:40Z",
+   "end": "2026-12-12T22:06:40Z",
+   "updated": "2026-12-12T15:07:22Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231 NB/SB @ MP 298.7",
+   "where": "US231 NB/SB @ MP 294.63",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Lacey Spring",
-   "lat": 34.48018,
-   "lon": -86.576312,
+   "county": "Marshall",
+   "city": "Arab",
+   "lat": 34.428712,
+   "lon": -86.541848,
    "start": "2026-12-12T20:50:10Z",
-   "end": "2026-12-12T21:50:10Z",
-   "updated": "2026-12-12T14:59:35Z"
+   "end": "2026-12-12T22:45:00Z",
+   "updated": "2026-12-12T21:57:55.6982353Z"
   }
  ]
 }
