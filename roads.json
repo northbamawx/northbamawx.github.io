@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-12T13:05:37+00:00",
+ "updated": "2026-12-12T14:05:37+00:00",
  "events": [
   {
    "type": "Crash",
-   "severity": "MajorDelay",
-   "title": "Overturned Vehicle",
-   "where": "US231/431 SB @ MP 345.25",
-   "detail": "Crash with lane blockage. Please use caution traveling through this area.",
-   "county": "Madison",
-   "city": "Meridianville",
-   "lat": 34.880644,
-   "lon": -86.56799199999999,
-   "start": "2026-12-12T08:24:31Z",
-   "end": "2026-12-12T13:45:00Z",
-   "updated": "2026-12-12T13:05:19.205044Z"
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB/WB @ MP 79.58",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.767308,
+   "lon": -86.89500799999999,
+   "start": "2026-12-12T13:52:39Z",
+   "end": "2026-12-12T14:52:39Z",
+   "updated": "2026-12-12T07:58:01Z"
   }
  ]
 }
