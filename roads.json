@@ -1,19 +1,4 @@
 {
- "updated": "2026-12-12T06:06:01+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "Closed",
-   "title": "Major Crash",
-   "where": "AL69 NB/SB @ MP 254.55",
-   "detail": "Crash with lane closure. Please seek alternate route.",
-   "county": "Cullman",
-   "city": "Cullman",
-   "lat": 34.244811999999996,
-   "lon": -86.692936,
-   "start": "2026-12-12T00:53:14Z",
-   "end": "2026-12-12T07:00:00Z",
-   "updated": "2026-12-12T06:01:17.3355187Z"
-  }
- ]
+ "updated": "2026-12-12T07:06:05+00:00",
+ "events": []
 }
