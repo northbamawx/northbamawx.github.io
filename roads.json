@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T02:05:37+00:00",
+ "updated": "2026-12-12T03:05:37+00:00",
  "events": [
   {
    "type": "Crash",
@@ -13,21 +13,7 @@
    "lon": -86.692936,
    "start": "2026-12-12T00:53:14Z",
    "end": "2026-12-12T04:00:00Z",
-   "updated": "2026-12-12T01:38:16.3436188Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL101 NB/SB @ MP 27.71",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lauderdale",
-   "city": "Elgin",
-   "lat": 34.840544,
-   "lon": -87.391352,
-   "start": "2026-12-12T00:33:54Z",
-   "end": "2026-12-12T02:15:00Z",
-   "updated": "2026-12-12T01:38:16.3433958Z"
+   "updated": "2026-12-12T02:43:56.5235183Z"
   },
   {
    "type": "Crash",
@@ -41,21 +27,21 @@
    "lon": -87.14932,
    "start": "2026-12-12T01:32:15Z",
    "end": "2026-12-12T04:00:00Z",
-   "updated": "2026-12-12T02:05:31.3657759Z"
+   "updated": "2026-12-12T02:43:56.5235333Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL36 WB @ MP 21.04",
+   "where": "AL205 NB/SB @ MP 4.29",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Hartselle",
-   "lat": 34.44276,
-   "lon": -86.944552,
-   "start": "2026-12-12T01:59:33Z",
-   "end": "2026-12-12T02:59:33Z",
-   "updated": "2026-12-11T20:00:32Z"
+   "county": "Marshall",
+   "city": "Boaz",
+   "lat": 34.213248,
+   "lon": -86.16972,
+   "start": "2026-12-12T02:22:54Z",
+   "end": "2026-12-12T03:22:54Z",
+   "updated": "2026-12-11T20:23:58Z"
   }
  ]
 }
