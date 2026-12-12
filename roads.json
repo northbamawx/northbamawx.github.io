@@ -1,33 +1,19 @@
 {
- "updated": "2026-12-12T17:05:36+00:00",
+ "updated": "2026-12-12T18:05:45+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL69 NB/SB @ MP 248.82",
+   "where": "AL67 NB/SB @ MP 35.21",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Cullman",
-   "lat": 34.201556,
-   "lon": -86.776392,
-   "start": "2026-12-12T15:55:18Z",
-   "end": "2026-12-12T17:30:00Z",
-   "updated": "2026-12-12T16:56:18.9226008Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 77.28",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.781276,
-   "lon": -86.930528,
-   "start": "2026-12-12T16:57:36Z",
-   "end": "2026-12-12T17:57:36Z",
-   "updated": "2026-12-12T10:58:27Z"
+   "county": "Morgan",
+   "city": "Priceville",
+   "lat": 34.538556,
+   "lon": -86.91416,
+   "start": "2026-12-12T17:53:03Z",
+   "end": "2026-12-12T18:53:03Z",
+   "updated": "2026-12-12T11:53:52Z"
   }
  ]
 }
