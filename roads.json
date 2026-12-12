@@ -1,4 +1,33 @@
 {
- "updated": "2026-12-12T08:05:37+00:00",
- "events": []
+ "updated": "2026-12-12T09:05:39+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Overturned Vehicle",
+   "where": "AL91 NB/SB @ MP 29.85",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Cullman",
+   "city": "Hanceville",
+   "lat": 34.102696,
+   "lon": -86.711384,
+   "start": "2026-12-12T08:38:22Z",
+   "end": "2026-12-12T09:38:22Z",
+   "updated": "2026-12-12T02:39:51Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "MajorDelay",
+   "title": "Overturned Vehicle",
+   "where": "US231/431 SB @ MP 345.25",
+   "detail": "Crash with lane blockage. Please use caution traveling through this area.",
+   "county": "Madison",
+   "city": "Meridianville",
+   "lat": 34.880644,
+   "lon": -86.56799199999999,
+   "start": "2026-12-12T08:24:31Z",
+   "end": "2026-12-12T09:24:31Z",
+   "updated": "2026-12-12T09:01:37.1800711Z"
+  }
+ ]
 }
