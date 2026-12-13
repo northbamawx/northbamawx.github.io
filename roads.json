@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-13T05:05:37+00:00",
+ "updated": "2026-12-13T06:05:39+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL24 WB @ MP 36.12",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.  n",
-   "county": "Franklin",
-   "city": "Red Bay",
-   "lat": 34.487184,
-   "lon": -87.56535199999999,
-   "start": "2026-12-13T03:41:58Z",
-   "end": "2026-12-13T05:30:00Z",
-   "updated": "2026-12-13T04:43:08.6543426Z"
+   "where": "US31 SB @ MP 373.3",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.814347999999995,
+   "lon": -86.94648,
+   "start": "2026-12-13T05:29:51Z",
+   "end": "2026-12-13T06:29:51Z",
+   "updated": "2026-12-12T23:30:41Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL205 NB/SB @ MP 13.5",
+   "where": "I-565 EB @ MP 19.65",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Marshall",
-   "city": "Albertville",
-   "lat": 34.288632,
-   "lon": -86.282032,
-   "start": "2026-12-13T04:33:57Z",
-   "end": "2026-12-13T05:33:57Z",
-   "updated": "2026-12-13T04:53:51.0221581Z"
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.737888,
+   "lon": -86.58969599999999,
+   "start": "2026-12-13T05:25:46Z",
+   "end": "2026-12-13T06:25:46Z",
+   "updated": "2026-12-12T23:26:36Z"
   }
  ]
 }
