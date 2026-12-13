@@ -1,33 +1,75 @@
 {
- "updated": "2026-12-13T00:05:47+00:00",
+ "updated": "2026-12-13T01:05:38+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231 NB @ MP 315.4",
+   "where": "US72 EB @ MP 138.22",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.699196,
-   "lon": -86.58517599999999,
-   "start": "2026-12-12T23:31:19Z",
-   "end": "2026-12-13T00:31:19Z",
-   "updated": "2026-12-12T17:32:01Z"
+   "county": "Jackson",
+   "city": "Scottsboro",
+   "lat": 34.6597,
+   "lon": -86.01858399999999,
+   "start": "2026-12-13T00:53:40Z",
+   "end": "2026-12-13T01:53:40Z",
+   "updated": "2026-12-12T18:54:37Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL255 NB/SB @ MP 3.2",
+   "where": "AL20 EB/WB @ MP 73.27",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.747536,
-   "lon": -86.671336,
-   "start": "2026-12-12T23:52:16Z",
-   "end": "2026-12-13T00:52:16Z",
-   "updated": "2026-12-12T17:53:02Z"
+   "county": "Limestone",
+   "city": "Decatur",
+   "lat": 34.62822,
+   "lon": -86.91372799999999,
+   "start": "2026-12-13T00:08:58Z",
+   "end": "2026-12-13T01:08:58Z",
+   "updated": "2026-12-12T18:09:57Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL36 EB @ MP 11.85",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Hartselle",
+   "lat": 34.414632,
+   "lon": -87.074472,
+   "start": "2026-12-13T00:37:02Z",
+   "end": "2026-12-13T01:37:02Z",
+   "updated": "2026-12-12T18:37:57Z"
+  },
+  {
+   "type": "Incident",
+   "severity": "ModerateDelay",
+   "title": "Debris",
+   "where": "AL35 NB/SB @ MP 43.91",
+   "detail": "Debris in the roadway. Please use caution when traveling through this area.",
+   "county": "Jackson",
+   "city": "Section",
+   "lat": 34.60444,
+   "lon": -85.992232,
+   "start": "2026-12-13T00:24:48Z",
+   "end": "2026-12-13T01:24:48Z",
+   "updated": "2026-12-12T18:25:49Z"
+  },
+  {
+   "type": "Incident",
+   "severity": "ModerateDelay",
+   "title": "Debris",
+   "where": "I-65 NB @ MP 333",
+   "detail": "Debris in the roadway. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Priceville",
+   "lat": 34.517475999999995,
+   "lon": -86.902416,
+   "start": "2026-12-13T00:40:15Z",
+   "end": "2026-12-13T01:40:15Z",
+   "updated": "2026-12-13T00:49:27.9201343Z"
   }
  ]
 }
