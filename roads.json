@@ -1,19 +1,33 @@
 {
- "updated": "2026-12-12T23:05:43+00:00",
+ "updated": "2026-12-13T00:05:47+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231 NB/SB @ MP 294.63",
-   "detail": "All lanes are open",
-   "county": "Marshall",
-   "city": "Arab",
-   "lat": 34.428712,
-   "lon": -86.541848,
-   "start": "2026-12-12T20:50:10Z",
-   "end": "2026-12-12T23:15:00Z",
-   "updated": "2026-12-12T22:40:35.7418341Z"
+   "where": "US231 NB @ MP 315.4",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.699196,
+   "lon": -86.58517599999999,
+   "start": "2026-12-12T23:31:19Z",
+   "end": "2026-12-13T00:31:19Z",
+   "updated": "2026-12-12T17:32:01Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL255 NB/SB @ MP 3.2",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.747536,
+   "lon": -86.671336,
+   "start": "2026-12-12T23:52:16Z",
+   "end": "2026-12-13T00:52:16Z",
+   "updated": "2026-12-12T17:53:02Z"
   }
  ]
 }
