@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-13T21:05:36+00:00",
+ "updated": "2026-12-13T22:05:37+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 WB @ MP 88.79",
+   "where": "US231 SB @ MP 310.96",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
-   "city": "Madison",
-   "lat": 34.754384,
-   "lon": -86.738096,
-   "start": "2026-12-13T20:49:05Z",
-   "end": "2026-12-13T21:49:05Z",
-   "updated": "2026-12-13T14:52:51Z"
+   "city": "Huntsville",
+   "lat": 34.63766,
+   "lon": -86.567032,
+   "start": "2026-12-13T21:42:33Z",
+   "end": "2026-12-13T22:42:33Z",
+   "updated": "2026-12-13T22:04:19.3073471Z"
   }
  ]
 }
