@@ -1,33 +1,19 @@
 {
- "updated": "2026-12-13T06:05:39+00:00",
+ "updated": "2026-12-13T07:06:03+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US31 SB @ MP 373.3",
+   "where": "US72 EB/WB @ MP 37.94",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.814347999999995,
-   "lon": -86.94648,
-   "start": "2026-12-13T05:29:51Z",
-   "end": "2026-12-13T06:29:51Z",
-   "updated": "2026-12-12T23:30:41Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "I-565 EB @ MP 19.65",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.737888,
-   "lon": -86.58969599999999,
-   "start": "2026-12-13T05:25:46Z",
-   "end": "2026-12-13T06:25:46Z",
-   "updated": "2026-12-12T23:26:36Z"
+   "county": "Lauderdale",
+   "city": "Florence",
+   "lat": 34.839743999999996,
+   "lon": -87.59835199999999,
+   "start": "2026-12-13T06:29:53Z",
+   "end": "2026-12-13T07:29:53Z",
+   "updated": "2026-12-13T00:30:41Z"
   }
  ]
 }
