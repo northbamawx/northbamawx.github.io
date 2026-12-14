@@ -1,6 +1,18 @@
 {
- "updated": 1797249944,
+ "updated": 1797253543,
  "items": [
+  {
+   "id": "uuNO8eIPQGU",
+   "title": "Morning Severe Storm Heads‑Up for North Alabama & Southern Tennessee",
+   "short": true,
+   "published": 1797252605
+  },
+  {
+   "id": "ePmZAPL0IZw",
+   "title": "Huntsville Weather Forecast: Showers And Thunderstorms & 68° Monday",
+   "short": true,
+   "published": 1797252166
+  },
   {
    "id": "W1mCvI4MrTc",
    "title": "Geminid Meteor Shower Peaks Tonight: Best Time to Look in North Alabama",
@@ -36,18 +48,6 @@
    "title": "Huntsville Weather Forecast: Chance Light Rain & 43° Wednesday Night",
    "short": true,
    "published": 1796820150
-  },
-  {
-   "id": "hXFDar_VGZI",
-   "title": "Flood Warning - Madison, Marshall, Jackson Counties - December 08, 2026",
-   "short": true,
-   "published": 1796767473
-  },
-  {
-   "id": "M1gLCKSnk98",
-   "title": "Huntsville Weather Forecast: Patchy Freezing Fog & 59° Tuesday",
-   "short": true,
-   "published": 1796733763
   }
  ]
 }
