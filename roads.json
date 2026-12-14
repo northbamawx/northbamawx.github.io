@@ -1,19 +1,4 @@
 {
- "updated": "2026-12-14T03:05:37+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 WB @ MP 40.78",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.  n",
-   "county": "Lauderdale",
-   "city": "Killen",
-   "lat": 34.8559,
-   "lon": -87.55364,
-   "start": "2026-12-14T02:28:22Z",
-   "end": "2026-12-14T03:28:22Z",
-   "updated": "2026-12-13T20:29:05Z"
-  }
- ]
+ "updated": "2026-12-14T04:05:38+00:00",
+ "events": []
 }
