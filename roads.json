@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-14T02:05:39+00:00",
+ "updated": "2026-12-14T03:05:37+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL20 EB/WB @ MP 44.34",
+   "where": "US72 WB @ MP 40.78",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.  n",
-   "county": "Lawrence",
-   "city": "Town Creek",
-   "lat": 34.68074,
-   "lon": -87.38488,
-   "start": "2026-12-14T01:24:32Z",
-   "end": "2026-12-14T02:24:32Z",
-   "updated": "2026-12-13T19:25:25Z"
+   "county": "Lauderdale",
+   "city": "Killen",
+   "lat": 34.8559,
+   "lon": -87.55364,
+   "start": "2026-12-14T02:28:22Z",
+   "end": "2026-12-14T03:28:22Z",
+   "updated": "2026-12-13T20:29:05Z"
   }
  ]
 }
