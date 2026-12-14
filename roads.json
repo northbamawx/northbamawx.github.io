@@ -1,19 +1,4 @@
 {
- "updated": "2026-12-14T20:05:45+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 88.69",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Madison",
-   "lat": 34.754084,
-   "lon": -86.741,
-   "start": "2026-12-14T18:52:48Z",
-   "end": "2026-12-14T20:30:00Z",
-   "updated": "2026-12-14T19:52:35.7142103Z"
-  }
- ]
+ "updated": "2026-12-14T21:05:45+00:00",
+ "events": []
 }
