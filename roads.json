@@ -1,4 +1,61 @@
 {
- "updated": "2026-12-14T21:05:45+00:00",
- "events": []
+ "updated": "2026-12-14T23:05:43+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL157 NB/SB @ MP 88.8",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Lauderdale",
+   "city": "Cloverdale",
+   "lat": 34.9756,
+   "lon": -87.804608,
+   "start": "2026-12-14T21:15:36Z",
+   "end": "2026-12-14T23:15:00Z",
+   "updated": "2026-12-14T22:58:04.4121157Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL53 NB/SB @ MP 330.09",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Harvest",
+   "lat": 34.86486,
+   "lon": -86.72595199999999,
+   "start": "2026-12-14T21:56:23Z",
+   "end": "2026-12-14T23:30:00Z",
+   "updated": "2026-12-14T22:58:04.4122314Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL67 NB/SB @ MP 35.51",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Priceville",
+   "lat": 34.540168,
+   "lon": -86.91824,
+   "start": "2026-12-14T22:57:21Z",
+   "end": "2026-12-14T23:57:21Z",
+   "updated": "2026-12-14T16:59:00Z"
+  },
+  {
+   "type": "Incident",
+   "severity": "ModerateDelay",
+   "title": "Congestion",
+   "where": "AL20 WB @ MP 72.3",
+   "detail": "Congestion building in the area westbound. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Decatur",
+   "lat": 34.628572,
+   "lon": -86.93140799999999,
+   "start": "2026-12-14T22:33:04Z",
+   "end": "2026-12-15T00:15:00Z",
+   "updated": "2026-12-14T16:34:02Z"
+  }
+ ]
 }
