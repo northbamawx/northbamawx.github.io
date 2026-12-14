@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-14T15:05:44+00:00",
+ "updated": "2026-12-14T16:05:46+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 EB @ MP 75.88",
+   "where": "US72 EB/WB @ MP 92.88",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.785616,
-   "lon": -86.95413599999999,
-   "start": "2026-12-14T13:59:36Z",
-   "end": "2026-12-14T15:30:00Z",
-   "updated": "2026-12-14T15:00:28.9186892Z"
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.742432,
+   "lon": -86.670872,
+   "start": "2026-12-14T15:20:27Z",
+   "end": "2026-12-14T16:20:27Z",
+   "updated": "2026-12-14T09:28:00Z"
   }
  ]
 }
