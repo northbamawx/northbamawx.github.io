@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:42:39+00:00",
+ "updated": "2026-12-14T15:05:44+00:00",
  "events": [
   {
    "type": "Crash",
@@ -12,36 +12,8 @@
    "lat": 34.785616,
    "lon": -86.95413599999999,
    "start": "2026-12-14T13:59:36Z",
-   "end": "2026-12-14T14:59:36Z",
-   "updated": "2026-12-14T08:01:02Z"
-  },
-  {
-   "type": "Incident",
-   "severity": "ModerateDelay",
-   "title": "Congestion",
-   "where": "I-565 EB @ MP 3.5",
-   "detail": "Congestion is building in the area. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Huntsville",
-   "lat": 34.640996,
-   "lon": -86.84383199999999,
-   "start": "2026-12-14T13:39:54Z",
-   "end": "2026-12-14T15:00:00Z",
-   "updated": "2026-12-14T14:38:43.5564978Z"
-  },
-  {
-   "type": "Incident",
-   "severity": "ModerateDelay",
-   "title": "Congestion",
-   "where": "AL255 SB @ MP 5.39",
-   "detail": "All lanes are open.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.778692,
-   "lon": -86.67267199999999,
-   "start": "2026-12-14T13:53:35Z",
-   "end": "2026-12-14T14:53:35Z",
-   "updated": "2026-12-14T14:38:43.5565557Z"
+   "end": "2026-12-14T15:30:00Z",
+   "updated": "2026-12-14T15:00:28.9186892Z"
   }
  ]
 }
