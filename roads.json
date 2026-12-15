@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-15T05:06:07+00:00",
+ "updated": "2026-12-15T06:06:11+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL53 NB/SB @ MP 328.99",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Harvest",
-   "lat": 34.84586,
-   "lon": -86.71247199999999,
-   "start": "2026-12-15T03:13:27Z",
-   "end": "2026-12-15T05:15:00Z",
-   "updated": "2026-12-15T04:13:31.3432636Z"
+   "where": "AL17 SB @ MP 301.66",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.  n",
+   "county": "Franklin",
+   "city": "Phil Campbell",
+   "lat": 34.401095999999995,
+   "lon": -87.75246399999999,
+   "start": "2026-12-15T05:41:30Z",
+   "end": "2026-12-15T06:41:30Z",
+   "updated": "2026-12-14T23:42:53Z"
   }
  ]
 }
