@@ -1,4 +1,19 @@
 {
- "updated": "2026-12-15T12:05:44+00:00",
- "events": []
+ "updated": "2026-12-15T13:05:43+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "I-565 EB @ MP 0.2",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Decatur",
+   "lat": 34.628084,
+   "lon": -86.89908,
+   "start": "2026-12-15T12:33:22Z",
+   "end": "2026-12-15T13:33:22Z",
+   "updated": "2026-12-15T13:03:36.613473Z"
+  }
+ ]
 }

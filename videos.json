@@ -1,6 +1,12 @@
 {
- "updated": 1797336344,
+ "updated": 1797339943,
  "items": [
+  {
+   "id": "r1haMjDPfPM",
+   "title": "Huntsville Weather Forecast: Slight Chance Rain And Snow Showers & 44° Tuesday",
+   "short": true,
+   "published": 1797338564
+  },
   {
    "id": "Y6mEtkUGGJ4",
    "title": "Tornado Warning - Jackson County - December 14, 2026",
@@ -30,12 +36,6 @@
    "title": "Severe Thunderstorm Warning - Giles County - December 14, 2026",
    "short": true,
    "published": 1797284800
-  },
-  {
-   "id": "HNo5D8BhNe4",
-   "title": "Special Weather Statement - Lauderdale, Colbert Counties - December 14, 2026",
-   "short": true,
-   "published": 1797282668
   }
  ]
 }
