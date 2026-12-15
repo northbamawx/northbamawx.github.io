@@ -1,33 +1,4 @@
 {
- "updated": "2026-12-15T15:05:52+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL255 SB @ MP 1.9",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.728215999999996,
-   "lon": -86.670304,
-   "start": "2026-12-15T13:43:28Z",
-   "end": "2026-12-15T15:15:00Z",
-   "updated": "2026-12-15T14:42:48.1810957Z"
-  },
-  {
-   "type": "Incident",
-   "severity": "ModerateDelay",
-   "title": "Congestion",
-   "where": "AL255 SB @ MP 5.7",
-   "detail": "Congestion is building in the area. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.78304,
-   "lon": -86.67257599999999,
-   "start": "2026-12-15T13:49:45Z",
-   "end": "2026-12-15T15:15:00Z",
-   "updated": "2026-12-15T14:42:48.1811189Z"
-  }
- ]
+ "updated": "2026-12-15T16:05:46+00:00",
+ "events": []
 }
