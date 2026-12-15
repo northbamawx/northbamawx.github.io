@@ -1,19 +1,4 @@
 {
- "updated": "2026-12-15T06:06:11+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL17 SB @ MP 301.66",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.  n",
-   "county": "Franklin",
-   "city": "Phil Campbell",
-   "lat": 34.401095999999995,
-   "lon": -87.75246399999999,
-   "start": "2026-12-15T05:41:30Z",
-   "end": "2026-12-15T06:41:30Z",
-   "updated": "2026-12-14T23:42:53Z"
-  }
- ]
+ "updated": "2026-12-15T07:06:06+00:00",
+ "events": []
 }
