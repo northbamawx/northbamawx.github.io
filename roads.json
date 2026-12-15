@@ -1,4 +1,19 @@
 {
- "updated": "2026-12-15T16:05:46+00:00",
- "events": []
+ "updated": "2026-12-15T17:05:44+00:00",
+ "events": [
+  {
+   "type": "Incident",
+   "severity": "ModerateDelay",
+   "title": "Debris",
+   "where": "AL35 NB/SB @ MP 60.41",
+   "detail": "Debris with lane blockage. Please use caution when traveling through this area.",
+   "county": "Jackson",
+   "city": "Woodville",
+   "lat": 34.672036,
+   "lon": -86.18692,
+   "start": "2026-12-15T16:32:18Z",
+   "end": "2026-12-15T17:32:18Z",
+   "updated": "2026-12-15T10:32:54Z"
+  }
+ ]
 }
