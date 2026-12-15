@@ -1,75 +1,47 @@
 {
- "updated": "2026-12-15T22:05:47+00:00",
+ "updated": "2026-12-15T23:05:47+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US31 NB/SB @ MP 326.46",
+   "where": "US31 NB/SB @ MP 327.07",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Cullman",
    "city": "Cullman",
-   "lat": 34.172892,
-   "lon": -86.842496,
-   "start": "2026-12-15T21:36:48Z",
-   "end": "2026-12-15T22:36:48Z",
-   "updated": "2026-12-15T15:37:47Z"
+   "lat": 34.181492,
+   "lon": -86.84774399999999,
+   "start": "2026-12-15T22:09:51Z",
+   "end": "2026-12-15T23:09:51Z",
+   "updated": "2026-12-15T16:10:32Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL35 NB/SB @ MP 49.61",
+   "where": "AL53 NB/SB @ MP 339.51",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Jackson",
-   "city": "Scottsboro",
-   "lat": 34.664283999999995,
-   "lon": -86.01595999999999,
-   "start": "2026-12-15T21:07:58Z",
-   "end": "2026-12-15T22:07:58Z",
-   "updated": "2026-12-15T15:09:01Z"
+   "county": "Limestone",
+   "city": "Ardmore",
+   "lat": 34.977247999999996,
+   "lon": -86.805528,
+   "start": "2026-12-15T22:22:35Z",
+   "end": "2026-12-15T23:22:35Z",
+   "updated": "2026-12-15T16:23:45Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US431 SB @ MP 327.72",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.689864,
-   "lon": -86.505872,
-   "start": "2026-12-15T20:50:46Z",
-   "end": "2026-12-15T22:15:00Z",
-   "updated": "2026-12-15T21:51:07.8771347Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL255 NB @ MP 3.9",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.756451999999996,
-   "lon": -86.672248,
-   "start": "2026-12-15T21:48:29Z",
-   "end": "2026-12-15T22:48:29Z",
-   "updated": "2026-12-15T15:50:36Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US31 NB/SB @ MP 357.91",
+   "where": "US31 NB/SB @ MP 346.79",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Morgan",
-   "city": "Decatur",
-   "lat": 34.604016,
-   "lon": -86.980048,
-   "start": "2026-12-15T21:20:03Z",
-   "end": "2026-12-15T22:20:03Z",
-   "updated": "2026-12-15T15:21:45Z"
+   "city": "Hartselle",
+   "lat": 34.449192,
+   "lon": -86.94502399999999,
+   "start": "2026-12-15T22:52:31Z",
+   "end": "2026-12-15T23:52:31Z",
+   "updated": "2026-12-15T16:53:14Z"
   },
   {
    "type": "Incident",
@@ -84,6 +56,34 @@
    "start": "2026-12-15T21:21:29Z",
    "end": "2026-12-16T00:30:00Z",
    "updated": "2026-12-15T15:23:01Z"
+  },
+  {
+   "type": "Incident",
+   "severity": "ModerateDelay",
+   "title": "Congestion",
+   "where": "I-565 EB @ MP 19.65",
+   "detail": "Congestion building eastbound. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.738043999999995,
+   "lon": -86.58961599999999,
+   "start": "2026-12-15T22:17:51Z",
+   "end": "2026-12-15T23:30:00Z",
+   "updated": "2026-12-15T16:20:13Z"
+  },
+  {
+   "type": "Incident",
+   "severity": "ModerateDelay",
+   "title": "Congestion",
+   "where": "I-565 WB @ MP 12.79",
+   "detail": "Congestion building westbound. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.704592,
+   "lon": -86.680584,
+   "start": "2026-12-15T22:05:48Z",
+   "end": "2026-12-16T00:30:00Z",
+   "updated": "2026-12-15T22:57:34.1889688Z"
   }
  ]
 }
