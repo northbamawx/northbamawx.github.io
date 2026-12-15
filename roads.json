@@ -1,4 +1,19 @@
 {
- "updated": "2026-12-15T09:05:44+00:00",
- "events": []
+ "updated": "2026-12-15T10:05:45+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US431 SB @ MP 326.33",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.674108,
+   "lon": -86.4914,
+   "start": "2026-12-15T09:14:43Z",
+   "end": "2026-12-15T10:14:43Z",
+   "updated": "2026-12-15T09:30:06.4397358Z"
+  }
+ ]
 }
