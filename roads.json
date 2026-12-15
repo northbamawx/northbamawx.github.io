@@ -1,34 +1,6 @@
 {
- "updated": "2026-12-15T14:05:45+00:00",
+ "updated": "2026-12-15T15:05:52+00:00",
  "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 37.22",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lauderdale",
-   "city": "Florence",
-   "lat": 34.835364,
-   "lon": -87.60917599999999,
-   "start": "2026-12-15T13:26:16Z",
-   "end": "2026-12-15T14:26:16Z",
-   "updated": "2026-12-15T07:26:59Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US431 NB/SB @ MP 332.62",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.719664,
-   "lon": -86.57364,
-   "start": "2026-12-15T13:17:59Z",
-   "end": "2026-12-15T14:17:59Z",
-   "updated": "2026-12-15T13:58:30.2152403Z"
-  },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
@@ -40,36 +12,22 @@
    "lat": 34.728215999999996,
    "lon": -86.670304,
    "start": "2026-12-15T13:43:28Z",
-   "end": "2026-12-15T14:43:28Z",
-   "updated": "2026-12-15T13:53:01.9388278Z"
+   "end": "2026-12-15T15:15:00Z",
+   "updated": "2026-12-15T14:42:48.1810957Z"
   },
   {
    "type": "Incident",
    "severity": "ModerateDelay",
    "title": "Congestion",
-   "where": "I-565 EB @ MP 3.08",
-   "detail": "Congestion is building in the area. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Huntsville",
-   "lat": 34.638768,
-   "lon": -86.850864,
-   "start": "2026-12-15T13:42:08Z",
-   "end": "2026-12-15T14:42:08Z",
-   "updated": "2026-12-15T07:42:29Z"
-  },
-  {
-   "type": "Incident",
-   "severity": "ModerateDelay",
-   "title": "Congestion",
-   "where": "AL255 SB @ MP 5.09",
+   "where": "AL255 SB @ MP 5.7",
    "detail": "Congestion is building in the area. Please use caution when traveling through this area.",
    "county": "Madison",
    "city": "Huntsville",
-   "lat": 34.774792,
-   "lon": -86.673008,
+   "lat": 34.78304,
+   "lon": -86.67257599999999,
    "start": "2026-12-15T13:49:45Z",
-   "end": "2026-12-15T14:49:45Z",
-   "updated": "2026-12-15T07:50:21Z"
+   "end": "2026-12-15T15:15:00Z",
+   "updated": "2026-12-15T14:42:48.1811189Z"
   }
  ]
 }
