@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-15T21:05:45+00:00",
+ "updated": "2026-12-15T22:05:47+00:00",
  "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US31 NB/SB @ MP 326.46",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Cullman",
+   "city": "Cullman",
+   "lat": 34.172892,
+   "lon": -86.842496,
+   "start": "2026-12-15T21:36:48Z",
+   "end": "2026-12-15T22:36:48Z",
+   "updated": "2026-12-15T15:37:47Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL35 NB/SB @ MP 49.61",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Jackson",
+   "city": "Scottsboro",
+   "lat": 34.664283999999995,
+   "lon": -86.01595999999999,
+   "start": "2026-12-15T21:07:58Z",
+   "end": "2026-12-15T22:07:58Z",
+   "updated": "2026-12-15T15:09:01Z"
+  },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
@@ -12,22 +40,50 @@
    "lat": 34.689864,
    "lon": -86.505872,
    "start": "2026-12-15T20:50:46Z",
-   "end": "2026-12-15T21:50:46Z",
-   "updated": "2026-12-15T14:52:29Z"
+   "end": "2026-12-15T22:15:00Z",
+   "updated": "2026-12-15T21:51:07.8771347Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL67 NB/SB @ MP 43.3",
+   "where": "AL255 NB @ MP 3.9",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.756451999999996,
+   "lon": -86.672248,
+   "start": "2026-12-15T21:48:29Z",
+   "end": "2026-12-15T22:48:29Z",
+   "updated": "2026-12-15T15:50:36Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US31 NB/SB @ MP 357.91",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Morgan",
    "city": "Decatur",
-   "lat": 34.590592,
-   "lon": -87.02968,
-   "start": "2026-12-15T20:34:19Z",
-   "end": "2026-12-15T21:34:19Z",
-   "updated": "2026-12-15T14:35:23Z"
+   "lat": 34.604016,
+   "lon": -86.980048,
+   "start": "2026-12-15T21:20:03Z",
+   "end": "2026-12-15T22:20:03Z",
+   "updated": "2026-12-15T15:21:45Z"
+  },
+  {
+   "type": "Incident",
+   "severity": "ModerateDelay",
+   "title": "Congestion",
+   "where": "AL20 WB @ MP 72.2",
+   "detail": "Congestion building in the area westbound. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Decatur",
+   "lat": 34.628572,
+   "lon": -86.933784,
+   "start": "2026-12-15T21:21:29Z",
+   "end": "2026-12-16T00:30:00Z",
+   "updated": "2026-12-15T15:23:01Z"
   }
  ]
 }
