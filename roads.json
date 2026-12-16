@@ -1,33 +1,47 @@
 {
- "updated": "2026-12-16T19:05:45+00:00",
+ "updated": "2026-12-16T20:05:49+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL133 NB/SB @ MP 13.46",
+   "where": "AL255 NB @ MP 0.9",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lauderdale",
-   "city": "Florence",
-   "lat": 34.8418,
-   "lon": -87.674624,
-   "start": "2026-12-16T18:40:58Z",
-   "end": "2026-12-16T19:40:58Z",
-   "updated": "2026-12-16T12:41:30Z"
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.714236,
+   "lon": -86.67103999999999,
+   "start": "2026-12-16T19:33:07Z",
+   "end": "2026-12-16T20:33:07Z",
+   "updated": "2026-12-16T19:41:44.0038671Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 77.28",
+   "where": "US31 NB/SB @ MP 356.1",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.781512,
-   "lon": -86.930512,
-   "start": "2026-12-16T18:37:25Z",
-   "end": "2026-12-16T19:37:25Z",
-   "updated": "2026-12-16T12:41:10Z"
+   "county": "Morgan",
+   "city": "Decatur",
+   "lat": 34.578252,
+   "lon": -86.977024,
+   "start": "2026-12-16T19:49:10Z",
+   "end": "2026-12-16T20:49:10Z",
+   "updated": "2026-12-16T13:49:54Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US31 NB @ MP 344.18",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Hartselle",
+   "lat": 34.416295999999996,
+   "lon": -86.923208,
+   "start": "2026-12-16T19:19:58Z",
+   "end": "2026-12-16T20:19:58Z",
+   "updated": "2026-12-16T13:21:55Z"
   }
  ]
 }
