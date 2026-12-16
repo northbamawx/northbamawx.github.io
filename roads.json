@@ -1,75 +1,33 @@
 {
- "updated": "2026-12-16T01:05:49+00:00",
+ "updated": "2026-12-16T02:05:44+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "I-65 NB @ MP 317.01",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Cullman",
-   "lat": 34.300304,
-   "lon": -86.909232,
-   "start": "2026-12-16T00:45:52Z",
-   "end": "2026-12-16T01:45:52Z",
-   "updated": "2026-12-15T18:46:48Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL127 NB/SB",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.819592,
-   "lon": -86.97196799999999,
-   "start": "2026-12-15T23:52:36Z",
-   "end": "2026-12-16T01:15:00Z",
-   "updated": "2026-12-16T00:52:59.9891539Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "I-565 EB @ MP 7.68",
+   "where": "US72 EB/WB @ MP 90.19",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
    "city": "Madison",
-   "lat": 34.665715999999996,
-   "lon": -86.77606399999999,
-   "start": "2026-12-16T00:11:45Z",
-   "end": "2026-12-16T01:11:45Z",
-   "updated": "2026-12-15T18:13:02Z"
+   "lat": 34.755528,
+   "lon": -86.714376,
+   "start": "2026-12-16T00:55:07Z",
+   "end": "2026-12-16T02:15:00Z",
+   "updated": "2026-12-16T01:53:27.7897211Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 WB @ MP 88.39",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Madison",
-   "lat": 34.753023999999996,
-   "lon": -86.745584,
-   "start": "2026-12-16T00:53:27Z",
-   "end": "2026-12-16T01:53:27Z",
-   "updated": "2026-12-15T18:54:10Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL67 NB/SB @ MP 37.7",
+   "where": "AL20 EB/WB @ MP 66.07",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Morgan",
    "city": "Decatur",
-   "lat": 34.55452,
-   "lon": -86.95214399999999,
-   "start": "2026-12-16T00:30:10Z",
-   "end": "2026-12-16T01:30:10Z",
-   "updated": "2026-12-15T18:31:16Z"
+   "lat": 34.619524,
+   "lon": -87.026352,
+   "start": "2026-12-16T01:47:48Z",
+   "end": "2026-12-16T02:47:48Z",
+   "updated": "2026-12-15T19:48:41Z"
   }
  ]
 }
