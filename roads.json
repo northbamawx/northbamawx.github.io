@@ -1,19 +1,4 @@
 {
- "updated": "2026-12-16T07:06:11+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US431 NB/SB @ MP 291.1",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Marshall",
-   "city": "Albertville",
-   "lat": 34.300592,
-   "lon": -86.274136,
-   "start": "2026-12-16T06:32:24Z",
-   "end": "2026-12-16T07:32:24Z",
-   "updated": "2026-12-16T00:33:53Z"
-  }
- ]
+ "updated": "2026-12-16T08:05:53+00:00",
+ "events": []
 }
