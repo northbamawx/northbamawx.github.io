@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-16T15:05:59+00:00",
+ "updated": "2026-12-16T16:05:49+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US431 NB @ MP 326.43",
+   "where": "AL20 EB/WB @ MP 68.83",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.675052,
-   "lon": -86.491872,
-   "start": "2026-12-16T14:15:24Z",
-   "end": "2026-12-16T15:15:24Z",
-   "updated": "2026-12-16T14:23:05.9152348Z"
+   "county": "Morgan",
+   "city": "Decatur",
+   "lat": 34.612668,
+   "lon": -86.98113599999999,
+   "start": "2026-12-16T15:55:21Z",
+   "end": "2026-12-16T16:55:21Z",
+   "updated": "2026-12-16T09:56:12Z"
   }
  ]
 }
