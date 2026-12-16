@@ -1,47 +1,19 @@
 {
- "updated": "2026-12-16T17:05:50+00:00",
+ "updated": "2026-12-16T18:05:47+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL20 EB/WB @ MP 68.83",
+   "where": "US43 NB/SB @ MP 292.1",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Decatur",
-   "lat": 34.612668,
-   "lon": -86.98113599999999,
-   "start": "2026-12-16T15:55:21Z",
-   "end": "2026-12-16T17:30:00Z",
-   "updated": "2026-12-16T16:57:08.9356864Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL67 NB/SB @ MP 43.3",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Decatur",
-   "lat": 34.590772,
-   "lon": -87.029536,
-   "start": "2026-12-16T16:55:54Z",
-   "end": "2026-12-16T17:55:54Z",
-   "updated": "2026-12-16T10:59:25Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US31 NB/SB @ MP 346.49",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Hartselle",
-   "lat": 34.4443,
-   "lon": -86.943,
-   "start": "2026-12-16T16:56:46Z",
-   "end": "2026-12-16T17:56:46Z",
-   "updated": "2026-12-16T10:57:06Z"
+   "county": "Franklin",
+   "city": "Russellville",
+   "lat": 34.469424,
+   "lon": -87.750768,
+   "start": "2026-12-16T17:06:52Z",
+   "end": "2026-12-16T18:06:52Z",
+   "updated": "2026-12-16T11:22:56Z"
   }
  ]
 }
