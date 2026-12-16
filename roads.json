@@ -1,19 +1,33 @@
 {
- "updated": "2026-12-16T18:05:47+00:00",
+ "updated": "2026-12-16T19:05:45+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US43 NB/SB @ MP 292.1",
+   "where": "AL133 NB/SB @ MP 13.46",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Franklin",
-   "city": "Russellville",
-   "lat": 34.469424,
-   "lon": -87.750768,
-   "start": "2026-12-16T17:06:52Z",
-   "end": "2026-12-16T18:06:52Z",
-   "updated": "2026-12-16T11:22:56Z"
+   "county": "Lauderdale",
+   "city": "Florence",
+   "lat": 34.8418,
+   "lon": -87.674624,
+   "start": "2026-12-16T18:40:58Z",
+   "end": "2026-12-16T19:40:58Z",
+   "updated": "2026-12-16T12:41:30Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB/WB @ MP 77.28",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.781512,
+   "lon": -86.930512,
+   "start": "2026-12-16T18:37:25Z",
+   "end": "2026-12-16T19:37:25Z",
+   "updated": "2026-12-16T12:41:10Z"
   }
  ]
 }
