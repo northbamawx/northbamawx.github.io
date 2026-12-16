@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-16T02:05:44+00:00",
+ "updated": "2026-12-16T03:05:47+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 90.19",
+   "where": "I-565 WB @ MP 18.71",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
-   "city": "Madison",
-   "lat": 34.755528,
-   "lon": -86.714376,
-   "start": "2026-12-16T00:55:07Z",
-   "end": "2026-12-16T02:15:00Z",
-   "updated": "2026-12-16T01:53:27.7897211Z"
+   "city": "Huntsville",
+   "lat": 34.73012,
+   "lon": -86.601248,
+   "start": "2026-12-16T02:56:08Z",
+   "end": "2026-12-16T03:56:08Z",
+   "updated": "2026-12-15T20:57:55Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL20 EB/WB @ MP 66.07",
+   "where": "US72 WB @ MP 90.39",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Decatur",
-   "lat": 34.619524,
-   "lon": -87.026352,
-   "start": "2026-12-16T01:47:48Z",
-   "end": "2026-12-16T02:47:48Z",
-   "updated": "2026-12-15T19:48:41Z"
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.75436,
+   "lon": -86.710888,
+   "start": "2026-12-16T02:07:07Z",
+   "end": "2026-12-16T03:07:07Z",
+   "updated": "2026-12-16T02:20:50.3277545Z"
   }
  ]
 }
