@@ -1,33 +1,19 @@
 {
- "updated": "2026-12-16T14:05:53+00:00",
+ "updated": "2026-12-16T15:05:59+00:00",
  "events": [
   {
-   "type": "Incident",
+   "type": "Crash",
    "severity": "ModerateDelay",
-   "title": "Congestion",
-   "where": "I-565 EB @ MP 3.78",
-   "detail": "Congestion is building in the area. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Huntsville",
-   "lat": 34.64328,
-   "lon": -86.838616,
-   "start": "2026-12-16T13:54:02Z",
-   "end": "2026-12-16T14:54:02Z",
-   "updated": "2026-12-16T07:54:19Z"
-  },
-  {
-   "type": "Incident",
-   "severity": "ModerateDelay",
-   "title": "Congestion",
-   "where": "AL53 SB @ MP 326.49",
-   "detail": "Congestion building in the area. Please use caution when traveling through this area.",
+   "title": "Moderate Crash",
+   "where": "US431 NB @ MP 326.43",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
-   "city": "Monrovia",
-   "lat": 34.815163999999996,
-   "lon": -86.687568,
-   "start": "2026-12-16T13:56:06Z",
-   "end": "2026-12-16T14:56:06Z",
-   "updated": "2026-12-16T07:57:14Z"
+   "city": "Huntsville",
+   "lat": 34.675052,
+   "lon": -86.491872,
+   "start": "2026-12-16T14:15:24Z",
+   "end": "2026-12-16T15:15:24Z",
+   "updated": "2026-12-16T14:23:05.9152348Z"
   }
  ]
 }
