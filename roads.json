@@ -1,47 +1,19 @@
 {
- "updated": "2026-12-17T17:05:58+00:00",
+ "updated": "2026-12-17T18:05:52+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 90",
+   "where": "US72 EB/WB @ MP 76.38",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Madison",
-   "lat": 34.756432,
-   "lon": -86.71807199999999,
-   "start": "2026-12-17T17:01:37Z",
-   "end": "2026-12-17T18:01:37Z",
-   "updated": "2026-12-17T11:02:25Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US431 NB/SB @ MP 319.31",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Owens Cross Rds",
-   "lat": 34.579996,
-   "lon": -86.44980799999999,
-   "start": "2026-12-17T16:42:15Z",
-   "end": "2026-12-17T17:42:15Z",
-   "updated": "2026-12-17T10:42:49Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL67 NB/SB @ MP 43.3",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Decatur",
-   "lat": 34.590716,
-   "lon": -87.029664,
-   "start": "2026-12-17T16:51:00Z",
-   "end": "2026-12-17T17:51:00Z",
-   "updated": "2026-12-17T10:51:15Z"
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.784672,
+   "lon": -86.94528799999999,
+   "start": "2026-12-17T17:42:51Z",
+   "end": "2026-12-17T18:42:51Z",
+   "updated": "2026-12-17T11:43:09Z"
   }
  ]
 }
