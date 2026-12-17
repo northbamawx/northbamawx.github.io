@@ -1,19 +1,4 @@
 {
- "updated": "2026-12-17T03:25:24+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL67 NB/SB @ MP 41.59",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Decatur",
-   "lat": 34.569724,
-   "lon": -87.012928,
-   "start": "2026-12-17T02:45:01Z",
-   "end": "2026-12-17T03:45:01Z",
-   "updated": "2026-12-16T20:45:53Z"
-  }
- ]
+ "updated": "2026-12-17T10:19:36+00:00",
+ "events": []
 }
