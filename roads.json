@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-17T18:05:52+00:00",
+ "updated": "2026-12-17T19:05:50+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 76.38",
+   "where": "US31 NB/SB @ MP 357.91",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.784672,
-   "lon": -86.94528799999999,
-   "start": "2026-12-17T17:42:51Z",
-   "end": "2026-12-17T18:42:51Z",
-   "updated": "2026-12-17T11:43:09Z"
+   "county": "Morgan",
+   "city": "Decatur",
+   "lat": 34.602768,
+   "lon": -86.980064,
+   "start": "2026-12-17T18:17:35Z",
+   "end": "2026-12-17T19:17:35Z",
+   "updated": "2026-12-17T18:33:48.3678139Z"
   }
  ]
 }
