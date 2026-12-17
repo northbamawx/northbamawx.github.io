@@ -1,75 +1,33 @@
 {
- "updated": "2026-12-17T14:05:50+00:00",
+ "updated": "2026-12-17T15:05:52+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL207 NB/SB @ MP 1.8",
+   "where": "US231 NB/SB @ MP 309.25",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lauderdale",
-   "city": "Rogersville",
-   "lat": 34.84994,
-   "lon": -87.290696,
-   "start": "2026-12-17T13:44:56Z",
-   "end": "2026-12-17T14:44:56Z",
-   "updated": "2026-12-17T07:47:08Z"
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.587232,
+   "lon": -86.563536,
+   "start": "2026-12-17T14:46:08Z",
+   "end": "2026-12-17T15:46:08Z",
+   "updated": "2026-12-17T15:01:48.325851Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US431 NB/SB @ MP 331.92",
+   "where": "US231 SB @ MP 316.55",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
    "city": "Huntsville",
-   "lat": 34.71768,
-   "lon": -86.561224,
-   "start": "2026-12-17T13:47:50Z",
-   "end": "2026-12-17T14:47:50Z",
-   "updated": "2026-12-17T13:56:08.1525061Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US231/431 NB @ MP 334.55",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.731556,
-   "lon": -86.596504,
-   "start": "2026-12-17T13:17:54Z",
-   "end": "2026-12-17T14:17:54Z",
-   "updated": "2026-12-17T13:56:08.1523461Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US231/431 NB @ MP 334.6",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.732548,
-   "lon": -86.59681599999999,
-   "start": "2026-12-17T13:27:11Z",
-   "end": "2026-12-17T14:27:11Z",
-   "updated": "2026-12-17T13:56:08.1524159Z"
-  },
-  {
-   "type": "Incident",
-   "severity": "ModerateDelay",
-   "title": "Congestion",
-   "where": "I-565 EB @ MP 3.88",
-   "detail": "Congestion is building in the area. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Huntsville",
-   "lat": 34.643671999999995,
-   "lon": -86.83752799999999,
-   "start": "2026-12-17T13:11:31Z",
-   "end": "2026-12-17T14:11:31Z",
-   "updated": "2026-12-17T07:11:48Z"
+   "lat": 34.715232,
+   "lon": -86.591624,
+   "start": "2026-12-17T14:18:43Z",
+   "end": "2026-12-17T15:18:43Z",
+   "updated": "2026-12-17T08:20:13Z"
   }
  ]
 }
