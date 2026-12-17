@@ -1,34 +1,6 @@
 {
- "updated": "2026-12-17T21:05:48+00:00",
+ "updated": "2026-12-17T22:06:05+00:00",
  "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL91 NB/SB @ MP 35.86",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Holly Pond",
-   "lat": 34.148855999999995,
-   "lon": -86.62787999999999,
-   "start": "2026-12-17T20:43:51Z",
-   "end": "2026-12-17T21:43:51Z",
-   "updated": "2026-12-17T14:44:50Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 77.68",
-   "detail": "Crash with lane blockage. please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.78038,
-   "lon": -86.92443999999999,
-   "start": "2026-12-17T20:48:49Z",
-   "end": "2026-12-17T21:48:49Z",
-   "updated": "2026-12-17T14:49:49Z"
-  },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
@@ -40,8 +12,8 @@
    "lat": 34.617396,
    "lon": -86.567376,
    "start": "2026-12-17T20:53:23Z",
-   "end": "2026-12-17T21:53:23Z",
-   "updated": "2026-12-17T21:03:45.5562975Z"
+   "end": "2026-12-17T23:00:00Z",
+   "updated": "2026-12-17T21:58:40.1834176Z"
   },
   {
    "type": "Crash",
@@ -54,22 +26,64 @@
    "lat": 34.719656,
    "lon": -86.573824,
    "start": "2026-12-17T20:52:43Z",
-   "end": "2026-12-17T21:52:43Z",
-   "updated": "2026-12-17T14:54:13Z"
+   "end": "2026-12-17T22:30:00Z",
+   "updated": "2026-12-17T21:53:11.3052575Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL67 NB/SB @ MP 35.51",
+   "where": "US431 SB @ MP 304.01",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Marshall",
+   "city": "Guntersville",
+   "lat": 34.45294,
+   "lon": -86.27047999999999,
+   "start": "2026-12-17T21:49:00Z",
+   "end": "2026-12-17T22:49:00Z",
+   "updated": "2026-12-17T15:49:33Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US31 NB/SB @ MP 354.3",
+   "detail": "Crash with lane blockage. please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Decatur",
+   "lat": 34.5527,
+   "lon": -86.97376799999999,
+   "start": "2026-12-17T21:48:04Z",
+   "end": "2026-12-17T22:48:04Z",
+   "updated": "2026-12-17T15:48:51Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US31 SB @ MP 356.2",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Morgan",
-   "city": "Priceville",
-   "lat": 34.540332,
-   "lon": -86.91816,
-   "start": "2026-12-17T20:36:12Z",
-   "end": "2026-12-17T21:36:12Z",
-   "updated": "2026-12-17T14:36:47Z"
+   "city": "Decatur",
+   "lat": 34.57928,
+   "lon": -86.977752,
+   "start": "2026-12-17T21:35:22Z",
+   "end": "2026-12-17T22:35:22Z",
+   "updated": "2026-12-17T15:36:21Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US31 NB/SB @ MP 346.09",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Hartselle",
+   "lat": 34.439052,
+   "lon": -86.940776,
+   "start": "2026-12-17T22:00:32Z",
+   "end": "2026-12-17T23:00:32Z",
+   "updated": "2026-12-17T16:01:24Z"
   }
  ]
 }
