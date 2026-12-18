@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-18T12:05:53+00:00",
+ "updated": "2026-12-18T13:05:55+00:00",
  "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL69 NB @ MP 259.95",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Baileyton",
-   "lat": 34.266636,
-   "lon": -86.609776,
-   "start": "2026-12-18T11:23:50Z",
-   "end": "2026-12-18T12:23:50Z",
-   "updated": "2026-12-18T05:25:10Z"
-  },
   {
    "type": "Crash",
    "severity": "MajorDelay",
@@ -26,8 +12,36 @@
    "lat": 34.855072,
    "lon": -87.691824,
    "start": "2026-12-18T04:08:44Z",
-   "end": "2026-12-18T12:15:00Z",
-   "updated": "2026-12-18T11:46:52.9095635Z"
+   "end": "2026-12-18T13:30:00Z",
+   "updated": "2026-12-18T12:15:00.5358549Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL157 NB/SB @ MP 37.32",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Lawrence",
+   "city": "Moulton",
+   "lat": 34.483984,
+   "lon": -87.274208,
+   "start": "2026-12-18T12:40:47Z",
+   "end": "2026-12-18T13:40:47Z",
+   "updated": "2026-12-18T12:47:54.3288645Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US431 NB/SB @ MP 291.4",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Marshall",
+   "city": "Albertville",
+   "lat": 34.301356,
+   "lon": -86.276608,
+   "start": "2026-12-18T12:14:24Z",
+   "end": "2026-12-18T13:14:24Z",
+   "updated": "2026-12-18T12:31:36.8055905Z"
   }
  ]
 }
