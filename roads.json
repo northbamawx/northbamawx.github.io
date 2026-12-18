@@ -1,75 +1,19 @@
 {
- "updated": "2026-12-18T00:22:08+00:00",
+ "updated": "2026-12-18T01:05:49+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 122.57",
+   "where": "US31 NB/SB @ MP 320.54",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Jackson",
-   "city": "Woodville",
-   "lat": 34.609215999999996,
-   "lon": -86.270712,
-   "start": "2026-12-17T23:38:40Z",
-   "end": "2026-12-18T00:38:40Z",
-   "updated": "2026-12-17T17:39:48Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL133 NB/SB @ MP 11.88",
-   "detail": "Crash with lane blockage. please use caution when traveling through this area.",
-   "county": "Lauderdale",
-   "city": "Florence",
-   "lat": 34.843896,
-   "lon": -87.646496,
-   "start": "2026-12-17T22:56:14Z",
-   "end": "2026-12-18T00:45:00Z",
-   "updated": "2026-12-17T23:59:54.4853193Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 53.33",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lauderdale",
-   "city": "Elgin",
-   "lat": 34.83452,
-   "lon": -87.33824,
-   "start": "2026-12-17T23:31:18Z",
-   "end": "2026-12-18T00:31:18Z",
-   "updated": "2026-12-17T17:32:38Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL36 EB/WB @ MP 37.75",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Valhermoso Spngs",
-   "lat": 34.496055999999996,
-   "lon": -86.68847199999999,
-   "start": "2026-12-17T23:58:22Z",
-   "end": "2026-12-18T00:58:22Z",
-   "updated": "2026-12-17T17:59:16Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL67 NB/SB @ MP 38.1",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Decatur",
-   "lat": 34.5573,
-   "lon": -86.958648,
-   "start": "2026-12-17T23:30:34Z",
-   "end": "2026-12-18T00:30:34Z",
-   "updated": "2026-12-17T17:31:47Z"
+   "county": "Cullman",
+   "city": "Hanceville",
+   "lat": 34.096455999999996,
+   "lon": -86.80188,
+   "start": "2026-12-18T00:52:29Z",
+   "end": "2026-12-18T01:52:29Z",
+   "updated": "2026-12-17T18:53:40Z"
   }
  ]
 }
