@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:50:51+00:00",
+ "updated": "2026-12-18T17:06:10+00:00",
  "events": [
   {
    "type": "Crash",
@@ -18,16 +18,16 @@
   {
    "type": "Crash",
    "severity": "ModerateDelay",
-   "title": "Overturned Vehicle",
-   "where": "AL20 EB/WB @ MP 52.81",
+   "title": "Moderate Crash",
+   "where": "AL67 NB/SB @ MP 39",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lawrence",
-   "city": "North Courtland",
-   "lat": 34.652736,
-   "lon": -87.25004,
-   "start": "2026-12-18T15:00:39Z",
-   "end": "2026-12-18T17:00:00Z",
-   "updated": "2026-12-18T16:27:02.7292982Z"
+   "county": "Morgan",
+   "city": "Decatur",
+   "lat": 34.562124,
+   "lon": -86.974336,
+   "start": "2026-12-18T17:03:25Z",
+   "end": "2026-12-18T18:03:25Z",
+   "updated": "2026-12-18T11:03:47Z"
   }
  ]
 }
