@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-18T02:05:58+00:00",
+ "updated": "2026-12-18T03:05:50+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 165.21",
+   "where": "US72 EB/WB @ MP 75.48",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Jackson",
-   "city": "Bridgeport",
-   "lat": 34.966308,
-   "lon": -85.742992,
-   "start": "2026-12-18T01:09:01Z",
-   "end": "2026-12-18T02:09:01Z",
-   "updated": "2026-12-17T19:12:58Z"
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.787776,
+   "lon": -86.96169599999999,
+   "start": "2026-12-18T02:57:45Z",
+   "end": "2026-12-18T03:57:45Z",
+   "updated": "2026-12-17T20:58:39Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 WB @ MP 86.69",
+   "where": "AL205 NB/SB @ MP 10.8",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Madison",
-   "lat": 34.747748,
-   "lon": -86.774624,
-   "start": "2026-12-18T01:24:15Z",
-   "end": "2026-12-18T02:24:15Z",
-   "updated": "2026-12-18T01:33:48.1831386Z"
+   "county": "Marshall",
+   "city": "Albertville",
+   "lat": 34.275676,
+   "lon": -86.23948,
+   "start": "2026-12-18T02:09:19Z",
+   "end": "2026-12-18T03:09:19Z",
+   "updated": "2026-12-17T20:10:33Z"
   }
  ]
 }
