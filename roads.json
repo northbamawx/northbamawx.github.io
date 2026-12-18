@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-18T20:05:54+00:00",
+ "updated": "2026-12-18T21:05:54+00:00",
  "events": [
-  {
-   "type": "Crash",
-   "severity": "MinorDelay",
-   "title": "Minor Crash",
-   "where": "AL133 NB @ MP 10.48",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lauderdale",
-   "city": "Florence",
-   "lat": 34.832384,
-   "lon": -87.628776,
-   "start": "2026-12-18T19:09:54Z",
-   "end": "2026-12-18T20:09:54Z",
-   "updated": "2026-12-18T13:10:46Z"
-  },
   {
    "type": "Crash",
    "severity": "MajorDelay",
@@ -26,8 +12,22 @@
    "lat": 34.855072,
    "lon": -87.691824,
    "start": "2026-12-18T04:08:44Z",
-   "end": "2026-12-18T21:00:00Z",
-   "updated": "2026-12-18T17:48:54.7444502Z"
+   "end": "2026-12-18T23:00:00Z",
+   "updated": "2026-12-18T20:54:01.2131527Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US231/431 SB @ MP 335.71",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.747996,
+   "lon": -86.59996,
+   "start": "2026-12-18T20:18:19Z",
+   "end": "2026-12-18T21:18:19Z",
+   "updated": "2026-12-18T14:19:17Z"
   },
   {
    "type": "Crash",
@@ -40,22 +40,8 @@
    "lat": 34.63052,
    "lon": -86.566824,
    "start": "2026-12-18T19:34:38Z",
-   "end": "2026-12-18T20:34:38Z",
-   "updated": "2026-12-18T13:35:12Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 86.29",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Madison",
-   "lat": 34.747712,
-   "lon": -86.78139999999999,
-   "start": "2026-12-18T19:01:42Z",
-   "end": "2026-12-18T21:00:00Z",
-   "updated": "2026-12-18T19:59:38.6772833Z"
+   "end": "2026-12-18T21:15:00Z",
+   "updated": "2026-12-18T20:32:04.8859017Z"
   }
  ]
 }
