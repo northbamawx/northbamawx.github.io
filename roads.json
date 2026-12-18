@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:20:51+00:00",
+ "updated": "2026-12-18T17:47:56+00:00",
  "events": [
   {
    "type": "Crash",
@@ -14,6 +14,34 @@
    "start": "2026-12-18T04:08:44Z",
    "end": "2026-12-18T18:00:00Z",
    "updated": "2026-12-18T14:26:46.2740913Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US231/431 NB @ MP 333.82",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.721272,
+   "lon": -86.593464,
+   "start": "2026-12-18T17:37:56Z",
+   "end": "2026-12-18T18:37:56Z",
+   "updated": "2026-12-18T11:42:04Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL53 SB @ MP 321.08",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.749784,
+   "lon": -86.634568,
+   "start": "2026-12-18T17:33:22Z",
+   "end": "2026-12-18T18:33:22Z",
+   "updated": "2026-12-18T11:33:50Z"
   },
   {
    "type": "Crash",
