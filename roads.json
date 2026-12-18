@@ -1,33 +1,4 @@
 {
- "updated": "2026-12-18T03:05:50+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 75.48",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.787776,
-   "lon": -86.96169599999999,
-   "start": "2026-12-18T02:57:45Z",
-   "end": "2026-12-18T03:57:45Z",
-   "updated": "2026-12-17T20:58:39Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL205 NB/SB @ MP 10.8",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Marshall",
-   "city": "Albertville",
-   "lat": 34.275676,
-   "lon": -86.23948,
-   "start": "2026-12-18T02:09:19Z",
-   "end": "2026-12-18T03:09:19Z",
-   "updated": "2026-12-17T20:10:33Z"
-  }
- ]
+ "updated": "2026-12-18T04:05:52+00:00",
+ "events": []
 }
