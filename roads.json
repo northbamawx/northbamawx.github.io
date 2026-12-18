@@ -1,19 +1,33 @@
 {
- "updated": "2026-12-18T01:05:49+00:00",
+ "updated": "2026-12-18T02:05:58+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US31 NB/SB @ MP 320.54",
+   "where": "US72 EB/WB @ MP 165.21",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Hanceville",
-   "lat": 34.096455999999996,
-   "lon": -86.80188,
-   "start": "2026-12-18T00:52:29Z",
-   "end": "2026-12-18T01:52:29Z",
-   "updated": "2026-12-17T18:53:40Z"
+   "county": "Jackson",
+   "city": "Bridgeport",
+   "lat": 34.966308,
+   "lon": -85.742992,
+   "start": "2026-12-18T01:09:01Z",
+   "end": "2026-12-18T02:09:01Z",
+   "updated": "2026-12-17T19:12:58Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 WB @ MP 86.69",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Madison",
+   "lat": 34.747748,
+   "lon": -86.774624,
+   "start": "2026-12-18T01:24:15Z",
+   "end": "2026-12-18T02:24:15Z",
+   "updated": "2026-12-18T01:33:48.1831386Z"
   }
  ]
 }
