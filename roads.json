@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-18T11:05:53+00:00",
+ "updated": "2026-12-18T11:50:54+00:00",
  "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL69 NB @ MP 259.95",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Cullman",
+   "city": "Baileyton",
+   "lat": 34.266636,
+   "lon": -86.609776,
+   "start": "2026-12-18T11:23:50Z",
+   "end": "2026-12-18T12:23:50Z",
+   "updated": "2026-12-18T05:25:10Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Overturned Vehicle",
+   "where": "I-65 NB @ MP 310.29",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Cullman",
+   "city": "Cullman",
+   "lat": 34.211808,
+   "lon": -86.878976,
+   "start": "2026-12-18T11:07:24Z",
+   "end": "2026-12-18T12:07:24Z",
+   "updated": "2026-12-18T05:09:50Z"
+  },
   {
    "type": "Crash",
    "severity": "MajorDelay",
@@ -12,8 +40,8 @@
    "lat": 34.855072,
    "lon": -87.691824,
    "start": "2026-12-18T04:08:44Z",
-   "end": "2026-12-18T12:00:00Z",
-   "updated": "2026-12-18T10:56:10.2264852Z"
+   "end": "2026-12-18T12:15:00Z",
+   "updated": "2026-12-18T11:46:52.9095635Z"
   }
  ]
 }
