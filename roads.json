@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:05:55+00:00",
+ "updated": "2026-12-18T16:50:51+00:00",
  "events": [
   {
    "type": "Crash",
@@ -26,36 +26,8 @@
    "lat": 34.652736,
    "lon": -87.25004,
    "start": "2026-12-18T15:00:39Z",
-   "end": "2026-12-18T16:30:00Z",
-   "updated": "2026-12-18T15:59:51.2978446Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US431 NB/SB @ MP 281.7",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Marshall",
-   "city": "Boaz",
-   "lat": 34.216468,
-   "lon": -86.15736,
-   "start": "2026-12-18T15:27:35Z",
-   "end": "2026-12-18T16:27:35Z",
-   "updated": "2026-12-18T09:28:05Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL20 EB/WB @ MP 65.78",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Decatur",
-   "lat": 34.619648,
-   "lon": -87.0302,
-   "start": "2026-12-18T15:40:36Z",
-   "end": "2026-12-18T16:40:36Z",
-   "updated": "2026-12-18T09:40:53Z"
+   "end": "2026-12-18T17:00:00Z",
+   "updated": "2026-12-18T16:27:02.7292982Z"
   }
  ]
 }
