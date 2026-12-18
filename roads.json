@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-18T19:05:52+00:00",
+ "updated": "2026-12-18T20:05:54+00:00",
  "events": [
+  {
+   "type": "Crash",
+   "severity": "MinorDelay",
+   "title": "Minor Crash",
+   "where": "AL133 NB @ MP 10.48",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Lauderdale",
+   "city": "Florence",
+   "lat": 34.832384,
+   "lon": -87.628776,
+   "start": "2026-12-18T19:09:54Z",
+   "end": "2026-12-18T20:09:54Z",
+   "updated": "2026-12-18T13:10:46Z"
+  },
   {
    "type": "Crash",
    "severity": "MajorDelay",
@@ -19,43 +33,15 @@
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231 NB @ MP 316.75",
+   "where": "US231 SB @ MP 310.46",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
    "city": "Huntsville",
-   "lat": 34.719212,
-   "lon": -86.592192,
-   "start": "2026-12-18T18:09:06Z",
-   "end": "2026-12-18T19:09:06Z",
-   "updated": "2026-12-18T12:09:59Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US231/431 NB @ MP 333.82",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.721272,
-   "lon": -86.593464,
-   "start": "2026-12-18T17:37:56Z",
-   "end": "2026-12-18T19:30:00Z",
-   "updated": "2026-12-18T18:59:39.4069764Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "I-565 WB @ MP 18.61",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.7286,
-   "lon": -86.602408,
-   "start": "2026-12-18T18:27:50Z",
-   "end": "2026-12-18T19:27:50Z",
-   "updated": "2026-12-18T18:59:39.4071366Z"
+   "lat": 34.63052,
+   "lon": -86.566824,
+   "start": "2026-12-18T19:34:38Z",
+   "end": "2026-12-18T20:34:38Z",
+   "updated": "2026-12-18T13:35:12Z"
   },
   {
    "type": "Crash",
@@ -68,8 +54,8 @@
    "lat": 34.747712,
    "lon": -86.78139999999999,
    "start": "2026-12-18T19:01:42Z",
-   "end": "2026-12-18T20:01:42Z",
-   "updated": "2026-12-18T13:02:01Z"
+   "end": "2026-12-18T21:00:00Z",
+   "updated": "2026-12-18T19:59:38.6772833Z"
   }
  ]
 }
