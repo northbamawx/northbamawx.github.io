@@ -1,47 +1,19 @@
 {
- "updated": "2026-12-18T05:05:54+00:00",
+ "updated": "2026-12-18T05:45:16+00:00",
  "events": [
   {
    "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
+   "severity": "MajorDelay",
+   "title": "Major Crash",
    "where": "AL157 NB/SB @ MP 77.67",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "detail": "Crash with lane closure. Please seek alternate route.",
    "county": "Lauderdale",
    "city": "Florence",
    "lat": 34.855072,
    "lon": -87.691824,
    "start": "2026-12-18T04:08:44Z",
-   "end": "2026-12-18T05:08:44Z",
-   "updated": "2026-12-17T22:11:18Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL20 EB/WB @ MP 14.39",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lauderdale",
-   "city": "Florence",
-   "lat": 34.857887999999996,
-   "lon": -87.760728,
-   "start": "2026-12-18T04:41:49Z",
-   "end": "2026-12-18T05:41:49Z",
-   "updated": "2026-12-17T22:44:23Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 74.19",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.79038,
-   "lon": -86.98352,
-   "start": "2026-12-18T04:00:45Z",
-   "end": "2026-12-18T05:15:00Z",
-   "updated": "2026-12-18T05:02:31.2785286Z"
+   "end": "2026-12-18T06:15:00Z",
+   "updated": "2026-12-18T05:29:57.8384484Z"
   }
  ]
 }
