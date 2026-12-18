@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:05:54+00:00",
+ "updated": "2026-12-18T21:38:57+00:00",
  "events": [
   {
    "type": "Crash",
@@ -19,29 +19,43 @@
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231/431 SB @ MP 335.71",
+   "where": "AL157 NB/SB @ MP 76.88",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.747996,
-   "lon": -86.59996,
-   "start": "2026-12-18T20:18:19Z",
-   "end": "2026-12-18T21:18:19Z",
-   "updated": "2026-12-18T14:19:17Z"
+   "county": "Lauderdale",
+   "city": "Florence",
+   "lat": 34.844187999999995,
+   "lon": -87.68896,
+   "start": "2026-12-18T21:10:22Z",
+   "end": "2026-12-18T22:10:22Z",
+   "updated": "2026-12-18T15:12:02Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231 SB @ MP 310.46",
+   "where": "AL33 NB/SB @ MP 26.65",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.63052,
-   "lon": -86.566824,
-   "start": "2026-12-18T19:34:38Z",
-   "end": "2026-12-18T21:15:00Z",
-   "updated": "2026-12-18T20:32:04.8859017Z"
+   "county": "Lawrence",
+   "city": "Moulton",
+   "lat": 34.491768,
+   "lon": -87.2922,
+   "start": "2026-12-18T21:13:54Z",
+   "end": "2026-12-18T22:13:54Z",
+   "updated": "2026-12-18T15:15:16Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB/WB @ MP 74.68",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.79014,
+   "lon": -86.97464,
+   "start": "2026-12-18T21:09:38Z",
+   "end": "2026-12-18T22:09:38Z",
+   "updated": "2026-12-18T15:10:43Z"
   }
  ]
 }
