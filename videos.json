@@ -1,6 +1,12 @@
 {
- "updated": 1797629937,
+ "updated": 1797635152,
  "items": [
+  {
+   "id": "ujSl3EX7Pcw",
+   "title": "Gameday Forecast: Iowa at Tennessee",
+   "short": true,
+   "published": 1797631578
+  },
   {
    "id": "u3izb0mUPxo",
    "title": "Huntsville Weather Forecast: Sunny & 50° Friday",
@@ -42,12 +48,6 @@
    "title": "Special Weather Statement - Madison, Morgan, Marshall and 1 more counties - December 14, 20",
    "short": true,
    "published": 1797291014
-  },
-  {
-   "id": "Q3M2G_irsl8",
-   "title": "Special Weather Statement - Madison, Morgan, Marshall and 1 more counties - December 14, 2026",
-   "short": false,
-   "published": 1797290963
   }
  ]
 }
