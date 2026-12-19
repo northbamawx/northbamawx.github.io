@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:05:55+00:00",
+ "updated": "2026-12-19T22:05:55+00:00",
  "events": [
   {
    "type": "Crash",
@@ -12,8 +12,22 @@
    "lat": 34.747644,
    "lon": -86.78175999999999,
    "start": "2026-12-19T19:33:44Z",
-   "end": "2026-12-19T21:45:00Z",
-   "updated": "2026-12-19T20:32:57.0958555Z"
+   "end": "2026-12-19T22:15:00Z",
+   "updated": "2026-12-19T21:53:54.3926764Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB/WB @ MP 87.79",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Madison",
+   "lat": 34.751008,
+   "lon": -86.75668,
+   "start": "2026-12-19T21:07:32Z",
+   "end": "2026-12-19T22:07:32Z",
+   "updated": "2026-12-19T15:09:02Z"
   }
  ]
 }
