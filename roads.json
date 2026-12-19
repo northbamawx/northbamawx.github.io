@@ -1,19 +1,4 @@
 {
- "updated": "2026-12-19T17:29:56+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL157 NB @ MP 76.6",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lauderdale",
-   "city": "Florence",
-   "lat": 34.83934,
-   "lon": -87.68768,
-   "start": "2026-12-19T16:16:33Z",
-   "end": "2026-12-19T17:45:00Z",
-   "updated": "2026-12-19T17:17:12.2260166Z"
-  }
- ]
+ "updated": "2026-12-19T18:05:56+00:00",
+ "events": []
 }
