@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-19T17:06:10+00:00",
+ "updated": "2026-12-19T17:29:56+00:00",
  "events": [
-  {
-   "type": "Crash",
-   "severity": "MinorDelay",
-   "title": "Minor Crash",
-   "where": "I-65 SB @ MP 301.44",
-   "detail": "",
-   "county": "Cullman",
-   "city": "Cullman",
-   "lat": 34.084372,
-   "lon": -86.86640799999999,
-   "start": "2026-12-19T16:53:18Z",
-   "end": "2026-12-19T17:27:06Z",
-   "updated": "2026-12-19T11:00:06Z"
-  },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
@@ -26,8 +12,8 @@
    "lat": 34.83934,
    "lon": -87.68768,
    "start": "2026-12-19T16:16:33Z",
-   "end": "2026-12-19T17:16:33Z",
-   "updated": "2026-12-19T10:43:37Z"
+   "end": "2026-12-19T17:45:00Z",
+   "updated": "2026-12-19T17:17:12.2260166Z"
   }
  ]
 }
