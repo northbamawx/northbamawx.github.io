@@ -1,34 +1,6 @@
 {
- "updated": "2026-12-19T00:05:53+00:00",
+ "updated": "2026-12-19T01:01:35+00:00",
  "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL69 NB/SB @ MP 242.27",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Cullman",
-   "lat": 34.15164,
-   "lon": -86.842872,
-   "start": "2026-12-18T22:58:28Z",
-   "end": "2026-12-19T00:45:00Z",
-   "updated": "2026-12-19T00:00:11.1365111Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US31 NB/SB @ MP 326.46",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Cullman",
-   "lat": 34.172799999999995,
-   "lon": -86.84239199999999,
-   "start": "2026-12-18T23:41:25Z",
-   "end": "2026-12-19T00:41:25Z",
-   "updated": "2026-12-18T17:42:48Z"
-  },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
@@ -40,36 +12,22 @@
    "lat": 34.377524,
    "lon": -85.99104,
    "start": "2026-12-18T23:37:19Z",
-   "end": "2026-12-19T00:37:19Z",
-   "updated": "2026-12-18T17:39:06Z"
+   "end": "2026-12-19T01:30:00Z",
+   "updated": "2026-12-19T00:32:58.707947Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL24 EB/WB @ MP 25.81",
+   "where": "AL20 EB/WB @ MP 57.99",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Franklin",
-   "city": "Russellville",
-   "lat": 34.493184,
-   "lon": -87.73863999999999,
-   "start": "2026-12-18T23:47:33Z",
-   "end": "2026-12-19T00:47:33Z",
-   "updated": "2026-12-18T17:48:25Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 74.88",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.790132,
-   "lon": -86.97171999999999,
-   "start": "2026-12-18T23:15:32Z",
-   "end": "2026-12-19T00:15:32Z",
-   "updated": "2026-12-18T17:16:21Z"
+   "county": "Lawrence",
+   "city": "North Courltland",
+   "lat": 34.647968,
+   "lon": -87.160704,
+   "start": "2026-12-19T00:13:24Z",
+   "end": "2026-12-19T01:13:24Z",
+   "updated": "2026-12-18T18:14:24Z"
   }
  ]
 }
