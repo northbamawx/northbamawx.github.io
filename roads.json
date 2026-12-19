@@ -1,4 +1,19 @@
 {
- "updated": "2026-12-19T18:05:56+00:00",
- "events": []
+ "updated": "2026-12-19T19:05:53+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US231/431 SB @ MP 339",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.792372,
+   "lon": -86.577472,
+   "start": "2026-12-19T18:53:53Z",
+   "end": "2026-12-19T19:53:53Z",
+   "updated": "2026-12-19T12:55:30Z"
+  }
+ ]
 }
