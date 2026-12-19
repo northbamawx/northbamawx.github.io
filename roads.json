@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-19T15:06:13+00:00",
+ "updated": "2026-12-19T16:06:06+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL53 NB/SB @ MP 317.76",
+   "where": "US31 EB/WB",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.720175999999995,
-   "lon": -86.609008,
-   "start": "2026-12-19T14:13:46Z",
-   "end": "2026-12-19T15:13:46Z",
-   "updated": "2026-12-19T08:14:31Z"
+   "county": "Limestone",
+   "city": "Tanner",
+   "lat": 34.731263999999996,
+   "lon": -86.957088,
+   "start": "2026-12-19T15:12:07Z",
+   "end": "2026-12-19T16:12:07Z",
+   "updated": "2026-12-19T09:21:02Z"
   }
  ]
 }
