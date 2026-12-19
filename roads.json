@@ -1,33 +1,47 @@
 {
- "updated": "2026-12-19T01:06:03+00:00",
+ "updated": "2026-12-19T02:06:08+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL75 NB/SB @ MP 73.29",
+   "where": "AL133 NB/SB @ MP 10.78",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "DeKalb",
-   "city": "Rainsville",
-   "lat": 34.377524,
-   "lon": -85.99104,
-   "start": "2026-12-18T23:37:19Z",
-   "end": "2026-12-19T01:30:00Z",
-   "updated": "2026-12-19T00:32:58.707947Z"
+   "county": "Lauderdale",
+   "city": "Florence",
+   "lat": 34.836107999999996,
+   "lon": -87.63087999999999,
+   "start": "2026-12-19T01:18:00Z",
+   "end": "2026-12-19T02:18:00Z",
+   "updated": "2026-12-18T19:18:34Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL20 EB/WB @ MP 57.99",
+   "where": "US72 EB/WB @ MP 64.78",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lawrence",
-   "city": "North Courltland",
-   "lat": 34.647968,
-   "lon": -87.160704,
-   "start": "2026-12-19T00:13:24Z",
-   "end": "2026-12-19T01:13:24Z",
-   "updated": "2026-12-18T18:14:24Z"
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.800388,
+   "lon": -87.14711199999999,
+   "start": "2026-12-19T01:15:49Z",
+   "end": "2026-12-19T02:15:49Z",
+   "updated": "2026-12-18T19:18:08Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL251 NB/SB @ MP 3.61",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.829544,
+   "lon": -86.894368,
+   "start": "2026-12-19T01:30:45Z",
+   "end": "2026-12-19T02:30:45Z",
+   "updated": "2026-12-18T19:31:48Z"
   }
  ]
 }
