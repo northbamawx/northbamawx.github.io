@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-19T04:05:55+00:00",
+ "updated": "2026-12-19T05:05:54+00:00",
  "events": [
   {
    "type": "Crash",
-   "severity": "MinorDelay",
-   "title": "Minor Crash",
-   "where": "AL157 SB @ MP 16.46",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB @ MP 164.91",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "West Point",
-   "lat": 34.30216,
-   "lon": -86.99704,
-   "start": "2026-12-19T03:30:08Z",
-   "end": "2026-12-19T04:30:08Z",
-   "updated": "2026-12-18T21:31:02Z"
+   "county": "Jackson",
+   "city": "Bridgeport",
+   "lat": 34.962828,
+   "lon": -85.744288,
+   "start": "2026-12-19T04:35:25Z",
+   "end": "2026-12-19T05:35:25Z",
+   "updated": "2026-12-18T22:36:34Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL157 NB/SB @ MP 77.27",
-   "detail": "Crash with lane blockage. please use caution when traveling through this area.",
-   "county": "Lauderdale",
-   "city": "Florence",
-   "lat": 34.849171999999996,
-   "lon": -87.690272,
-   "start": "2026-12-19T03:53:36Z",
-   "end": "2026-12-19T04:53:36Z",
-   "updated": "2026-12-18T21:54:43Z"
+   "where": "US231 SB @ MP 314.76",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.691648,
+   "lon": -86.581352,
+   "start": "2026-12-19T04:16:56Z",
+   "end": "2026-12-19T05:16:56Z",
+   "updated": "2026-12-19T04:39:10.8784704Z"
   }
  ]
 }
