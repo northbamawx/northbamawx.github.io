@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-19T03:05:53+00:00",
+ "updated": "2026-12-19T04:05:55+00:00",
  "events": [
   {
    "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL243 NB/SB @ MP 12.81",
+   "severity": "MinorDelay",
+   "title": "Minor Crash",
+   "where": "AL157 SB @ MP 16.46",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Franklin",
-   "city": "Russellville",
-   "lat": 34.402952,
-   "lon": -87.665176,
-   "start": "2026-12-19T02:12:04Z",
-   "end": "2026-12-19T03:12:04Z",
-   "updated": "2026-12-18T20:12:57Z"
+   "county": "Cullman",
+   "city": "West Point",
+   "lat": 34.30216,
+   "lon": -86.99704,
+   "start": "2026-12-19T03:30:08Z",
+   "end": "2026-12-19T04:30:08Z",
+   "updated": "2026-12-18T21:31:02Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 77.28",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.781504,
-   "lon": -86.93056,
-   "start": "2026-12-19T02:13:30Z",
-   "end": "2026-12-19T03:13:30Z",
-   "updated": "2026-12-18T20:14:40Z"
+   "where": "AL157 NB/SB @ MP 77.27",
+   "detail": "Crash with lane blockage. please use caution when traveling through this area.",
+   "county": "Lauderdale",
+   "city": "Florence",
+   "lat": 34.849171999999996,
+   "lon": -87.690272,
+   "start": "2026-12-19T03:53:36Z",
+   "end": "2026-12-19T04:53:36Z",
+   "updated": "2026-12-18T21:54:43Z"
   }
  ]
 }
