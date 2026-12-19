@@ -1,33 +1,19 @@
 {
- "updated": "2026-12-19T05:05:54+00:00",
+ "updated": "2026-12-19T06:06:02+00:00",
  "events": [
   {
-   "type": "Crash",
+   "type": "Incident",
    "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 EB @ MP 164.91",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Jackson",
-   "city": "Bridgeport",
-   "lat": 34.962828,
-   "lon": -85.744288,
-   "start": "2026-12-19T04:35:25Z",
-   "end": "2026-12-19T05:35:25Z",
-   "updated": "2026-12-18T22:36:34Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US231 SB @ MP 314.76",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.691648,
-   "lon": -86.581352,
-   "start": "2026-12-19T04:16:56Z",
-   "end": "2026-12-19T05:16:56Z",
-   "updated": "2026-12-19T04:39:10.8784704Z"
+   "title": "Debris",
+   "where": "US72 EB/WB @ MP 41.47",
+   "detail": "Debris in roadway. Please use caution when traveling through this area.",
+   "county": "Lauderdale",
+   "city": "Killen",
+   "lat": 34.857552,
+   "lon": -87.542008,
+   "start": "2026-12-19T05:21:56Z",
+   "end": "2026-12-19T06:21:56Z",
+   "updated": "2026-12-18T23:23:10Z"
   }
  ]
 }
