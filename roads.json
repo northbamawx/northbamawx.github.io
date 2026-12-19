@@ -1,19 +1,33 @@
 {
- "updated": "2026-12-19T06:06:02+00:00",
+ "updated": "2026-12-19T06:45:21+00:00",
  "events": [
   {
-   "type": "Incident",
+   "type": "Crash",
    "severity": "ModerateDelay",
-   "title": "Debris",
-   "where": "US72 EB/WB @ MP 41.47",
-   "detail": "Debris in roadway. Please use caution when traveling through this area.",
-   "county": "Lauderdale",
-   "city": "Killen",
-   "lat": 34.857552,
-   "lon": -87.542008,
-   "start": "2026-12-19T05:21:56Z",
-   "end": "2026-12-19T06:21:56Z",
-   "updated": "2026-12-18T23:23:10Z"
+   "title": "Moderate Crash",
+   "where": "AL36 EB @ MP 25.04",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Hartselle",
+   "lat": 34.448356,
+   "lon": -86.87533599999999,
+   "start": "2026-12-19T06:10:32Z",
+   "end": "2026-12-19T07:10:32Z",
+   "updated": "2026-12-19T00:11:13Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US31 NB/SB @ MP 357.31",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Decatur",
+   "lat": 34.59444,
+   "lon": -86.98026399999999,
+   "start": "2026-12-19T06:21:21Z",
+   "end": "2026-12-19T07:21:21Z",
+   "updated": "2026-12-19T00:22:30Z"
   }
  ]
 }
