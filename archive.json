@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:06:06+00:00",
+ "updated": "2026-12-20T04:05:55+00:00",
  "days": [
   {
    "date": "2026-12-14",
@@ -955,16 +955,6 @@
     "Marshall",
     "Moore TN",
     "Morgan"
-   ],
-   "tornadoes": []
-  },
-  {
-   "date": "2025-12-18",
-   "tor": 0,
-   "svr": 1,
-   "ffw": 0,
-   "counties": [
-    "DeKalb"
    ],
    "tornadoes": []
   }

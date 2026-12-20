@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-20T03:06:06+00:00",
+ "updated": "2026-12-20T04:05:55+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "I-65 NB @ MP 344",
+   "where": "US31 NB/SB @ MP 342.28",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Decatur",
-   "lat": 34.682528,
-   "lon": -86.92343199999999,
-   "start": "2026-12-20T02:11:50Z",
-   "end": "2026-12-20T03:11:50Z",
-   "updated": "2026-12-19T20:12:40Z"
+   "county": "Morgan",
+   "city": "Falkville",
+   "lat": 34.390124,
+   "lon": -86.911872,
+   "start": "2026-12-20T03:48:07Z",
+   "end": "2026-12-20T04:48:07Z",
+   "updated": "2026-12-19T21:49:10Z"
   }
  ]
 }
