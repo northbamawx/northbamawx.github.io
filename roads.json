@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-20T16:05:53+00:00",
+ "updated": "2026-12-20T17:05:55+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL133 NB/SB @ MP 7.5",
+   "where": "US72 EB/WB @ MP 112.87",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lauderdale",
-   "city": "Florence",
-   "lat": 34.802028,
-   "lon": -87.651552,
-   "start": "2026-12-20T15:09:47Z",
-   "end": "2026-12-20T16:09:47Z",
-   "updated": "2026-12-20T09:10:38Z"
+   "county": "Madison",
+   "city": "Gurley",
+   "lat": 34.698443999999995,
+   "lon": -86.381112,
+   "start": "2026-12-20T16:22:22Z",
+   "end": "2026-12-20T17:22:22Z",
+   "updated": "2026-12-20T17:01:50.6679319Z"
   }
  ]
 }
