@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-20T21:05:57+00:00",
+ "updated": "2026-12-20T22:05:56+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 92.08",
+   "where": "I-565 EB/WB @ MP 3.38",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
+   "county": "Limestone",
    "city": "Huntsville",
-   "lat": 34.74624,
-   "lon": -86.68415999999999,
-   "start": "2026-12-20T21:01:58Z",
-   "end": "2026-12-20T22:01:58Z",
-   "updated": "2026-12-20T15:02:39Z"
+   "lat": 34.63968,
+   "lon": -86.844776,
+   "start": "2026-12-20T21:08:46Z",
+   "end": "2026-12-20T22:08:46Z",
+   "updated": "2026-12-20T15:10:35Z"
   }
  ]
 }
