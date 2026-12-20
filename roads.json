@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:42:32+00:00",
+ "updated": "2026-12-20T23:05:58+00:00",
  "events": [
   {
    "type": "Crash",
@@ -14,34 +14,6 @@
    "start": "2026-12-20T22:28:32Z",
    "end": "2026-12-20T23:28:32Z",
    "updated": "2026-12-20T16:29:04Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "I-565 EB @ MP 18",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.724708,
-   "lon": -86.60928799999999,
-   "start": "2026-12-20T22:34:02Z",
-   "end": "2026-12-20T23:34:02Z",
-   "updated": "2026-12-20T22:41:24.4929265Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 92.58",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.743252,
-   "lon": -86.674632,
-   "start": "2026-12-20T22:15:33Z",
-   "end": "2026-12-20T23:15:33Z",
-   "updated": "2026-12-20T22:25:12.8690862Z"
   }
  ]
 }
