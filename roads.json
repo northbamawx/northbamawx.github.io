@@ -1,61 +1,19 @@
 {
- "updated": "2026-12-20T02:08:43+00:00",
+ "updated": "2026-12-20T03:06:06+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 EB @ MP 132.88",
-   "detail": "",
-   "county": "Jackson",
-   "city": "Scottsboro",
-   "lat": 34.621548,
-   "lon": -86.09692,
-   "start": "2026-12-20T01:08:40Z",
-   "end": "2026-12-20T02:08:40Z",
-   "updated": "2026-12-19T19:09:42Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 WB @ MP 34.28",
+   "where": "I-65 NB @ MP 344",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lauderdale",
-   "city": "Florence",
-   "lat": 34.819576,
-   "lon": -87.65689599999999,
-   "start": "2026-12-20T01:26:03Z",
-   "end": "2026-12-20T02:26:03Z",
-   "updated": "2026-12-19T19:27:00Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL133 SB @ MP 13.46",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.  n",
-   "county": "Lauderdale",
-   "city": "Florence",
-   "lat": 34.84178,
-   "lon": -87.67452,
-   "start": "2026-12-20T01:03:04Z",
-   "end": "2026-12-20T02:03:04Z",
-   "updated": "2026-12-19T19:03:59Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 EB @ MP 89.29",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.  n",
-   "county": "Madison",
-   "city": "Madison",
-   "lat": 34.755939999999995,
-   "lon": -86.730688,
-   "start": "2026-12-20T01:23:37Z",
-   "end": "2026-12-20T02:23:37Z",
-   "updated": "2026-12-19T19:24:37Z"
+   "county": "Limestone",
+   "city": "Decatur",
+   "lat": 34.682528,
+   "lon": -86.92343199999999,
+   "start": "2026-12-20T02:11:50Z",
+   "end": "2026-12-20T03:11:50Z",
+   "updated": "2026-12-19T20:12:40Z"
   }
  ]
 }
