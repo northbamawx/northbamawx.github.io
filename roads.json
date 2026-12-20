@@ -1,33 +1,47 @@
 {
- "updated": "2026-12-20T18:05:55+00:00",
+ "updated": "2026-12-20T19:06:00+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 112.87",
+   "where": "US72 EB/WB @ MP 138.72",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Gurley",
-   "lat": 34.698443999999995,
-   "lon": -86.381112,
-   "start": "2026-12-20T16:22:22Z",
-   "end": "2026-12-20T18:30:00Z",
-   "updated": "2026-12-20T17:55:56.3580384Z"
+   "county": "Jackson",
+   "city": "Scottsboro",
+   "lat": 34.66628,
+   "lon": -86.01243199999999,
+   "start": "2026-12-20T18:54:21Z",
+   "end": "2026-12-20T19:54:21Z",
+   "updated": "2026-12-20T12:56:11Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US431 NB/SB @ MP 291.2",
+   "where": "I-565 WB @ MP 3.5",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Marshall",
-   "city": "Albertville",
-   "lat": 34.300399999999996,
-   "lon": -86.27568,
-   "start": "2026-12-20T17:32:03Z",
-   "end": "2026-12-20T18:32:03Z",
-   "updated": "2026-12-20T11:32:12Z"
+   "county": "Limestone",
+   "city": "Huntsville",
+   "lat": 34.640996,
+   "lon": -86.84383199999999,
+   "start": "2026-12-20T18:49:36Z",
+   "end": "2026-12-20T19:49:36Z",
+   "updated": "2026-12-20T19:00:40.5792125Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US231 NB/SB @ MP 313.86",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.67904,
+   "lon": -86.57683999999999,
+   "start": "2026-12-20T18:50:38Z",
+   "end": "2026-12-20T19:50:38Z",
+   "updated": "2026-12-20T12:52:35Z"
   }
  ]
 }
