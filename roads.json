@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-20T06:06:25+00:00",
+ "updated": "2026-12-20T07:06:16+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL69 SB @ MP 244.58",
+   "where": "US231/431 SB @ MP 347.29",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Cullman",
-   "lat": 34.177403999999996,
-   "lon": -86.83776,
-   "start": "2026-12-20T05:29:22Z",
-   "end": "2026-12-20T06:29:22Z",
-   "updated": "2026-12-19T23:30:04Z"
+   "county": "Madison",
+   "city": "HazelGreen",
+   "lat": 34.910368,
+   "lon": -86.57172,
+   "start": "2026-12-20T06:23:17Z",
+   "end": "2026-12-20T07:23:17Z",
+   "updated": "2026-12-20T06:55:54.9276799Z"
   }
  ]
 }
