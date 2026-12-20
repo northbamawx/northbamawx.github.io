@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-20T00:05:56+00:00",
+ "updated": "2026-12-20T01:05:54+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL133 NB/SB @ MP 8.97",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lauderdale",
-   "city": "Florence",
-   "lat": 34.812211999999995,
-   "lon": -87.62981599999999,
-   "start": "2026-12-19T23:38:15Z",
-   "end": "2026-12-20T00:38:15Z",
-   "updated": "2026-12-19T17:38:49Z"
+   "where": "US72 EB/WB @ MP 159.41",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.  n",
+   "county": "Jackson",
+   "city": "Bridgeport",
+   "lat": 34.902952,
+   "lon": -85.805016,
+   "start": "2026-12-20T00:43:53Z",
+   "end": "2026-12-20T01:43:53Z",
+   "updated": "2026-12-19T18:44:52Z"
   }
  ]
 }
