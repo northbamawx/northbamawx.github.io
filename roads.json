@@ -1,61 +1,47 @@
 {
- "updated": "2026-12-21T19:06:01+00:00",
+ "updated": "2026-12-21T20:05:58+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL157 NB/SB @ MP 5.91",
+   "where": "US31 NB/SB @ MP 326.36",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Cullman",
    "city": "Cullman",
-   "lat": 34.207024,
-   "lon": -86.87324799999999,
-   "start": "2026-12-21T18:19:31Z",
-   "end": "2026-12-21T19:19:31Z",
-   "updated": "2026-12-21T12:20:37Z"
+   "lat": 34.171859999999995,
+   "lon": -86.841968,
+   "start": "2026-12-21T19:34:39Z",
+   "end": "2026-12-21T20:34:39Z",
+   "updated": "2026-12-21T13:35:14Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL69 NB/SB @ MP 242.96",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Cullman",
-   "lat": 34.1592,
-   "lon": -86.8348,
-   "start": "2026-12-21T18:29:17Z",
-   "end": "2026-12-21T19:29:17Z",
-   "updated": "2026-12-21T12:30:18Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "I-565 EB @ MP 17",
+   "where": "US431 NB @ MP 327.42",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
    "city": "Huntsville",
-   "lat": 34.719035999999996,
-   "lon": -86.630136,
-   "start": "2026-12-21T18:37:04Z",
-   "end": "2026-12-21T19:37:04Z",
-   "updated": "2026-12-21T18:45:56.6593268Z"
+   "lat": 34.687504,
+   "lon": -86.500464,
+   "start": "2026-12-21T19:12:02Z",
+   "end": "2026-12-21T20:12:02Z",
+   "updated": "2026-12-21T19:40:22.3390433Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL205 NB/SB @ MP 15.19",
+   "where": "US431 NB/SB @ MP 292.5",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Marshall",
-   "city": "Albertville",
-   "lat": 34.308188,
-   "lon": -86.296064,
+   "city": "Guntersville",
+   "lat": 34.307944,
+   "lon": -86.296048,
    "start": "2026-12-21T18:54:58Z",
-   "end": "2026-12-21T19:54:58Z",
-   "updated": "2026-12-21T12:56:05Z"
+   "end": "2026-12-21T20:30:00Z",
+   "updated": "2026-12-21T19:56:36.2756697Z"
   },
   {
    "type": "Crash",
@@ -68,8 +54,8 @@
    "lat": 34.619431999999996,
    "lon": -87.03943199999999,
    "start": "2026-12-21T18:51:03Z",
-   "end": "2026-12-21T19:51:03Z",
-   "updated": "2026-12-21T12:51:41Z"
+   "end": "2026-12-21T20:15:00Z",
+   "updated": "2026-12-21T19:51:12.0076706Z"
   }
  ]
 }
