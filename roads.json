@@ -1,19 +1,33 @@
 {
- "updated": "2026-12-21T01:06:06+00:00",
+ "updated": "2026-12-21T01:51:13+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231/431 NB/SB @ MP 349.79",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "where": "AL91 NB/SB @ MP 34.05",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.  n",
+   "county": "Cullman",
+   "city": "Holly Pond",
+   "lat": 34.136252,
+   "lon": -86.644136,
+   "start": "2026-12-21T01:43:06Z",
+   "end": "2026-12-21T02:43:06Z",
+   "updated": "2026-12-20T19:44:04Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB @ MP 112.67",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.  n",
    "county": "Madison",
-   "city": "Hazel Green",
-   "lat": 34.946107999999995,
-   "lon": -86.571784,
-   "start": "2026-12-21T00:28:58Z",
-   "end": "2026-12-21T01:28:58Z",
-   "updated": "2026-12-21T00:45:06.1809916Z"
+   "city": "Gurley",
+   "lat": 34.69928,
+   "lon": -86.38327199999999,
+   "start": "2026-12-21T01:11:50Z",
+   "end": "2026-12-21T02:11:50Z",
+   "updated": "2026-12-20T19:15:44Z"
   }
  ]
 }
