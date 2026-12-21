@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-21T00:05:53+00:00",
+ "updated": "2026-12-21T01:06:06+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 WB @ MP 91.49",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.  n",
+   "where": "US231/431 NB/SB @ MP 349.79",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.748948,
-   "lon": -86.69361599999999,
-   "start": "2026-12-20T23:58:06Z",
-   "end": "2026-12-21T00:58:06Z",
-   "updated": "2026-12-20T17:59:08Z"
+   "city": "Hazel Green",
+   "lat": 34.946107999999995,
+   "lon": -86.571784,
+   "start": "2026-12-21T00:28:58Z",
+   "end": "2026-12-21T01:28:58Z",
+   "updated": "2026-12-21T00:45:06.1809916Z"
   }
  ]
 }
