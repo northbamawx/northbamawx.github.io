@@ -1,19 +1,4 @@
 {
- "updated": "2026-12-21T15:05:56+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "I-65 NB @ MP 298",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Cullman",
-   "lat": 34.028824,
-   "lon": -86.871792,
-   "start": "2026-12-21T13:52:47Z",
-   "end": "2026-12-21T16:00:00Z",
-   "updated": "2026-12-21T14:51:49.9028061Z"
-  }
- ]
+ "updated": "2026-12-21T16:05:57+00:00",
+ "events": []
 }
