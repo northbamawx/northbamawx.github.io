@@ -1,47 +1,19 @@
 {
- "updated": "2026-12-21T21:06:03+00:00",
+ "updated": "2026-12-21T22:05:57+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 EB @ MP 87.49",
+   "where": "AL68 EB/WB",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Madison",
-   "lat": 34.750243999999995,
-   "lon": -86.761072,
-   "start": "2026-12-21T20:50:26Z",
-   "end": "2026-12-21T21:50:26Z",
-   "updated": "2026-12-21T14:51:36Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US231/431 NB/SB @ MP 334.55",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.730855999999996,
-   "lon": -86.596616,
-   "start": "2026-12-21T20:44:10Z",
-   "end": "2026-12-21T21:44:10Z",
-   "updated": "2026-12-21T14:45:09Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US31 NB/SB @ MP 355.8",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Decatur",
-   "lat": 34.574487999999995,
-   "lon": -86.974312,
-   "start": "2026-12-21T20:29:01Z",
-   "end": "2026-12-21T21:29:01Z",
-   "updated": "2026-12-21T14:29:36Z"
+   "county": "Marshall",
+   "city": "Albertville",
+   "lat": 34.301176,
+   "lon": -86.144832,
+   "start": "2026-12-21T21:46:18Z",
+   "end": "2026-12-21T22:46:18Z",
+   "updated": "2026-12-21T15:48:17Z"
   }
  ]
 }

@@ -1,6 +1,12 @@
 {
- "updated": 1797887163,
+ "updated": 1797890756,
  "items": [
+  {
+   "id": "CFYkcuNm4pQ",
+   "title": "Pattern Watch: Warm Trend Next Week, Near Normal Later",
+   "short": true,
+   "published": 1797887306
+  },
   {
    "id": "LUfKAmLxGx0",
    "title": "Huntsville Weather Forecast: Clear & 34° Monday Night",
@@ -42,12 +48,6 @@
    "title": "Gameday Forecast: Cincinnati at Alabama",
    "short": true,
    "published": 1797544993
-  },
-  {
-   "id": "ig0DDEyamfQ",
-   "title": "Huntsville Weather Forecast: Rain Showers Likely & 54° Thursday",
-   "short": true,
-   "published": 1797511357
   }
  ]
 }
