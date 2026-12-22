@@ -1,33 +1,19 @@
 {
- "updated": "2026-12-22T15:13:35+00:00",
+ "updated": "2026-12-22T16:05:59+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL20 EB/WB @ MP 66",
+   "where": "AL71 NB/SB @ MP 8.63",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Decatur",
-   "lat": 34.619448,
-   "lon": -87.039688,
-   "start": "2026-12-22T14:11:19Z",
-   "end": "2026-12-22T15:45:00Z",
-   "updated": "2026-12-22T15:09:54.021322Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US31 NB/SB @ MP 346.39",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Hartselle",
-   "lat": 34.44314,
-   "lon": -86.94260799999999,
-   "start": "2026-12-22T13:50:35Z",
-   "end": "2026-12-22T15:45:00Z",
-   "updated": "2026-12-22T14:48:22.7522892Z"
+   "county": "Jackson",
+   "city": "Pisgah",
+   "lat": 34.642004,
+   "lon": -85.8524,
+   "start": "2026-12-22T15:45:35Z",
+   "end": "2026-12-22T16:45:35Z",
+   "updated": "2026-12-22T09:46:30Z"
   }
  ]
 }
