@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-22T00:56:46+00:00",
+ "updated": "2026-12-22T01:05:57+00:00",
  "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US231/431 NB/SB @ MP 339.15",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.793312,
+   "lon": -86.577872,
+   "start": "2026-12-22T00:23:57Z",
+   "end": "2026-12-22T01:23:57Z",
+   "updated": "2026-12-21T18:32:02Z"
+  },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
@@ -28,34 +42,6 @@
    "start": "2026-12-22T00:46:31Z",
    "end": "2026-12-22T01:46:31Z",
    "updated": "2026-12-22T00:55:42.7700621Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US231/431 NB/SB @ MP 339.15",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.793312,
-   "lon": -86.577872,
-   "start": "2026-12-22T00:23:57Z",
-   "end": "2026-12-22T01:23:57Z",
-   "updated": "2026-12-21T18:32:02Z"
-  },
-  {
-   "type": "Incident",
-   "severity": "ModerateDelay",
-   "title": "Congestion",
-   "where": "I-565 WB @ MP 13.69",
-   "detail": "Congestion building westbound. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.704091999999996,
-   "lon": -86.68212799999999,
-   "start": "2026-12-21T22:30:57Z",
-   "end": "2026-12-22T01:00:00Z",
-   "updated": "2026-12-21T23:29:07.3453688Z"
   }
  ]
 }
