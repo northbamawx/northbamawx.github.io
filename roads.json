@@ -1,19 +1,4 @@
 {
- "updated": "2026-12-22T12:05:57+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL133 SB @ MP 13.07",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lauderdale",
-   "city": "Florence",
-   "lat": 34.843436,
-   "lon": -87.668272,
-   "start": "2026-12-22T11:54:33Z",
-   "end": "2026-12-22T12:54:33Z",
-   "updated": "2026-12-22T05:57:10Z"
-  }
- ]
+ "updated": "2026-12-22T13:05:57+00:00",
+ "events": []
 }
