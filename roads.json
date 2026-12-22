@@ -1,4 +1,19 @@
 {
- "updated": "2026-12-22T13:05:57+00:00",
- "events": []
+ "updated": "2026-12-22T14:05:58+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US31 NB/SB @ MP 346.39",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Hartselle",
+   "lat": 34.44314,
+   "lon": -86.94260799999999,
+   "start": "2026-12-22T13:50:35Z",
+   "end": "2026-12-22T14:50:35Z",
+   "updated": "2026-12-22T07:51:17Z"
+  }
+ ]
 }
