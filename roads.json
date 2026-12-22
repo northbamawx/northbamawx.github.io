@@ -1,4 +1,19 @@
 {
- "updated": "2026-12-22T17:06:01+00:00",
- "events": []
+ "updated": "2026-12-22T18:05:57+00:00",
+ "events": [
+  {
+   "type": "Incident",
+   "severity": "ModerateDelay",
+   "title": "Signal Outage",
+   "where": "US72 EB/WB @ MP 39.99",
+   "detail": "Signal outage in the area. Please use caution when traveling through this area.",
+   "county": "Lauderdale",
+   "city": "Florence",
+   "lat": 34.85208,
+   "lon": -87.56656799999999,
+   "start": "2026-12-22T17:09:39Z",
+   "end": "2026-12-22T18:09:39Z",
+   "updated": "2026-12-22T11:10:42Z"
+  }
+ ]
 }
