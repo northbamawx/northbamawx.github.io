@@ -1,19 +1,33 @@
 {
- "updated": "2026-12-22T18:05:57+00:00",
+ "updated": "2026-12-22T19:06:00+00:00",
  "events": [
   {
-   "type": "Incident",
+   "type": "Crash",
    "severity": "ModerateDelay",
-   "title": "Signal Outage",
-   "where": "US72 EB/WB @ MP 39.99",
-   "detail": "Signal outage in the area. Please use caution when traveling through this area.",
-   "county": "Lauderdale",
-   "city": "Florence",
-   "lat": 34.85208,
-   "lon": -87.56656799999999,
-   "start": "2026-12-22T17:09:39Z",
-   "end": "2026-12-22T18:09:39Z",
-   "updated": "2026-12-22T11:10:42Z"
+   "title": "Moderate Crash",
+   "where": "I-565 WB @ MP 12.69",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.697604,
+   "lon": -86.69771999999999,
+   "start": "2026-12-22T18:59:03Z",
+   "end": "2026-12-22T19:59:03Z",
+   "updated": "2026-12-22T13:00:23Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB/WB @ MP 92.08",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.746036,
+   "lon": -86.68406399999999,
+   "start": "2026-12-22T19:01:16Z",
+   "end": "2026-12-22T20:01:16Z",
+   "updated": "2026-12-22T13:02:29Z"
   }
  ]
 }
