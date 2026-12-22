@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:05:58+00:00",
+ "updated": "2026-12-22T15:05:56+00:00",
  "events": [
   {
    "type": "Crash",
@@ -12,8 +12,22 @@
    "lat": 34.44314,
    "lon": -86.94260799999999,
    "start": "2026-12-22T13:50:35Z",
-   "end": "2026-12-22T14:50:35Z",
-   "updated": "2026-12-22T07:51:17Z"
+   "end": "2026-12-22T15:45:00Z",
+   "updated": "2026-12-22T14:48:22.7522892Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL20 EB @ MP 66",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Decatur",
+   "lat": 34.619448,
+   "lon": -87.039688,
+   "start": "2026-12-22T14:11:19Z",
+   "end": "2026-12-22T15:11:19Z",
+   "updated": "2026-12-22T14:59:06.6249206Z"
   }
  ]
 }
