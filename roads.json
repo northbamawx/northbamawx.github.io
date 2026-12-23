@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:05:57+00:00",
+ "updated": "2026-12-23T12:06:16+00:00",
  "events": [
   {
    "type": "Crash",
@@ -12,22 +12,22 @@
    "lat": 34.350376,
    "lon": -86.26641599999999,
    "start": "2026-12-23T10:23:09Z",
-   "end": "2026-12-23T11:23:09Z",
-   "updated": "2026-12-23T04:26:06Z"
+   "end": "2026-12-23T12:15:00Z",
+   "updated": "2026-12-23T11:24:33.0136599Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL67 NB/SB @ MP 35.01",
+   "where": "AL20 EB/WB @ MP 65.78",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Morgan",
-   "city": "Priceville",
-   "lat": 34.53736,
-   "lon": -86.91127999999999,
-   "start": "2026-12-23T10:27:30Z",
-   "end": "2026-12-23T11:27:30Z",
-   "updated": "2026-12-23T04:28:51Z"
+   "city": "Decatur",
+   "lat": 34.619416,
+   "lon": -87.03092,
+   "start": "2026-12-23T11:40:24Z",
+   "end": "2026-12-23T12:40:24Z",
+   "updated": "2026-12-23T05:41:42Z"
   }
  ]
 }
