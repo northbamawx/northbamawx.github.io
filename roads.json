@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-23T01:05:55+00:00",
+ "updated": "2026-12-23T01:13:11+00:00",
  "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL157 NB/SB @ MP 5.31",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Cullman",
-   "lat": 34.206579999999995,
-   "lon": -86.86384,
-   "start": "2026-12-23T00:06:37Z",
-   "end": "2026-12-23T01:06:37Z",
-   "updated": "2026-12-22T18:07:35Z"
-  },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
