@@ -1,47 +1,4 @@
 {
- "updated": "2026-12-23T09:06:00+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 125.17",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Jackson",
-   "city": "Woodville",
-   "lat": 34.615152,
-   "lon": -86.22883999999999,
-   "start": "2026-12-23T08:45:17Z",
-   "end": "2026-12-23T09:45:17Z",
-   "updated": "2026-12-23T02:46:53Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 EB @ MP 102.29",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.773668,
-   "lon": -86.535608,
-   "start": "2026-12-23T08:24:41Z",
-   "end": "2026-12-23T09:24:41Z",
-   "updated": "2026-12-23T09:00:25.8131967Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US431 SB @ MP 327.32",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.686507999999996,
-   "lon": -86.49953599999999,
-   "start": "2026-12-23T08:15:05Z",
-   "end": "2026-12-23T09:15:05Z",
-   "updated": "2026-12-23T02:17:05Z"
-  }
- ]
+ "updated": "2026-12-23T10:05:57+00:00",
+ "events": []
 }
