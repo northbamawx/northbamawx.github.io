@@ -1,4 +1,19 @@
 {
- "updated": "2026-12-23T06:06:17+00:00",
- "events": []
+ "updated": "2026-12-23T07:06:04+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "I-65 NB @ MP 326.1",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Hartselle",
+   "lat": 34.428664,
+   "lon": -86.899408,
+   "start": "2026-12-23T06:30:15Z",
+   "end": "2026-12-23T07:30:15Z",
+   "updated": "2026-12-23T00:31:53Z"
+  }
+ ]
 }
