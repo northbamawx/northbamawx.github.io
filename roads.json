@@ -1,33 +1,4 @@
 {
- "updated": "2026-12-23T19:06:11+00:00",
- "events": [
-  {
-   "type": "Roadwork",
-   "severity": "Closed",
-   "title": "Railroad Crossing Work",
-   "where": "AL35 NB/SB @ MP 59.11 to MP 56.11",
-   "detail": "Railroad repair causing road closure. Please seek alternate route.",
-   "county": "Jackson",
-   "city": "Woodville",
-   "lat": 34.672032,
-   "lon": -86.186368,
-   "start": "2026-12-23T16:00:00Z",
-   "end": "2026-12-24T00:00:00Z",
-   "updated": "2026-12-23T17:07:12.6918363Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 WB @ MP 76.98",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.782156,
-   "lon": -86.936656,
-   "start": "2026-12-23T18:48:05Z",
-   "end": "2026-12-23T19:48:05Z",
-   "updated": "2026-12-23T12:48:53Z"
-  }
- ]
+ "updated": "2026-12-23T20:05:58+00:00",
+ "events": []
 }
