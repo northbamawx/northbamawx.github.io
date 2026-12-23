@@ -1,4 +1,33 @@
 {
- "updated": "2026-12-23T10:05:57+00:00",
- "events": []
+ "updated": "2026-12-23T11:05:57+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Overturned Vehicle",
+   "where": "AL227 NB/SB @ MP 37.1",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Marshall",
+   "city": "Guntersville",
+   "lat": 34.350376,
+   "lon": -86.26641599999999,
+   "start": "2026-12-23T10:23:09Z",
+   "end": "2026-12-23T11:23:09Z",
+   "updated": "2026-12-23T04:26:06Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL67 NB/SB @ MP 35.01",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Priceville",
+   "lat": 34.53736,
+   "lon": -86.91127999999999,
+   "start": "2026-12-23T10:27:30Z",
+   "end": "2026-12-23T11:27:30Z",
+   "updated": "2026-12-23T04:28:51Z"
+  }
+ ]
 }
