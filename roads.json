@@ -1,4 +1,61 @@
 {
- "updated": "2026-12-23T20:05:58+00:00",
- "events": []
+ "updated": "2026-12-23T21:05:38+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB/WB @ MP 137.22",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Jackson",
+   "city": "Scottsboro",
+   "lat": 34.649848,
+   "lon": -86.02976,
+   "start": "2026-12-23T20:52:33Z",
+   "end": "2026-12-23T21:52:33Z",
+   "updated": "2026-12-23T14:53:22Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB/WB @ MP 136.82",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Jackson",
+   "city": "Scottsboro",
+   "lat": 34.64774,
+   "lon": -86.037008,
+   "start": "2026-12-23T20:38:03Z",
+   "end": "2026-12-23T21:38:03Z",
+   "updated": "2026-12-23T14:39:50Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL133 NB/SB @ MP 14.46",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Lauderdale",
+   "city": "Florence",
+   "lat": 34.839292,
+   "lon": -87.691592,
+   "start": "2026-12-23T20:57:46Z",
+   "end": "2026-12-23T21:57:46Z",
+   "updated": "2026-12-23T14:59:17Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL133 NB/SB @ MP 11.38",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Lauderdale",
+   "city": "Florence",
+   "lat": 34.841584,
+   "lon": -87.63907999999999,
+   "start": "2026-12-23T20:50:33Z",
+   "end": "2026-12-23T21:50:33Z",
+   "updated": "2026-12-23T14:52:17Z"
+  }
+ ]
 }
