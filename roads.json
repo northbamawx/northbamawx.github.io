@@ -1,19 +1,4 @@
 {
- "updated": "2026-12-23T05:06:15+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL20 EB @ MP 52.41",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lawrence",
-   "city": "North Courltland",
-   "lat": 34.654556,
-   "lon": -87.25741599999999,
-   "start": "2026-12-23T04:08:30Z",
-   "end": "2026-12-23T05:08:30Z",
-   "updated": "2026-12-22T22:10:45Z"
-  }
- ]
+ "updated": "2026-12-23T06:06:17+00:00",
+ "events": []
 }
