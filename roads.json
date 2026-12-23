@@ -1,33 +1,61 @@
 {
- "updated": "2026-12-23T22:05:57+00:00",
+ "updated": "2026-12-23T23:05:58+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL67 NB/SB @ MP 35.61",
+   "where": "US31 NB/SB @ MP 361.37",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Priceville",
-   "lat": 34.541028,
-   "lon": -86.92012,
-   "start": "2026-12-23T21:51:34Z",
-   "end": "2026-12-23T22:51:34Z",
-   "updated": "2026-12-23T15:52:36Z"
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.643696,
+   "lon": -86.9508,
+   "start": "2026-12-23T22:41:06Z",
+   "end": "2026-12-23T23:41:06Z",
+   "updated": "2026-12-23T16:41:43Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "MajorDelay",
+   "title": "Major Crash",
+   "where": "US72 EB/WB @ MP 86.69",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Madison",
+   "lat": 34.747456,
+   "lon": -86.77552,
+   "start": "2026-12-23T22:43:10Z",
+   "end": "2026-12-23T23:43:10Z",
+   "updated": "2026-12-23T16:44:10Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US31 SB @ MP 358.49",
+   "where": "AL53 NB @ MP 322.78",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Decatur",
-   "lat": 34.610144,
-   "lon": -86.976576,
-   "start": "2026-12-23T21:42:51Z",
-   "end": "2026-12-23T22:42:51Z",
-   "updated": "2026-12-23T15:43:50Z"
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.771628,
+   "lon": -86.65104,
+   "start": "2026-12-23T22:27:52Z",
+   "end": "2026-12-23T23:27:52Z",
+   "updated": "2026-12-23T16:31:37Z"
+  },
+  {
+   "type": "Incident",
+   "severity": "ModerateDelay",
+   "title": "Debris",
+   "where": "US72 EB @ MP 58.03",
+   "detail": "Debris in roadway with lane blockage. Please use caution when traveling through this area.",
+   "county": "Lauderdale",
+   "city": "Rogersville",
+   "lat": 34.815011999999996,
+   "lon": -87.259424,
+   "start": "2026-12-23T22:54:37Z",
+   "end": "2026-12-23T23:54:37Z",
+   "updated": "2026-12-23T16:55:50Z"
   }
  ]
 }
