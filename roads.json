@@ -1,61 +1,19 @@
 {
- "updated": "2026-12-23T01:13:11+00:00",
+ "updated": "2026-12-23T02:05:56+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US278 EB/WB @ MP 89.87",
+   "where": "US31 NB/SB @ MP 349.09",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Holly Pond",
-   "lat": 34.175011999999995,
-   "lon": -86.66543999999999,
-   "start": "2026-12-23T00:45:24Z",
-   "end": "2026-12-23T01:45:24Z",
-   "updated": "2026-12-22T18:47:05Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL69 NB/SB @ MP 245.08",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Cullman",
-   "lat": 34.180332,
-   "lon": -86.830112,
-   "start": "2026-12-23T00:18:44Z",
-   "end": "2026-12-23T01:18:44Z",
-   "updated": "2026-12-22T18:19:52Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "MajorDelay",
-   "title": "Major Crash",
-   "where": "I-65 SB @ MP 331",
-   "detail": "Crash with Road Closure. Please seek alternate Routes.",
    "county": "Morgan",
-   "city": "Priceville",
-   "lat": 34.503071999999996,
-   "lon": -86.898,
-   "start": "2026-12-23T00:43:42Z",
-   "end": "2026-12-23T04:00:00Z",
-   "updated": "2026-12-23T00:56:36.6227272Z"
-  },
-  {
-   "type": "Incident",
-   "severity": "ModerateDelay",
-   "title": "Congestion",
-   "where": "I-65 SB @ MP 333.59",
-   "detail": "Congestion building southbound. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Priceville",
-   "lat": 34.57334,
-   "lon": -86.90972,
-   "start": "2026-12-23T00:22:49Z",
-   "end": "2026-12-23T02:00:00Z",
-   "updated": "2026-12-23T01:02:14.2151246Z"
+   "city": "Hartselle",
+   "lat": 34.4785,
+   "lon": -86.961224,
+   "start": "2026-12-23T01:46:11Z",
+   "end": "2026-12-23T02:46:11Z",
+   "updated": "2026-12-22T19:47:08Z"
   }
  ]
 }
