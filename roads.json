@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:05:57+00:00",
+ "updated": "2026-12-23T19:06:11+00:00",
  "events": [
   {
    "type": "Roadwork",
@@ -19,15 +19,15 @@
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231 SB @ MP 315.85",
+   "where": "US72 WB @ MP 76.98",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.706255999999996,
-   "lon": -86.588864,
-   "start": "2026-12-23T17:42:16Z",
-   "end": "2026-12-23T18:42:16Z",
-   "updated": "2026-12-23T17:56:56.0383431Z"
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.782156,
+   "lon": -86.936656,
+   "start": "2026-12-23T18:48:05Z",
+   "end": "2026-12-23T19:48:05Z",
+   "updated": "2026-12-23T12:48:53Z"
   }
  ]
 }
