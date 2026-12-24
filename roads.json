@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-24T01:41:52+00:00",
+ "updated": "2026-12-24T02:05:56+00:00",
  "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL69 NB/SB @ MP 242.27",
-   "detail": "",
-   "county": "Cullman",
-   "city": "Cullman",
-   "lat": 34.151668,
-   "lon": -86.843128,
-   "start": "2026-12-24T00:57:12Z",
-   "end": "2026-12-24T01:57:12Z",
-   "updated": "2026-12-23T18:58:15Z"
-  },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
@@ -28,6 +14,20 @@
    "start": "2026-12-24T01:19:55Z",
    "end": "2026-12-24T02:19:55Z",
    "updated": "2026-12-23T19:21:38Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL67 NB/SB @ MP 39.7",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Decatur",
+   "lat": 34.561084,
+   "lon": -86.985424,
+   "start": "2026-12-24T01:39:15Z",
+   "end": "2026-12-24T02:39:15Z",
+   "updated": "2026-12-23T19:40:09Z"
   }
  ]
 }
