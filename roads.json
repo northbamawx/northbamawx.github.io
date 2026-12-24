@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:06:09+00:00",
+ "updated": "2026-12-24T01:41:52+00:00",
  "events": [
   {
    "type": "Crash",
@@ -19,43 +19,15 @@
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL53 NB/SB @ MP 329.39",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Harvest",
-   "lat": 34.850376,
-   "lon": -86.71623199999999,
-   "start": "2026-12-23T23:51:48Z",
-   "end": "2026-12-24T01:30:00Z",
-   "updated": "2026-12-24T00:43:49.6127856Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US431 NB/SB @ MP 291.3",
+   "where": "US431 NB/SB @ MP 304.71",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Marshall",
-   "city": "Albertville",
-   "lat": 34.301932,
-   "lon": -86.27832,
-   "start": "2026-12-24T00:31:34Z",
-   "end": "2026-12-24T01:31:34Z",
-   "updated": "2026-12-23T18:33:13Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL36 EB/WB @ MP 12.45",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Hartselle",
-   "lat": 34.414732,
-   "lon": -87.082672,
-   "start": "2026-12-23T23:37:28Z",
-   "end": "2026-12-24T01:15:00Z",
-   "updated": "2026-12-24T00:38:20.0990951Z"
+   "city": "Guntersville",
+   "lat": 34.457232,
+   "lon": -86.28181599999999,
+   "start": "2026-12-24T01:19:55Z",
+   "end": "2026-12-24T02:19:55Z",
+   "updated": "2026-12-23T19:21:38Z"
   }
  ]
 }
