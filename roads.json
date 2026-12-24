@@ -1,4 +1,19 @@
 {
- "updated": "2026-12-24T14:06:12+00:00",
- "events": []
+ "updated": "2026-12-24T15:06:05+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "I-65 SB @ MP 311",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Cullman",
+   "city": "Cullman",
+   "lat": 34.22924,
+   "lon": -86.878272,
+   "start": "2026-12-24T14:55:09Z",
+   "end": "2026-12-24T15:55:09Z",
+   "updated": "2026-12-24T08:56:20Z"
+  }
+ ]
 }
