@@ -1,4 +1,33 @@
 {
- "updated": "2026-12-24T16:06:00+00:00",
- "events": []
+ "updated": "2026-12-24T17:05:59+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB/WB @ MP 87.89",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Madison",
+   "lat": 34.751363999999995,
+   "lon": -86.755072,
+   "start": "2026-12-24T16:31:08Z",
+   "end": "2026-12-24T17:31:08Z",
+   "updated": "2026-12-24T16:50:20.0389737Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB @ MP 87.09",
+   "detail": "Crash with lane blockage.  Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Madison",
+   "lat": 34.74906,
+   "lon": -86.76731199999999,
+   "start": "2026-12-24T16:48:12Z",
+   "end": "2026-12-24T17:48:12Z",
+   "updated": "2026-12-24T10:49:44Z"
+  }
+ ]
 }
