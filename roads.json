@@ -1,61 +1,19 @@
 {
- "updated": "2026-12-24T03:06:17+00:00",
+ "updated": "2026-12-24T04:06:17+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 85.49",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.748976,
-   "lon": -86.79619199999999,
-   "start": "2026-12-24T02:47:26Z",
-   "end": "2026-12-24T03:47:26Z",
-   "updated": "2026-12-23T20:48:42Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "I-565 EB @ MP 19.86",
+   "where": "US72 EB/WB @ MP 96.89",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
    "city": "Huntsville",
-   "lat": 34.739464,
-   "lon": -86.58646399999999,
-   "start": "2026-12-24T02:36:28Z",
-   "end": "2026-12-24T03:36:28Z",
-   "updated": "2026-12-23T20:37:31Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL67 NB/SB @ MP 19.7",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Florette",
-   "lat": 34.408676,
-   "lon": -86.694024,
-   "start": "2026-12-24T02:45:10Z",
-   "end": "2026-12-24T03:45:10Z",
-   "updated": "2026-12-23T20:45:41Z"
-  },
-  {
-   "type": "Incident",
-   "severity": "ModerateDelay",
-   "title": "Tree Down",
-   "where": "AL227 NB/SB @ MP 36.31",
-   "detail": "Tree Down with road blockage. Please use caution when traveling through this area.",
-   "county": "Marshall",
-   "city": "Guntersville",
-   "lat": 34.356152,
-   "lon": -86.257696,
-   "start": "2026-12-24T02:16:00Z",
-   "end": "2026-12-24T03:16:00Z",
-   "updated": "2026-12-23T20:17:28Z"
+   "lat": 34.739044,
+   "lon": -86.603168,
+   "start": "2026-12-24T03:41:57Z",
+   "end": "2026-12-24T04:41:57Z",
+   "updated": "2026-12-23T21:42:34Z"
   }
  ]
 }
