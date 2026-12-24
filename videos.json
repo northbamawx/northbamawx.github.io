@@ -1,6 +1,12 @@
 {
- "updated": 1798067158,
+ "updated": 1798070758,
  "items": [
+  {
+   "id": "rHJExsCZIh8",
+   "title": "Special Weather Statement - Limestone, Madison, Lincoln Counties - December 23, 2026",
+   "short": true,
+   "published": 1798067498
+  },
   {
    "id": "-Rbj_tti51k",
    "title": "Tornado Watch - Giles County - December 23, 2026",
@@ -42,12 +48,6 @@
    "title": "Pattern Watch: Warm Trend Next Week, Near Normal Later",
    "short": true,
    "published": 1797887306
-  },
-  {
-   "id": "LUfKAmLxGx0",
-   "title": "Huntsville Weather Forecast: Clear & 34° Monday Night",
-   "short": true,
-   "published": 1797856966
   }
  ]
 }
