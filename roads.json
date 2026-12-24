@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:06:05+00:00",
+ "updated": "2026-12-24T15:50:23+00:00",
  "events": [
   {
    "type": "Crash",
@@ -14,6 +14,20 @@
    "start": "2026-12-24T14:55:09Z",
    "end": "2026-12-24T15:55:09Z",
    "updated": "2026-12-24T08:56:20Z"
+  },
+  {
+   "type": "Incident",
+   "severity": "MinorDelay",
+   "title": "Congestion",
+   "where": "I-65 SB @ MP 314.6",
+   "detail": "Congestion is building in the area. Please use caution when traveling through this area.",
+   "county": "Cullman",
+   "city": "Cullman",
+   "lat": 34.269467999999996,
+   "lon": -86.89791199999999,
+   "start": "2026-12-24T15:42:06Z",
+   "end": "2026-12-24T16:42:06Z",
+   "updated": "2026-12-24T09:43:20Z"
   }
  ]
 }
