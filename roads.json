@@ -1,19 +1,33 @@
 {
- "updated": "2026-12-24T21:05:58+00:00",
+ "updated": "2026-12-24T22:06:12+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 32.13",
+   "where": "US72 WB @ MP 88.49",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lauderdale",
-   "city": "Florence",
-   "lat": 34.79588,
-   "lon": -87.673136,
-   "start": "2026-12-24T20:25:13Z",
-   "end": "2026-12-24T21:25:13Z",
-   "updated": "2026-12-24T14:25:46Z"
+   "county": "Madison",
+   "city": "Madison",
+   "lat": 34.753223999999996,
+   "lon": -86.744648,
+   "start": "2026-12-24T21:24:31Z",
+   "end": "2026-12-24T22:24:31Z",
+   "updated": "2026-12-24T21:41:51.889916Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB @ MP 86.69",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Madison",
+   "lat": 34.747492,
+   "lon": -86.7756,
+   "start": "2026-12-24T21:45:58Z",
+   "end": "2026-12-24T22:45:58Z",
+   "updated": "2026-12-24T15:46:37Z"
   }
  ]
 }
