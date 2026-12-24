@@ -1,6 +1,12 @@
 {
- "updated": 1798113960,
+ "updated": 1798117559,
  "items": [
+  {
+   "id": "4ZsV0LF42P4",
+   "title": "Huntsville Weather Forecast: Slight Chance Snow Showers & 40° Thursday",
+   "short": true,
+   "published": 1798116196
+  },
   {
    "id": "rHJExsCZIh8",
    "title": "Special Weather Statement - Limestone, Madison, Lincoln Counties - December 23, 2026",
@@ -42,12 +48,6 @@
    "title": "Huntsville Weather Forecast: Clear & 39° Tuesday Night",
    "short": true,
    "published": 1797943386
-  },
-  {
-   "id": "CFYkcuNm4pQ",
-   "title": "Pattern Watch: Warm Trend Next Week, Near Normal Later",
-   "short": true,
-   "published": 1797887306
   }
  ]
 }
