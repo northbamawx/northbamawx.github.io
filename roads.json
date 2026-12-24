@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-24T04:06:17+00:00",
+ "updated": "2026-12-24T05:06:30+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 96.89",
+   "where": "US31 NB/SB @ MP 329.56",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.739044,
-   "lon": -86.603168,
-   "start": "2026-12-24T03:41:57Z",
-   "end": "2026-12-24T04:41:57Z",
-   "updated": "2026-12-23T21:42:34Z"
+   "county": "Cullman",
+   "city": "Cullman",
+   "lat": 34.215272,
+   "lon": -86.85891199999999,
+   "start": "2026-12-24T04:38:29Z",
+   "end": "2026-12-24T05:38:29Z",
+   "updated": "2026-12-23T22:40:09Z"
   }
  ]
 }
