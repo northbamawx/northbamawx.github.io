@@ -1,61 +1,19 @@
 {
- "updated": "2026-12-24T00:05:58+00:00",
+ "updated": "2026-12-24T01:06:09+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL207 NB/SB @ MP 12.32",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lauderdale",
-   "city": "Anderson",
-   "lat": 34.977636,
-   "lon": -87.22834399999999,
-   "start": "2026-12-23T23:12:18Z",
-   "end": "2026-12-24T00:12:18Z",
-   "updated": "2026-12-23T17:12:57Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 69.38",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.791712,
-   "lon": -87.06755199999999,
-   "start": "2026-12-23T23:26:30Z",
-   "end": "2026-12-24T00:26:30Z",
-   "updated": "2026-12-23T17:28:38Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 74.48",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.790132,
-   "lon": -86.97802399999999,
-   "start": "2026-12-23T23:38:05Z",
-   "end": "2026-12-24T00:38:05Z",
-   "updated": "2026-12-23T17:38:45Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL251 NB/SB @ MP 1.81",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.817588,
-   "lon": -86.921184,
-   "start": "2026-12-23T23:33:14Z",
-   "end": "2026-12-24T00:33:14Z",
-   "updated": "2026-12-23T17:33:45Z"
+   "where": "AL69 NB/SB @ MP 242.27",
+   "detail": "",
+   "county": "Cullman",
+   "city": "Cullman",
+   "lat": 34.151668,
+   "lon": -86.843128,
+   "start": "2026-12-24T00:57:12Z",
+   "end": "2026-12-24T01:57:12Z",
+   "updated": "2026-12-23T18:58:15Z"
   },
   {
    "type": "Crash",
@@ -68,50 +26,22 @@
    "lat": 34.850376,
    "lon": -86.71623199999999,
    "start": "2026-12-23T23:51:48Z",
-   "end": "2026-12-24T00:51:48Z",
-   "updated": "2026-12-23T17:52:37Z"
+   "end": "2026-12-24T01:30:00Z",
+   "updated": "2026-12-24T00:43:49.6127856Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231/431 NB/SB @ MP 339",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.792367999999996,
-   "lon": -86.577472,
-   "start": "2026-12-23T23:31:12Z",
-   "end": "2026-12-24T00:31:12Z",
-   "updated": "2026-12-24T00:00:01.2250931Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "MajorDelay",
-   "title": "Major Crash",
-   "where": "US72 EB/WB @ MP 86.69",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Madison",
-   "lat": 34.747456,
-   "lon": -86.77552,
-   "start": "2026-12-23T22:43:10Z",
-   "end": "2026-12-24T00:30:00Z",
-   "updated": "2026-12-23T23:43:15.0730783Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL168 EB/WB @ MP 10.31",
+   "where": "US431 NB/SB @ MP 291.3",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Marshall",
-   "city": "Boaz",
-   "lat": 34.198631999999996,
-   "lon": -86.159352,
-   "start": "2026-12-23T23:26:45Z",
-   "end": "2026-12-24T00:26:45Z",
-   "updated": "2026-12-23T17:27:24Z"
+   "city": "Albertville",
+   "lat": 34.301932,
+   "lon": -86.27832,
+   "start": "2026-12-24T00:31:34Z",
+   "end": "2026-12-24T01:31:34Z",
+   "updated": "2026-12-23T18:33:13Z"
   },
   {
    "type": "Crash",
@@ -124,22 +54,8 @@
    "lat": 34.414732,
    "lon": -87.082672,
    "start": "2026-12-23T23:37:28Z",
-   "end": "2026-12-24T00:37:28Z",
-   "updated": "2026-12-23T17:38:43Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL67 NB/SB @ MP 42.5",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Decatur",
-   "lat": 34.580391999999996,
-   "lon": -87.021,
-   "start": "2026-12-23T23:48:51Z",
-   "end": "2026-12-24T00:48:51Z",
-   "updated": "2026-12-23T17:49:30Z"
+   "end": "2026-12-24T01:15:00Z",
+   "updated": "2026-12-24T00:38:20.0990951Z"
   }
  ]
 }
