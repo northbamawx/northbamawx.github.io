@@ -1,19 +1,4 @@
 {
- "updated": "2026-12-24T11:05:58+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL53 NB/SB @ MP 321.58",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.75616,
-   "lon": -86.639488,
-   "start": "2026-12-24T10:38:39Z",
-   "end": "2026-12-24T11:38:39Z",
-   "updated": "2026-12-24T04:41:02Z"
-  }
- ]
+ "updated": "2026-12-24T12:06:00+00:00",
+ "events": []
 }
