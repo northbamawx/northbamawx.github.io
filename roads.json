@@ -1,33 +1,47 @@
 {
- "updated": "2026-12-24T22:06:12+00:00",
+ "updated": "2026-12-24T23:06:00+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 WB @ MP 88.49",
+   "where": "AL157 NB @ MP 6.21",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Madison",
-   "lat": 34.753223999999996,
-   "lon": -86.744648,
-   "start": "2026-12-24T21:24:31Z",
-   "end": "2026-12-24T22:24:31Z",
-   "updated": "2026-12-24T21:41:51.889916Z"
+   "county": "Cullman",
+   "city": "Cullman",
+   "lat": 34.20756,
+   "lon": -86.878912,
+   "start": "2026-12-24T22:46:25Z",
+   "end": "2026-12-24T23:46:25Z",
+   "updated": "2026-12-24T16:47:51Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 EB @ MP 86.69",
+   "where": "US231/431 NB/SB @ MP 349.89",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
-   "city": "Madison",
-   "lat": 34.747492,
-   "lon": -86.7756,
-   "start": "2026-12-24T21:45:58Z",
-   "end": "2026-12-24T22:45:58Z",
-   "updated": "2026-12-24T15:46:37Z"
+   "city": "HazelGreen",
+   "lat": 34.947027999999996,
+   "lon": -86.571832,
+   "start": "2026-12-24T22:46:50Z",
+   "end": "2026-12-24T23:46:50Z",
+   "updated": "2026-12-24T23:03:13.5275368Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US31 NB/SB @ MP 357.21",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Decatur",
+   "lat": 34.593872,
+   "lon": -86.980232,
+   "start": "2026-12-24T22:49:59Z",
+   "end": "2026-12-24T23:49:59Z",
+   "updated": "2026-12-24T16:50:35Z"
   }
  ]
 }
