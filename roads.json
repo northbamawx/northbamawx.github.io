@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-25T09:05:59+00:00",
+ "updated": "2026-12-25T10:06:03+00:00",
  "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US43 NB/SB @ MP 288.92",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Franklin",
+   "city": "Russellville",
+   "lat": 34.424472,
+   "lon": -87.75388,
+   "start": "2026-12-25T09:53:10Z",
+   "end": "2026-12-25T10:53:10Z",
+   "updated": "2026-12-25T03:54:14Z"
+  },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
@@ -12,8 +26,8 @@
    "lat": 34.773056,
    "lon": -86.527728,
    "start": "2026-12-25T08:52:58Z",
-   "end": "2026-12-25T09:52:58Z",
-   "updated": "2026-12-25T02:56:54Z"
+   "end": "2026-12-25T10:15:00Z",
+   "updated": "2026-12-25T09:50:17.2575398Z"
   }
  ]
 }
