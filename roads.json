@@ -1,33 +1,19 @@
 {
- "updated": "2026-12-25T00:06:00+00:00",
+ "updated": "2026-12-25T01:06:15+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL157 NB/SB @ MP 78.66",
+   "where": "AL157 NB/SB @ MP 3.8",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lauderdale",
-   "city": "UnderwoodPetersville",
-   "lat": 34.869724,
-   "lon": -87.69188799999999,
-   "start": "2026-12-24T23:29:26Z",
-   "end": "2026-12-25T00:29:26Z",
-   "updated": "2026-12-24T17:30:30Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US231 NB @ MP 315.95",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.707167999999996,
-   "lon": -86.589072,
-   "start": "2026-12-24T23:32:06Z",
-   "end": "2026-12-25T00:32:06Z",
-   "updated": "2026-12-24T17:32:44Z"
+   "county": "Cullman",
+   "city": "Cullman",
+   "lat": 34.205708,
+   "lon": -86.836872,
+   "start": "2026-12-25T00:42:28Z",
+   "end": "2026-12-25T01:42:28Z",
+   "updated": "2026-12-24T18:43:26Z"
   },
   {
    "type": "Crash",
@@ -40,8 +26,8 @@
    "lat": 34.533116,
    "lon": -86.638384,
    "start": "2026-12-24T23:34:37Z",
-   "end": "2026-12-25T00:34:37Z",
-   "updated": "2026-12-24T17:35:23Z"
+   "end": "2026-12-25T02:45:00Z",
+   "updated": "2026-12-25T01:02:03.60365Z"
   }
  ]
 }
