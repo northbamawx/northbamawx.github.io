@@ -1,4 +1,19 @@
 {
- "updated": "2026-12-25T12:06:01+00:00",
- "events": []
+ "updated": "2026-12-25T13:06:06+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB/WB @ MP 39.99",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Lauderdale",
+   "city": "Florence",
+   "lat": 34.851988,
+   "lon": -87.56644,
+   "start": "2026-12-25T12:19:30Z",
+   "end": "2026-12-25T13:19:30Z",
+   "updated": "2026-12-25T06:36:48Z"
+  }
+ ]
 }
