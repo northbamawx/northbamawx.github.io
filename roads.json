@@ -1,33 +1,4 @@
 {
- "updated": "2026-12-25T01:33:08+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL157 NB/SB @ MP 3.8",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Cullman",
-   "lat": 34.205708,
-   "lon": -86.836872,
-   "start": "2026-12-25T00:42:28Z",
-   "end": "2026-12-25T01:42:28Z",
-   "updated": "2026-12-24T18:43:26Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL36 EB/WB @ MP 41.64",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Lacey Spring",
-   "lat": 34.533116,
-   "lon": -86.638384,
-   "start": "2026-12-24T23:34:37Z",
-   "end": "2026-12-25T02:45:00Z",
-   "updated": "2026-12-25T01:13:04.7987147Z"
-  }
- ]
+ "updated": "2026-12-25T02:05:59+00:00",
+ "events": []
 }
