@@ -1,19 +1,4 @@
 {
- "updated": "2026-12-25T04:06:19+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL157 NB/SB @ MP 47.5",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lawrence",
-   "city": "Hatton",
-   "lat": 34.573848,
-   "lon": -87.397272,
-   "start": "2026-12-25T03:45:19Z",
-   "end": "2026-12-25T04:45:19Z",
-   "updated": "2026-12-24T21:46:34Z"
-  }
- ]
+ "updated": "2026-12-25T05:06:19+00:00",
+ "events": []
 }
