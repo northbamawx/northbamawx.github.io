@@ -1,19 +1,4 @@
 {
- "updated": "2026-12-25T21:05:59+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL20 EB/WB @ MP 73.17",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Decatur",
-   "lat": 34.628232,
-   "lon": -86.91564799999999,
-   "start": "2026-12-25T20:16:56Z",
-   "end": "2026-12-25T21:16:56Z",
-   "updated": "2026-12-25T20:56:50.8990542Z"
-  }
- ]
+ "updated": "2026-12-25T21:26:36+00:00",
+ "events": []
 }
