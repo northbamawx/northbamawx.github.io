@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-24T23:06:00+00:00",
+ "updated": "2026-12-25T00:06:00+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL157 NB @ MP 6.21",
+   "where": "AL157 NB/SB @ MP 78.66",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Cullman",
-   "lat": 34.20756,
-   "lon": -86.878912,
-   "start": "2026-12-24T22:46:25Z",
-   "end": "2026-12-24T23:46:25Z",
-   "updated": "2026-12-24T16:47:51Z"
+   "county": "Lauderdale",
+   "city": "UnderwoodPetersville",
+   "lat": 34.869724,
+   "lon": -87.69188799999999,
+   "start": "2026-12-24T23:29:26Z",
+   "end": "2026-12-25T00:29:26Z",
+   "updated": "2026-12-24T17:30:30Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231/431 NB/SB @ MP 349.89",
+   "where": "US231 NB @ MP 315.95",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
-   "city": "HazelGreen",
-   "lat": 34.947027999999996,
-   "lon": -86.571832,
-   "start": "2026-12-24T22:46:50Z",
-   "end": "2026-12-24T23:46:50Z",
-   "updated": "2026-12-24T23:03:13.5275368Z"
+   "city": "Huntsville",
+   "lat": 34.707167999999996,
+   "lon": -86.589072,
+   "start": "2026-12-24T23:32:06Z",
+   "end": "2026-12-25T00:32:06Z",
+   "updated": "2026-12-24T17:32:44Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US31 NB/SB @ MP 357.21",
+   "where": "AL36 EB/WB @ MP 41.64",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Morgan",
-   "city": "Decatur",
-   "lat": 34.593872,
-   "lon": -86.980232,
-   "start": "2026-12-24T22:49:59Z",
-   "end": "2026-12-24T23:49:59Z",
-   "updated": "2026-12-24T16:50:35Z"
+   "city": "Lacey Spring",
+   "lat": 34.533116,
+   "lon": -86.638384,
+   "start": "2026-12-24T23:34:37Z",
+   "end": "2026-12-25T00:34:37Z",
+   "updated": "2026-12-24T17:35:23Z"
   }
  ]
 }
