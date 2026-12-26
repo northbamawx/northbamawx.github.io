@@ -1,4 +1,19 @@
 {
- "updated": "2026-12-26T21:06:02+00:00",
- "events": []
+ "updated": "2026-12-26T22:06:01+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL255 NB @ MP 0.9",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.714003999999996,
+   "lon": -86.669744,
+   "start": "2026-12-26T21:47:58Z",
+   "end": "2026-12-26T22:47:58Z",
+   "updated": "2026-12-26T15:48:30Z"
+  }
+ ]
 }
