@@ -1,19 +1,4 @@
 {
- "updated": "2026-12-26T12:06:00+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL35 NB/SB @ MP 53.1",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Jackson",
-   "city": "Scottsboro",
-   "lat": 34.677963999999996,
-   "lon": -86.068192,
-   "start": "2026-12-26T11:26:44Z",
-   "end": "2026-12-26T12:26:44Z",
-   "updated": "2026-12-26T05:28:30Z"
-  }
- ]
+ "updated": "2026-12-26T13:05:59+00:00",
+ "events": []
 }
