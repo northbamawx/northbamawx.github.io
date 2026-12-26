@@ -1,4 +1,19 @@
 {
- "updated": "2026-12-25T23:06:03+00:00",
- "events": []
+ "updated": "2026-12-26T00:06:00+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL67 NB/SB @ MP 10.81",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Florette",
+   "lat": 34.312348,
+   "lon": -86.59916799999999,
+   "start": "2026-12-25T23:54:25Z",
+   "end": "2026-12-26T00:54:25Z",
+   "updated": "2026-12-25T17:54:55Z"
+  }
+ ]
 }
