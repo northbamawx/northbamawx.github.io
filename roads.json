@@ -1,19 +1,33 @@
 {
- "updated": "2026-12-26T17:06:01+00:00",
+ "updated": "2026-12-26T18:06:04+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US31 NB/SB @ MP 361.77",
+   "where": "US72 EB/WB @ MP 77.28",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Limestone",
    "city": "Athens",
-   "lat": 34.649319999999996,
-   "lon": -86.95056,
-   "start": "2026-12-26T15:52:59Z",
-   "end": "2026-12-26T17:30:00Z",
-   "updated": "2026-12-26T16:54:53.5169456Z"
+   "lat": 34.781428,
+   "lon": -86.93059199999999,
+   "start": "2026-12-26T17:27:04Z",
+   "end": "2026-12-26T18:27:04Z",
+   "updated": "2026-12-26T11:27:26Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB/WB @ MP 76.98",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.782092,
+   "lon": -86.93660799999999,
+   "start": "2026-12-26T17:49:34Z",
+   "end": "2026-12-26T18:49:34Z",
+   "updated": "2026-12-26T12:02:03Z"
   }
  ]
 }
