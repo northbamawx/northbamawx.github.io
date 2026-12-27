@@ -1,33 +1,4 @@
 {
- "updated": "2026-12-27T13:06:02+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 61.37",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.802,
-   "lon": -87.207256,
-   "start": "2026-12-27T11:38:01Z",
-   "end": "2026-12-27T13:45:00Z",
-   "updated": "2026-12-27T12:35:23.9979322Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL20 EB/WB @ MP 71.13",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Decatur",
-   "lat": 34.629168,
-   "lon": -86.952336,
-   "start": "2026-12-27T12:46:07Z",
-   "end": "2026-12-27T13:46:07Z",
-   "updated": "2026-12-27T06:46:56Z"
-  }
- ]
+ "updated": "2026-12-27T14:06:02+00:00",
+ "events": []
 }
