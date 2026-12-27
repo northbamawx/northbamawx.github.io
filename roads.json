@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-27T21:06:04+00:00",
+ "updated": "2026-12-27T22:06:00+00:00",
  "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL117 NB/SB @ MP 6.22",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "DeKalb",
-   "city": "Valley Head",
-   "lat": 34.579648,
-   "lon": -85.59164799999999,
-   "start": "2026-12-27T20:30:43Z",
-   "end": "2026-12-27T21:30:43Z",
-   "updated": "2026-12-27T14:31:44Z"
-  },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
@@ -26,8 +12,50 @@
    "lat": 34.830804,
    "lon": -86.700408,
    "start": "2026-12-27T20:51:41Z",
-   "end": "2026-12-27T21:51:41Z",
-   "updated": "2026-12-27T21:03:17.396424Z"
+   "end": "2026-12-27T22:30:00Z",
+   "updated": "2026-12-27T21:51:55.107149Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "I-565 EB @ MP 18.71",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.729572,
+   "lon": -86.60108,
+   "start": "2026-12-27T21:41:39Z",
+   "end": "2026-12-27T22:41:39Z",
+   "updated": "2026-12-27T21:57:17.7777732Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "MinorDelay",
+   "title": "Major Crash",
+   "where": "I-65 NB @ MP 330.5",
+   "detail": "",
+   "county": "Morgan",
+   "city": "Hartselle",
+   "lat": 34.493483999999995,
+   "lon": -86.898,
+   "start": "2026-12-27T21:48:08Z",
+   "end": "2026-12-27T22:24:06Z",
+   "updated": "2026-12-27T16:01:06Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "MinorDelay",
+   "title": "Major Crash",
+   "where": "I-65 NB @ MP 330.5",
+   "detail": "",
+   "county": "Morgan",
+   "city": "Hartselle",
+   "lat": 34.493483999999995,
+   "lon": -86.898,
+   "start": "2026-12-27T21:48:08Z",
+   "end": "2026-12-27T22:24:06Z",
+   "updated": "2026-12-27T16:01:06Z"
   }
  ]
 }
