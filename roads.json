@@ -1,4 +1,19 @@
 {
- "updated": "2026-12-27T16:28:40+00:00",
- "events": []
+ "updated": "2026-12-27T17:06:01+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "I-565 EB @ MP 14.39",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.707451999999996,
+   "lon": -86.668128,
+   "start": "2026-12-27T16:25:23Z",
+   "end": "2026-12-27T17:25:23Z",
+   "updated": "2026-12-27T16:38:24.2789346Z"
+  }
+ ]
 }
