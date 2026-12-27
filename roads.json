@@ -1,4 +1,19 @@
 {
- "updated": "2026-12-27T02:06:10+00:00",
- "events": []
+ "updated": "2026-12-27T02:20:02+00:00",
+ "events": [
+  {
+   "type": "Incident",
+   "severity": "ModerateDelay",
+   "title": "Debris",
+   "where": "US72 EB/WB @ MP 10.72",
+   "detail": "Debris blocking roadway. Please use caution when traveling through this area.",
+   "county": "Colbert",
+   "city": "Cherokee",
+   "lat": 34.743196,
+   "lon": -87.93108,
+   "start": "2026-12-27T02:07:28Z",
+   "end": "2026-12-27T03:07:28Z",
+   "updated": "2026-12-26T20:08:42Z"
+  }
+ ]
 }
