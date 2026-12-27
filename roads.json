@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-27T02:20:02+00:00",
+ "updated": "2026-12-27T03:06:36+00:00",
  "events": [
   {
-   "type": "Incident",
+   "type": "Crash",
    "severity": "ModerateDelay",
-   "title": "Debris",
-   "where": "US72 EB/WB @ MP 10.72",
-   "detail": "Debris blocking roadway. Please use caution when traveling through this area.",
-   "county": "Colbert",
-   "city": "Cherokee",
-   "lat": 34.743196,
-   "lon": -87.93108,
-   "start": "2026-12-27T02:07:28Z",
-   "end": "2026-12-27T03:07:28Z",
-   "updated": "2026-12-26T20:08:42Z"
+   "title": "Moderate Crash",
+   "where": "AL179 NB/SB @ MP 10.11",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Marshall",
+   "city": "Boaz",
+   "lat": 34.187667999999995,
+   "lon": -86.19000799999999,
+   "start": "2026-12-27T02:44:57Z",
+   "end": "2026-12-27T03:44:57Z",
+   "updated": "2026-12-26T20:46:35Z"
   }
  ]
 }
