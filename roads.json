@@ -1,33 +1,4 @@
 {
- "updated": "2026-12-27T05:06:23+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL53 NB @ MP 324.69",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.793364,
-   "lon": -86.669072,
-   "start": "2026-12-27T04:31:20Z",
-   "end": "2026-12-27T05:31:20Z",
-   "updated": "2026-12-26T22:32:25Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US31 SB @ MP 343.58",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Hartselle",
-   "lat": 34.409096,
-   "lon": -86.91904,
-   "start": "2026-12-27T04:29:55Z",
-   "end": "2026-12-27T05:29:55Z",
-   "updated": "2026-12-26T22:30:34Z"
-  }
- ]
+ "updated": "2026-12-27T06:06:21+00:00",
+ "events": []
 }
