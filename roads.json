@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-27T20:06:02+00:00",
+ "updated": "2026-12-27T20:55:48+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231 SB @ MP 310.66",
+   "where": "AL117 NB/SB @ MP 6.22",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.633787999999996,
-   "lon": -86.567112,
-   "start": "2026-12-27T18:29:15Z",
-   "end": "2026-12-27T20:15:00Z",
-   "updated": "2026-12-27T19:52:31.6884842Z"
+   "county": "DeKalb",
+   "city": "Valley Head",
+   "lat": 34.579648,
+   "lon": -85.59164799999999,
+   "start": "2026-12-27T20:30:43Z",
+   "end": "2026-12-27T21:30:43Z",
+   "updated": "2026-12-27T14:31:44Z"
   }
  ]
 }
