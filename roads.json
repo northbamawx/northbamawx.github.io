@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-28T00:06:22+00:00",
+ "updated": "2026-12-28T00:41:45+00:00",
  "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US278 EB/WB @ MP 79.35",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Cullman",
+   "city": "Cullman",
+   "lat": 34.174948,
+   "lon": -86.843744,
+   "start": "2026-12-28T00:12:24Z",
+   "end": "2026-12-28T01:12:24Z",
+   "updated": "2026-12-27T18:15:38Z"
+  },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
@@ -12,22 +26,36 @@
    "lat": 34.962708,
    "lon": -86.795304,
    "start": "2026-12-27T23:32:18Z",
-   "end": "2026-12-28T00:32:18Z",
-   "updated": "2026-12-27T17:36:00Z"
+   "end": "2026-12-28T01:45:00Z",
+   "updated": "2026-12-28T00:34:34.0724996Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 EB @ MP 92.58",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "where": "US72 WB @ MP 76.67",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.  n",
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.783588,
+   "lon": -86.94158399999999,
+   "start": "2026-12-28T00:20:29Z",
+   "end": "2026-12-28T01:20:29Z",
+   "updated": "2026-12-27T18:21:24Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US231/431 NB @ MP 334.13",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.  n",
    "county": "Madison",
    "city": "Huntsville",
-   "lat": 34.743528,
-   "lon": -86.67546399999999,
-   "start": "2026-12-27T23:25:06Z",
-   "end": "2026-12-28T00:25:06Z",
-   "updated": "2026-12-27T23:40:13.3201891Z"
+   "lat": 34.72522,
+   "lon": -86.596184,
+   "start": "2026-12-28T00:09:45Z",
+   "end": "2026-12-28T01:09:45Z",
+   "updated": "2026-12-27T18:11:28Z"
   }
  ]
 }
