@@ -1,4 +1,33 @@
 {
- "updated": "2026-12-27T23:06:16+00:00",
- "events": []
+ "updated": "2026-12-28T00:06:22+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL53 NB/SB @ MP 338.41",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Ardmore",
+   "lat": 34.962708,
+   "lon": -86.795304,
+   "start": "2026-12-27T23:32:18Z",
+   "end": "2026-12-28T00:32:18Z",
+   "updated": "2026-12-27T17:36:00Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB @ MP 92.58",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.743528,
+   "lon": -86.67546399999999,
+   "start": "2026-12-27T23:25:06Z",
+   "end": "2026-12-28T00:25:06Z",
+   "updated": "2026-12-27T23:40:13.3201891Z"
+  }
+ ]
 }
