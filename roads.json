@@ -1,19 +1,4 @@
 {
- "updated": "2026-12-28T16:06:03+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 EB @ MP 76.38",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.784563999999996,
-   "lon": -86.94517599999999,
-   "start": "2026-12-28T15:23:38Z",
-   "end": "2026-12-28T16:23:38Z",
-   "updated": "2026-12-28T15:41:48.4584191Z"
-  }
- ]
+ "updated": "2026-12-28T17:06:17+00:00",
+ "events": []
 }
