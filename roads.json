@@ -1,47 +1,4 @@
 {
- "updated": "2026-12-28T11:06:02+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL40 EB/WB @ MP 8.4",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Jackson",
-   "city": "Henagar",
-   "lat": 34.629884,
-   "lon": -85.85374399999999,
-   "start": "2026-12-28T10:17:00Z",
-   "end": "2026-12-28T11:17:00Z",
-   "updated": "2026-12-28T04:18:08Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 WB @ MP 35.59",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lauderdale",
-   "city": "Florence",
-   "lat": 34.828232,
-   "lon": -87.63707199999999,
-   "start": "2026-12-28T10:52:41Z",
-   "end": "2026-12-28T11:52:41Z",
-   "updated": "2026-12-28T04:53:42Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US431 SB @ MP 320.51",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Owens Cross Rds",
-   "lat": 34.598172,
-   "lon": -86.453144,
-   "start": "2026-12-28T10:55:41Z",
-   "end": "2026-12-28T11:55:41Z",
-   "updated": "2026-12-28T04:56:36Z"
-  }
- ]
+ "updated": "2026-12-28T12:06:05+00:00",
+ "events": []
 }
