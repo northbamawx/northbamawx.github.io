@@ -1,6 +1,12 @@
 {
- "updated": 1798418504,
+ "updated": 1798419964,
  "items": [
+  {
+   "id": "EF0zC99KPMg",
+   "title": "North Alabama Week Ahead: Dry Week, Highs 48-59°",
+   "short": true,
+   "published": 1798419847
+  },
   {
    "id": "q48PLnlGi74",
    "title": "Huntsville Weather Forecast: Rain Showers & 50° Sunday",
@@ -42,12 +48,6 @@
    "title": "Tornado Watch - Lauderdale, Colbert, Franklin and 10 more counties - December 23, 2026",
    "short": true,
    "published": 1798050231
-  },
-  {
-   "id": "fHSsbng1lIo",
-   "title": "Morning Severe Storm Alert – North Alabama & Southern Tennessee",
-   "short": true,
-   "published": 1798030135
   }
  ]
 }
