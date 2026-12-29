@@ -1,48 +1,6 @@
 {
- "updated": "2026-12-29T15:06:13+00:00",
+ "updated": "2026-12-29T16:06:05+00:00",
  "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "I-565 EB @ MP 0.99",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Decatur",
-   "lat": 34.631732,
-   "lon": -86.88512,
-   "start": "2026-12-29T14:21:13Z",
-   "end": "2026-12-29T15:21:13Z",
-   "updated": "2026-12-29T14:48:29.3379666Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Overturned Vehicle",
-   "where": "US72 EB/WB @ MP 102.09",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.773972,
-   "lon": -86.538664,
-   "start": "2026-12-29T14:29:11Z",
-   "end": "2026-12-29T15:29:11Z",
-   "updated": "2026-12-29T14:48:29.3380019Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US431 NB/SB @ MP 295.04",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Marshall",
-   "city": "Guntersville",
-   "lat": 34.338528,
-   "lon": -86.31232,
-   "start": "2026-12-29T14:12:18Z",
-   "end": "2026-12-29T15:45:00Z",
-   "updated": "2026-12-29T08:56:00Z"
-  },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
@@ -54,22 +12,22 @@
    "lat": 34.428432,
    "lon": -86.261792,
    "start": "2026-12-29T09:22:01Z",
-   "end": "2026-12-29T15:30:00Z",
-   "updated": "2026-12-29T14:26:49.0055458Z"
+   "end": "2026-12-29T16:30:00Z",
+   "updated": "2026-12-29T15:31:37.4114071Z"
   },
   {
-   "type": "Crash",
+   "type": "Incident",
    "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL157 NB/SB @ MP 24.62",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Battleground",
-   "lat": 34.379543999999996,
-   "lon": -87.093096,
-   "start": "2026-12-29T14:42:01Z",
-   "end": "2026-12-29T15:42:01Z",
-   "updated": "2026-12-29T08:47:42Z"
+   "title": "Debris",
+   "where": "AL133 NB/SB @ MP 11.88",
+   "detail": "Debris with lane blockage. Please use caution when traveling through this area.",
+   "county": "Lauderdale",
+   "city": "Florence",
+   "lat": 34.843928,
+   "lon": -87.646328,
+   "start": "2026-12-29T15:45:37Z",
+   "end": "2026-12-29T16:45:37Z",
+   "updated": "2026-12-29T09:46:01Z"
   }
  ]
 }
