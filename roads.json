@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-29T20:06:04+00:00",
+ "updated": "2026-12-29T21:06:05+00:00",
  "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL279 NB/SB @ MP 5.9",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Jackson",
+   "city": "Scottsboro",
+   "lat": 34.673663999999995,
+   "lon": -86.023872,
+   "start": "2026-12-29T20:48:32Z",
+   "end": "2026-12-29T21:48:32Z",
+   "updated": "2026-12-29T14:49:45Z"
+  },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
@@ -12,8 +26,36 @@
    "lat": 34.765464,
    "lon": -86.87736,
    "start": "2026-12-29T16:32:12Z",
-   "end": "2026-12-29T20:45:00Z",
-   "updated": "2026-12-29T19:42:14.1130862Z"
+   "end": "2026-12-29T21:45:00Z",
+   "updated": "2026-12-29T20:47:54.3061284Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US231/431 SB @ MP 335.81",
+   "detail": "Crash wioth lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.749432,
+   "lon": -86.599136,
+   "start": "2026-12-29T20:30:53Z",
+   "end": "2026-12-29T21:30:53Z",
+   "updated": "2026-12-29T20:58:46.6030971Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL20 EB/WB @ MP 69.12",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Decatur",
+   "lat": 34.609159999999996,
+   "lon": -86.977656,
+   "start": "2026-12-29T20:29:08Z",
+   "end": "2026-12-29T21:29:08Z",
+   "updated": "2026-12-29T14:30:17Z"
   }
  ]
 }
