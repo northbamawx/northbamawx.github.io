@@ -1,4 +1,19 @@
 {
- "updated": "2026-12-29T03:06:41+00:00",
- "events": []
+ "updated": "2026-12-29T04:06:23+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "I-565 WB @ MP 10.47",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Madison",
+   "lat": 34.682131999999996,
+   "lon": -86.73272,
+   "start": "2026-12-29T03:48:36Z",
+   "end": "2026-12-29T04:48:36Z",
+   "updated": "2026-12-29T04:04:04.5691493Z"
+  }
+ ]
 }
