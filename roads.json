@@ -1,61 +1,61 @@
 {
- "updated": "2026-12-30T21:06:08+00:00",
+ "updated": "2026-12-30T22:06:06+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231 NB/SB @ MP 283.52",
+   "where": "AL20 EB @ MP 41.65",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Hopewell",
-   "lat": 34.2771,
-   "lon": -86.495832,
-   "start": "2026-12-30T20:25:21Z",
-   "end": "2026-12-30T21:25:21Z",
-   "updated": "2026-12-30T14:27:01Z"
+   "county": "Lawrence",
+   "city": "Town Creek",
+   "lat": 34.68174,
+   "lon": -87.4322,
+   "start": "2026-12-30T21:50:41Z",
+   "end": "2026-12-30T22:50:41Z",
+   "updated": "2026-12-30T15:51:26Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 139.03",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Jackson",
-   "city": "Scottsboro",
-   "lat": 34.669624,
-   "lon": -86.009608,
-   "start": "2026-12-30T19:50:41Z",
-   "end": "2026-12-30T21:45:00Z",
-   "updated": "2026-12-30T20:52:02.1471821Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 EB/WB @ MP 75.38",
+   "where": "I-65 SB @ MP 351.21",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Limestone",
    "city": "Athens",
-   "lat": 34.788444,
-   "lon": -86.963512,
-   "start": "2026-12-30T19:50:28Z",
-   "end": "2026-12-30T21:30:00Z",
-   "updated": "2026-12-30T20:52:02.1471689Z"
+   "lat": 34.785364,
+   "lon": -86.93999199999999,
+   "start": "2026-12-30T21:32:08Z",
+   "end": "2026-12-30T22:32:08Z",
+   "updated": "2026-12-30T15:32:40Z"
   },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231/431 NB @ MP 348.21",
+   "where": "I-565 WB @ MP 15.59",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
-   "city": "HazelGreen",
-   "lat": 34.922632,
-   "lon": -86.57186399999999,
-   "start": "2026-12-30T20:13:34Z",
-   "end": "2026-12-30T21:13:34Z",
-   "updated": "2026-12-30T20:41:05.3928976Z"
+   "city": "Huntsville",
+   "lat": 34.713316,
+   "lon": -86.65216799999999,
+   "start": "2026-12-30T21:52:58Z",
+   "end": "2026-12-30T22:52:58Z",
+   "updated": "2026-12-30T15:53:45Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US31 NB @ MP 347.09",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Hartselle",
+   "lat": 34.453312,
+   "lon": -86.94661599999999,
+   "start": "2026-12-30T21:32:30Z",
+   "end": "2026-12-30T22:32:30Z",
+   "updated": "2026-12-30T15:33:43Z"
   },
   {
    "type": "Crash",
@@ -82,8 +82,8 @@
    "lat": 34.247688,
    "lon": -86.887064,
    "start": "2026-12-30T20:26:35Z",
-   "end": "2026-12-30T22:00:00Z",
-   "updated": "2026-12-30T20:35:34.3951348Z"
+   "end": "2026-12-30T23:00:00Z",
+   "updated": "2026-12-30T21:25:14.7024953Z"
   }
  ]
 }
