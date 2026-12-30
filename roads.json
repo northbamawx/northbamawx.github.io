@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-30T14:06:07+00:00",
+ "updated": "2026-12-30T15:06:04+00:00",
  "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US231/431 SB @ MP 343.64",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Meridianville",
-   "lat": 34.858908,
-   "lon": -86.571392,
-   "start": "2026-12-30T13:17:30Z",
-   "end": "2026-12-30T14:17:30Z",
-   "updated": "2026-12-30T14:00:30.845977Z"
-  },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
