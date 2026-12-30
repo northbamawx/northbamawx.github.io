@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-30T04:06:24+00:00",
+ "updated": "2026-12-30T05:06:22+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL79 NB/SB @ MP 93.67",
+   "where": "US31 NB/SB @ MP 326.46",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Jackson",
-   "city": "Scottsboro",
-   "lat": 34.663256,
-   "lon": -86.100776,
-   "start": "2026-12-30T03:21:30Z",
-   "end": "2026-12-30T04:21:30Z",
-   "updated": "2026-12-29T21:22:35Z"
+   "county": "Cullman",
+   "city": "Cullman",
+   "lat": 34.173891999999995,
+   "lon": -86.843216,
+   "start": "2026-12-30T04:14:16Z",
+   "end": "2026-12-30T05:14:16Z",
+   "updated": "2026-12-29T22:15:27Z"
   }
  ]
 }
