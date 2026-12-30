@@ -1,33 +1,19 @@
 {
- "updated": "2026-12-29T23:09:10+00:00",
+ "updated": "2026-12-30T00:06:04+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US231 NB/SB @ MP 310.26",
+   "where": "AL255 SB @ MP 0.9",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
    "city": "Huntsville",
-   "lat": 34.627924,
-   "lon": -86.56719199999999,
-   "start": "2026-12-29T22:40:12Z",
-   "end": "2026-12-29T23:40:12Z",
-   "updated": "2026-12-29T22:53:32.3680823Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL67 NB/SB @ MP 45.79",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Decatur",
-   "lat": 34.61962,
-   "lon": -87.03948,
-   "start": "2026-12-29T22:13:01Z",
-   "end": "2026-12-29T23:13:01Z",
-   "updated": "2026-12-29T16:14:02Z"
+   "lat": 34.712931999999995,
+   "lon": -86.67119199999999,
+   "start": "2026-12-29T23:59:10Z",
+   "end": "2026-12-30T00:59:10Z",
+   "updated": "2026-12-29T18:03:05Z"
   }
  ]
 }
