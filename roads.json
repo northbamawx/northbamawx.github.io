@@ -1,4 +1,19 @@
 {
- "updated": "2026-12-30T10:06:21+00:00",
- "events": []
+ "updated": "2026-12-30T11:06:20+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Overturned Vehicle",
+   "where": "I-65 NB @ MP 317.81",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Falkville",
+   "lat": 34.311684,
+   "lon": -86.90324799999999,
+   "start": "2026-12-30T10:33:53Z",
+   "end": "2026-12-30T11:33:53Z",
+   "updated": "2026-12-30T04:36:16Z"
+  }
+ ]
 }
