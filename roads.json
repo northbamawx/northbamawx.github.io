@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:06:06+00:00",
+ "updated": "2026-12-31T00:06:05+00:00",
  "events": [
   {
    "type": "Crash",
@@ -12,8 +12,22 @@
    "lat": 34.206672,
    "lon": -86.869608,
    "start": "2026-12-30T22:44:45Z",
-   "end": "2026-12-30T23:44:45Z",
-   "updated": "2026-12-30T16:45:18Z"
+   "end": "2026-12-31T00:05:00Z",
+   "updated": "2026-12-30T23:49:17.2863109Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US278 EB/WB @ MP 79.35",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Cullman",
+   "city": "Cullman",
+   "lat": 34.175,
+   "lon": -86.84373599999999,
+   "start": "2026-12-30T23:06:08Z",
+   "end": "2026-12-31T00:06:08Z",
+   "updated": "2026-12-30T17:08:08Z"
   },
   {
    "type": "Crash",
@@ -33,15 +47,15 @@
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US72 EB @ MP 76.87",
+   "where": "AL79 NB/SB @ MP 64.28",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.782544,
-   "lon": -86.937584,
-   "start": "2026-12-30T22:31:51Z",
-   "end": "2026-12-30T23:31:51Z",
-   "updated": "2026-12-30T16:32:40Z"
+   "county": "Marshall",
+   "city": "Guntersville",
+   "lat": 34.3351,
+   "lon": -86.314616,
+   "start": "2026-12-30T23:24:27Z",
+   "end": "2026-12-31T00:24:27Z",
+   "updated": "2026-12-30T17:26:44Z"
   },
   {
    "type": "Crash",
@@ -61,6 +75,20 @@
    "type": "Incident",
    "severity": "ModerateDelay",
    "title": "Congestion",
+   "where": "I-65 NB @ MP 310.19",
+   "detail": "Congestion building in the area northbound. Please use caution when traveling through this area.",
+   "county": "Cullman",
+   "city": "Cullman",
+   "lat": 34.210111999999995,
+   "lon": -86.879008,
+   "start": "2026-12-30T22:46:08Z",
+   "end": "2026-12-31T00:30:00Z",
+   "updated": "2026-12-30T23:49:17.2863235Z"
+  },
+  {
+   "type": "Incident",
+   "severity": "ModerateDelay",
+   "title": "Congestion",
    "where": "I-65 NB @ MP 312.99",
    "detail": "Congestion building in the area northbound. Please use caution when traveling through this area.",
    "county": "Cullman",
@@ -70,34 +98,6 @@
    "start": "2026-12-30T20:26:35Z",
    "end": "2026-12-31T00:30:00Z",
    "updated": "2026-12-30T22:59:18.4086806Z"
-  },
-  {
-   "type": "Incident",
-   "severity": "ModerateDelay",
-   "title": "Congestion",
-   "where": "I-65 NB @ MP 310.19",
-   "detail": "Congestion building in the area northbound. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Cullman",
-   "lat": 34.210111999999995,
-   "lon": -86.879008,
-   "start": "2026-12-30T22:46:08Z",
-   "end": "2026-12-30T23:46:08Z",
-   "updated": "2026-12-30T16:47:26Z"
-  },
-  {
-   "type": "Incident",
-   "severity": "ModerateDelay",
-   "title": "Congestion",
-   "where": "I-565 WB @ MP 18.21",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.7254,
-   "lon": -86.608216,
-   "start": "2026-12-30T22:24:17Z",
-   "end": "2026-12-31T00:30:00Z",
-   "updated": "2026-12-30T16:25:35Z"
   }
  ]
 }
