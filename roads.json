@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:34:56+00:00",
+ "updated": "2026-12-31T01:06:04+00:00",
  "events": [
   {
    "type": "Crash",
@@ -17,31 +17,17 @@
   },
   {
    "type": "Crash",
-   "severity": "MajorDelay",
-   "title": "Major Crash",
-   "where": "AL20 EB @ MP 41.65",
-   "detail": "Crash with road blockage. Please seek alternate route.",
-   "county": "Lawrence",
-   "city": "Town Creek",
-   "lat": 34.68174,
-   "lon": -87.4322,
-   "start": "2026-12-30T21:50:41Z",
-   "end": "2026-12-31T01:00:00Z",
-   "updated": "2026-12-31T00:06:02.3045523Z"
-  },
-  {
-   "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL79 NB/SB @ MP 64.28",
+   "where": "US72 WB @ MP 86.29",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Marshall",
-   "city": "Guntersville",
-   "lat": 34.3351,
-   "lon": -86.314616,
-   "start": "2026-12-30T23:24:27Z",
-   "end": "2026-12-31T01:00:00Z",
-   "updated": "2026-12-31T00:22:48.8946288Z"
+   "county": "Madison",
+   "city": "Madison",
+   "lat": 34.747572,
+   "lon": -86.781624,
+   "start": "2026-12-31T00:29:17Z",
+   "end": "2026-12-31T01:29:17Z",
+   "updated": "2026-12-30T18:30:39Z"
   },
   {
    "type": "Crash",
@@ -56,20 +42,6 @@
    "start": "2026-12-31T00:08:53Z",
    "end": "2026-12-31T01:08:53Z",
    "updated": "2026-12-30T18:09:50Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Overturned Vehicle",
-   "where": "I-65 NB @ MP 317.81",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Falkville",
-   "lat": 34.311684,
-   "lon": -86.90324799999999,
-   "start": "2026-12-30T10:33:53Z",
-   "end": "2026-12-31T01:00:00Z",
-   "updated": "2026-12-30T22:59:18.3185796Z"
   }
  ]
 }
