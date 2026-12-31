@@ -1,33 +1,19 @@
 {
- "updated": "2026-12-31T00:06:05+00:00",
+ "updated": "2026-12-31T00:34:56+00:00",
  "events": [
-  {
-   "type": "Crash",
-   "severity": "MajorDelay",
-   "title": "Major Crash",
-   "where": "AL157 NB/SB @ MP 5.71",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Cullman",
-   "lat": 34.206672,
-   "lon": -86.869608,
-   "start": "2026-12-30T22:44:45Z",
-   "end": "2026-12-31T00:05:00Z",
-   "updated": "2026-12-30T23:49:17.2863109Z"
-  },
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US278 EB/WB @ MP 79.35",
+   "where": "AL35 NB/SB @ MP 48",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Cullman",
-   "lat": 34.175,
-   "lon": -86.84373599999999,
-   "start": "2026-12-30T23:06:08Z",
-   "end": "2026-12-31T00:06:08Z",
-   "updated": "2026-12-30T17:08:08Z"
+   "county": "Jackson",
+   "city": "Scottsboro",
+   "lat": 34.651455999999996,
+   "lon": -85.99211199999999,
+   "start": "2026-12-31T00:06:30Z",
+   "end": "2026-12-31T01:06:30Z",
+   "updated": "2026-12-30T18:07:30Z"
   },
   {
    "type": "Crash",
@@ -41,7 +27,7 @@
    "lon": -87.4322,
    "start": "2026-12-30T21:50:41Z",
    "end": "2026-12-31T01:00:00Z",
-   "updated": "2026-12-30T22:59:18.4088464Z"
+   "updated": "2026-12-31T00:06:02.3045523Z"
   },
   {
    "type": "Crash",
@@ -54,8 +40,22 @@
    "lat": 34.3351,
    "lon": -86.314616,
    "start": "2026-12-30T23:24:27Z",
-   "end": "2026-12-31T00:24:27Z",
-   "updated": "2026-12-30T17:26:44Z"
+   "end": "2026-12-31T01:00:00Z",
+   "updated": "2026-12-31T00:22:48.8946288Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL67 NB/SB @ MP 43.4",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Decatur",
+   "lat": 34.591664,
+   "lon": -87.03036,
+   "start": "2026-12-31T00:08:53Z",
+   "end": "2026-12-31T01:08:53Z",
+   "updated": "2026-12-30T18:09:50Z"
   },
   {
    "type": "Crash",
@@ -70,34 +70,6 @@
    "start": "2026-12-30T10:33:53Z",
    "end": "2026-12-31T01:00:00Z",
    "updated": "2026-12-30T22:59:18.3185796Z"
-  },
-  {
-   "type": "Incident",
-   "severity": "ModerateDelay",
-   "title": "Congestion",
-   "where": "I-65 NB @ MP 310.19",
-   "detail": "Congestion building in the area northbound. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Cullman",
-   "lat": 34.210111999999995,
-   "lon": -86.879008,
-   "start": "2026-12-30T22:46:08Z",
-   "end": "2026-12-31T00:30:00Z",
-   "updated": "2026-12-30T23:49:17.2863235Z"
-  },
-  {
-   "type": "Incident",
-   "severity": "ModerateDelay",
-   "title": "Congestion",
-   "where": "I-65 NB @ MP 312.99",
-   "detail": "Congestion building in the area northbound. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Cullman",
-   "lat": 34.247688,
-   "lon": -86.887064,
-   "start": "2026-12-30T20:26:35Z",
-   "end": "2026-12-31T00:30:00Z",
-   "updated": "2026-12-30T22:59:18.4086806Z"
   }
  ]
 }
