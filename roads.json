@@ -1,4 +1,19 @@
 {
- "updated": "2026-12-31T21:06:03+00:00",
- "events": []
+ "updated": "2026-12-31T22:02:45+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US431 NB/SB @ MP 297.13",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Marshall",
+   "city": "Guntersville",
+   "lat": 34.36208,
+   "lon": -86.290808,
+   "start": "2026-12-31T21:19:46Z",
+   "end": "2026-12-31T22:19:46Z",
+   "updated": "2026-12-31T15:20:52Z"
+  }
+ ]
 }
