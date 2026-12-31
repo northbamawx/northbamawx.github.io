@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-31T12:06:05+00:00",
+ "updated": "2026-12-31T13:06:08+00:00",
  "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "I-65 NB/SB @ MP 296.97",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Cullman",
+   "city": "Cullman",
+   "lat": 34.020123999999996,
+   "lon": -86.86912799999999,
+   "start": "2026-12-31T12:56:06Z",
+   "end": "2026-12-31T13:56:06Z",
+   "updated": "2026-12-31T06:57:30Z"
+  },
   {
    "type": "RoadCondition",
    "severity": "ModerateDelay",
@@ -12,22 +26,8 @@
    "lat": 34.78082,
    "lon": -87.670368,
    "start": "2026-12-31T11:53:37Z",
-   "end": "2026-12-31T12:53:37Z",
-   "updated": "2026-12-31T05:54:38Z"
-  },
-  {
-   "type": "RoadCondition",
-   "severity": "ModerateDelay",
-   "title": "Fog",
-   "where": "I-65 NB/SB @ MP 336.31",
-   "detail": "Fog building in the area. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Priceville",
-   "lat": 34.57598,
-   "lon": -86.90862399999999,
-   "start": "2026-12-31T11:23:34Z",
-   "end": "2026-12-31T12:23:34Z",
-   "updated": "2026-12-31T05:25:17Z"
+   "end": "2026-12-31T13:30:00Z",
+   "updated": "2026-12-31T12:52:52.5664075Z"
   }
  ]
 }
