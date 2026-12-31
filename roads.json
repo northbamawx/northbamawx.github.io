@@ -1,19 +1,33 @@
 {
- "updated": "2026-12-31T15:06:01+00:00",
+ "updated": "2026-12-31T16:00:33+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US31 SB @ MP 371.47",
+   "where": "US72 EB",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Limestone",
-   "city": "Athens",
-   "lat": 34.7881,
-   "lon": -86.956768,
-   "start": "2026-12-31T14:35:48Z",
-   "end": "2026-12-31T15:35:48Z",
-   "updated": "2026-12-31T08:45:35Z"
+   "county": "Jackson",
+   "city": "Hollywood",
+   "lat": 34.637512,
+   "lon": -85.054688,
+   "start": "2026-12-31T15:16:55Z",
+   "end": "2026-12-31T16:16:55Z",
+   "updated": "2026-12-31T09:29:30Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL157 NB/SB @ MP 76.58",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Lauderdale",
+   "city": "Florence",
+   "lat": 34.839512,
+   "lon": -87.68831999999999,
+   "start": "2026-12-31T15:08:15Z",
+   "end": "2026-12-31T16:08:15Z",
+   "updated": "2026-12-31T09:08:51Z"
   },
   {
    "type": "Crash",
@@ -26,8 +40,8 @@
    "lat": 34.439271999999995,
    "lon": -86.549584,
    "start": "2026-12-31T14:53:29Z",
-   "end": "2026-12-31T15:53:29Z",
-   "updated": "2026-12-31T08:53:51Z"
+   "end": "2026-12-31T16:30:00Z",
+   "updated": "2026-12-31T15:51:49.3031866Z"
   }
  ]
 }
