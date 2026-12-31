@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:06:06+00:00",
+ "updated": "2026-12-31T17:36:05+00:00",
  "events": [
   {
    "type": "Crash",
@@ -12,8 +12,22 @@
    "lat": 34.201668,
    "lon": -86.823944,
    "start": "2026-12-31T16:21:27Z",
-   "end": "2026-12-31T17:21:27Z",
-   "updated": "2026-12-31T10:25:11Z"
+   "end": "2026-12-31T18:45:00Z",
+   "updated": "2026-12-31T17:18:41.9761982Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL35 NB/SB @ MP 50.11",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Jackson",
+   "city": "Scottsboro",
+   "lat": 34.668292,
+   "lon": -86.022592,
+   "start": "2026-12-31T17:22:02Z",
+   "end": "2026-12-31T18:22:02Z",
+   "updated": "2026-12-31T11:22:21Z"
   },
   {
    "type": "Crash",
@@ -26,8 +40,8 @@
    "lat": 34.750532,
    "lon": -85.692736,
    "start": "2026-12-31T16:13:47Z",
-   "end": "2026-12-31T17:13:47Z",
-   "updated": "2026-12-31T10:36:51Z"
+   "end": "2026-12-31T17:45:00Z",
+   "updated": "2026-12-31T17:13:21.1819077Z"
   },
   {
    "type": "Crash",
@@ -47,20 +61,6 @@
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "US431 NB/SB @ MP 333.02",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.719968,
-   "lon": -86.581088,
-   "start": "2026-12-31T16:08:05Z",
-   "end": "2026-12-31T17:08:05Z",
-   "updated": "2026-12-31T10:12:54Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
    "where": "US231/431 NB/SB @ MP 343.03",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Madison",
@@ -68,8 +68,8 @@
    "lat": 34.85042,
    "lon": -86.571432,
    "start": "2026-12-31T16:35:36Z",
-   "end": "2026-12-31T17:35:36Z",
-   "updated": "2026-12-31T10:36:28Z"
+   "end": "2026-12-31T18:00:00Z",
+   "updated": "2026-12-31T17:35:11.9042978Z"
   }
  ]
 }
