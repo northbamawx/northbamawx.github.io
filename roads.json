@@ -1,19 +1,33 @@
 {
- "updated": "2026-12-31T14:06:13+00:00",
+ "updated": "2026-12-31T15:06:01+00:00",
  "events": [
   {
-   "type": "RoadCondition",
+   "type": "Crash",
    "severity": "ModerateDelay",
-   "title": "Fog",
-   "where": "US72 EB/WB @ MP 31.24",
-   "detail": "Fog building in the area. Please use caution when traveling through this area.",
-   "county": "Lauderdale",
-   "city": "Florence",
-   "lat": 34.78082,
-   "lon": -87.670368,
-   "start": "2026-12-31T11:53:37Z",
-   "end": "2026-12-31T14:30:00Z",
-   "updated": "2026-12-31T13:30:51.9045054Z"
+   "title": "Moderate Crash",
+   "where": "US31 SB @ MP 371.47",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Athens",
+   "lat": 34.7881,
+   "lon": -86.956768,
+   "start": "2026-12-31T14:35:48Z",
+   "end": "2026-12-31T15:35:48Z",
+   "updated": "2026-12-31T08:45:35Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US231 NB/SB @ MP 295.53",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Marshall",
+   "city": "Arab",
+   "lat": 34.439271999999995,
+   "lon": -86.549584,
+   "start": "2026-12-31T14:53:29Z",
+   "end": "2026-12-31T15:53:29Z",
+   "updated": "2026-12-31T08:53:51Z"
   }
  ]
 }
