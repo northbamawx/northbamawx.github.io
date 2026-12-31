@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:36:05+00:00",
+ "updated": "2026-12-31T18:06:26+00:00",
  "events": [
   {
    "type": "Crash",
@@ -19,6 +19,20 @@
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
+   "where": "AL117 NB/SB @ MP 23.88",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Jackson",
+   "city": "Flat Rock",
+   "lat": 34.750532,
+   "lon": -85.692736,
+   "start": "2026-12-31T16:13:47Z",
+   "end": "2026-12-31T18:45:00Z",
+   "updated": "2026-12-31T17:46:09.2192992Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
    "where": "AL35 NB/SB @ MP 50.11",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Jackson",
@@ -33,15 +47,15 @@
    "type": "Crash",
    "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL117 NB/SB @ MP 23.88",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Jackson",
-   "city": "Flat Rock",
-   "lat": 34.750532,
-   "lon": -85.692736,
-   "start": "2026-12-31T16:13:47Z",
-   "end": "2026-12-31T17:45:00Z",
-   "updated": "2026-12-31T17:13:21.1819077Z"
+   "where": "AL133 SB @ MP 13.56",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area",
+   "county": "Lauderdale",
+   "city": "Florence",
+   "lat": 34.841432,
+   "lon": -87.675344,
+   "start": "2026-12-31T17:43:00Z",
+   "end": "2026-12-31T18:43:00Z",
+   "updated": "2026-12-31T17:57:04.007084Z"
   },
   {
    "type": "Crash",
@@ -54,8 +68,8 @@
    "lat": 34.441948,
    "lon": -87.20755199999999,
    "start": "2026-12-31T16:44:39Z",
-   "end": "2026-12-31T17:44:39Z",
-   "updated": "2026-12-31T10:56:13Z"
+   "end": "2026-12-31T18:45:00Z",
+   "updated": "2026-12-31T17:46:09.2193458Z"
   },
   {
    "type": "Crash",
@@ -68,8 +82,8 @@
    "lat": 34.85042,
    "lon": -86.571432,
    "start": "2026-12-31T16:35:36Z",
-   "end": "2026-12-31T18:00:00Z",
-   "updated": "2026-12-31T17:35:11.9042978Z"
+   "end": "2026-12-31T18:30:00Z",
+   "updated": "2026-12-31T18:02:31.3450851Z"
   }
  ]
 }
