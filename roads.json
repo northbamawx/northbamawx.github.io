@@ -1,47 +1,33 @@
 {
- "updated": "2026-12-31T01:06:04+00:00",
+ "updated": "2026-12-31T02:06:04+00:00",
  "events": [
   {
    "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL35 NB/SB @ MP 48",
+   "severity": "MinorDelay",
+   "title": "Minor Crash",
+   "where": "US72 EB/WB @ MP 158.31",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Jackson",
-   "city": "Scottsboro",
-   "lat": 34.651455999999996,
-   "lon": -85.99211199999999,
-   "start": "2026-12-31T00:06:30Z",
-   "end": "2026-12-31T01:06:30Z",
-   "updated": "2026-12-30T18:07:30Z"
+   "city": "Bridgeport",
+   "lat": 34.888155999999995,
+   "lon": -85.81115199999999,
+   "start": "2026-12-31T01:08:58Z",
+   "end": "2026-12-31T02:08:58Z",
+   "updated": "2026-12-30T19:09:56Z"
   },
   {
-   "type": "Crash",
+   "type": "Incident",
    "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US72 WB @ MP 86.29",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Madison",
-   "lat": 34.747572,
-   "lon": -86.781624,
-   "start": "2026-12-31T00:29:17Z",
-   "end": "2026-12-31T01:29:17Z",
-   "updated": "2026-12-30T18:30:39Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL67 NB/SB @ MP 43.4",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Decatur",
-   "lat": 34.591664,
-   "lon": -87.03036,
-   "start": "2026-12-31T00:08:53Z",
-   "end": "2026-12-31T01:08:53Z",
-   "updated": "2026-12-30T18:09:50Z"
+   "title": "Debris",
+   "where": "AL133 NB/SB @ MP 14.46",
+   "detail": "Debris in roadway with lane blockage. Please use caution when traveling through this area.",
+   "county": "Lauderdale",
+   "city": "Florence",
+   "lat": 34.839344,
+   "lon": -87.691496,
+   "start": "2026-12-31T01:30:00Z",
+   "end": "2026-12-31T02:30:00Z",
+   "updated": "2026-12-30T19:30:55Z"
   }
  ]
 }
