@@ -1,24 +1,10 @@
 {
- "updated": "2027-01-01T21:06:03+00:00",
+ "updated": "2027-01-01T22:06:02+00:00",
  "events": [
   {
    "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Vehicle Fire",
-   "where": "AL33 NB/SB @ MP 33.21",
-   "detail": "Vehicle fire in area. Please use caution when traveling through this area.",
-   "county": "Lawrence",
-   "city": "Moulton",
-   "lat": 34.5828,
-   "lon": -87.265232,
-   "start": "2027-01-01T20:34:36Z",
-   "end": "2027-01-01T21:34:36Z",
-   "updated": "2027-01-01T14:37:45Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
+   "severity": "MajorDelay",
+   "title": "Major Crash",
    "where": "AL251 NB/SB @ MP 13.92",
    "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
    "county": "Limestone",
@@ -26,8 +12,50 @@
    "lat": 34.953216,
    "lon": -86.82108,
    "start": "2027-01-01T20:27:08Z",
-   "end": "2027-01-01T21:27:08Z",
-   "updated": "2027-01-01T14:28:31Z"
+   "end": "2027-01-02T02:00:00Z",
+   "updated": "2027-01-01T21:10:17.5837317Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US431 SB @ MP 333.72",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.720152,
+   "lon": -86.59295999999999,
+   "start": "2027-01-01T21:46:06Z",
+   "end": "2027-01-01T22:46:06Z",
+   "updated": "2027-01-01T15:51:43Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US72 EB/WB @ MP 95.39",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.734868,
+   "lon": -86.627336,
+   "start": "2027-01-01T21:49:13Z",
+   "end": "2027-01-01T22:49:13Z",
+   "updated": "2027-01-01T15:51:43Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US231 NB/SB @ MP 289.12",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Marshall",
+   "city": "Arab",
+   "lat": 34.357436,
+   "lon": -86.505544,
+   "start": "2027-01-01T21:35:01Z",
+   "end": "2027-01-01T22:35:01Z",
+   "updated": "2027-01-01T15:36:15Z"
   }
  ]
 }
