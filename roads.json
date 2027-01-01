@@ -1,33 +1,4 @@
 {
- "updated": "2027-01-01T05:06:44+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL24 EB/WB @ MP 62.16",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lawrence",
-   "city": "Moulton",
-   "lat": 34.550812,
-   "lon": -87.12787999999999,
-   "start": "2027-01-01T03:07:42Z",
-   "end": "2027-01-01T05:15:00Z",
-   "updated": "2027-01-01T04:13:11.0835112Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "I-565 EB/WB @ MP 10.07",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Madison",
-   "lat": 34.679068,
-   "lon": -86.73888,
-   "start": "2027-01-01T04:21:55Z",
-   "end": "2027-01-01T05:21:55Z",
-   "updated": "2026-12-31T22:22:54Z"
-  }
- ]
+ "updated": "2027-01-01T06:06:36+00:00",
+ "events": []
 }
