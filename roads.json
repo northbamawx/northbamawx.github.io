@@ -1,19 +1,33 @@
 {
- "updated": "2027-01-01T20:06:02+00:00",
+ "updated": "2027-01-01T21:06:03+00:00",
  "events": [
   {
    "type": "Crash",
    "severity": "ModerateDelay",
+   "title": "Vehicle Fire",
+   "where": "AL33 NB/SB @ MP 33.21",
+   "detail": "Vehicle fire in area. Please use caution when traveling through this area.",
+   "county": "Lawrence",
+   "city": "Moulton",
+   "lat": 34.5828,
+   "lon": -87.265232,
+   "start": "2027-01-01T20:34:36Z",
+   "end": "2027-01-01T21:34:36Z",
+   "updated": "2027-01-01T14:37:45Z"
+  },
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
    "title": "Moderate Crash",
-   "where": "AL20 EB/WB @ MP 4",
-   "detail": "Disable vehicle with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lauderdale",
-   "city": "Stewartville",
-   "lat": 34.964383999999995,
-   "lon": -87.88691999999999,
-   "start": "2027-01-01T19:14:01Z",
-   "end": "2027-01-01T20:14:01Z",
-   "updated": "2027-01-01T13:48:50Z"
+   "where": "AL251 NB/SB @ MP 13.92",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Limestone",
+   "city": "Ardmore",
+   "lat": 34.953216,
+   "lon": -86.82108,
+   "start": "2027-01-01T20:27:08Z",
+   "end": "2027-01-01T21:27:08Z",
+   "updated": "2027-01-01T14:28:31Z"
   }
  ]
 }
