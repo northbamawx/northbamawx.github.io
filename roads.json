@@ -1,4 +1,19 @@
 {
- "updated": "2027-01-01T03:06:01+00:00",
- "events": []
+ "updated": "2027-01-01T04:06:22+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL24 EB/WB @ MP 62.16",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Lawrence",
+   "city": "Moulton",
+   "lat": 34.550812,
+   "lon": -87.12787999999999,
+   "start": "2027-01-01T03:07:42Z",
+   "end": "2027-01-01T04:15:00Z",
+   "updated": "2027-01-01T03:50:38.7815807Z"
+  }
+ ]
 }
