@@ -1,4 +1,19 @@
 {
- "updated": "2027-01-01T19:06:03+00:00",
- "events": []
+ "updated": "2027-01-01T19:29:22+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "AL67 NB/SB @ MP 36.11",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Morgan",
+   "city": "Priceville",
+   "lat": 34.544512,
+   "lon": -86.928448,
+   "start": "2027-01-01T19:11:15Z",
+   "end": "2027-01-01T20:11:15Z",
+   "updated": "2027-01-01T13:15:05Z"
+  }
+ ]
 }
