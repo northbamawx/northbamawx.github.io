@@ -1,4 +1,19 @@
 {
- "updated": "2027-01-02T04:06:24+00:00",
- "events": []
+ "updated": "2027-01-02T05:06:24+00:00",
+ "events": [
+  {
+   "type": "Crash",
+   "severity": "ModerateDelay",
+   "title": "Moderate Crash",
+   "where": "US231/431 NB @ MP 334.44",
+   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
+   "county": "Madison",
+   "city": "Huntsville",
+   "lat": 34.730052,
+   "lon": -86.596536,
+   "start": "2027-01-02T04:10:34Z",
+   "end": "2027-01-02T05:10:34Z",
+   "updated": "2027-01-02T04:36:44.3653119Z"
+  }
+ ]
 }
