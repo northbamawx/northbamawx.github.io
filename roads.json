@@ -1,19 +1,4 @@
 {
- "updated": "2027-01-02T12:06:02+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL157 NB/SB @ MP 40.13",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Lawrence",
-   "city": "Moulton",
-   "lat": 34.52104,
-   "lon": -87.295064,
-   "start": "2027-01-02T11:08:16Z",
-   "end": "2027-01-02T12:08:16Z",
-   "updated": "2027-01-02T05:09:30Z"
-  }
- ]
+ "updated": "2027-01-02T13:06:02+00:00",
+ "events": []
 }
