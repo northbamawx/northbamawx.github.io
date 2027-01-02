@@ -1,47 +1,4 @@
 {
- "updated": "2027-01-02T02:06:02+00:00",
- "events": [
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US278 WB @ MP 91.07",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Cullman",
-   "city": "Holy Pond",
-   "lat": 34.174956,
-   "lon": -86.64449599999999,
-   "start": "2027-01-02T01:43:47Z",
-   "end": "2027-01-02T02:43:47Z",
-   "updated": "2027-01-01T19:44:43Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "AL53 NB/SB @ MP 319.75",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Madison",
-   "city": "Huntsville",
-   "lat": 34.733512,
-   "lon": -86.627432,
-   "start": "2027-01-02T01:29:57Z",
-   "end": "2027-01-02T02:29:57Z",
-   "updated": "2027-01-01T19:31:13Z"
-  },
-  {
-   "type": "Crash",
-   "severity": "ModerateDelay",
-   "title": "Moderate Crash",
-   "where": "US31 NB/SB @ MP 351.9",
-   "detail": "Crash with lane blockage. Please use caution when traveling through this area.",
-   "county": "Morgan",
-   "city": "Decatur",
-   "lat": 34.518884,
-   "lon": -86.969568,
-   "start": "2027-01-02T01:17:13Z",
-   "end": "2027-01-02T02:17:13Z",
-   "updated": "2027-01-01T19:18:35Z"
-  }
- ]
+ "updated": "2027-01-02T03:06:25+00:00",
+ "events": []
 }
